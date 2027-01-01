@@ -1291611,7 +1291611,15 @@
    "buys_h24": 33,
    "sells_h24": 66
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:49+00:00",
+   "liq_usd": 3195.3826,
+   "fdv_usd": 3139.075187,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 28.6
+  }
  },
  "0x0b19fc001ae3c485983e1a201c3c1be105eb08b4": {
   "token": "0x1f79dbb23b2ebedb2bf0543dba1ba790a4991d93",
@@ -1291627,7 +1291635,15 @@
    "buys_h24": 7,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:49+00:00",
+   "liq_usd": 0.02226049179,
+   "fdv_usd": 0.1760041474,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 28.6
+  }
  },
  "0x2c277322513a12bef99f74161d003a34b7b126f5f349f728be27323f49c4b5ea": {
   "token": "0x6c7c878d69350c9ccb8cc7eab4183d84a831512c",
@@ -1291643,7 +1291659,15 @@
    "buys_h24": 10,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:49+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 4917.391774,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 28.6
+  }
  },
  "0x3e1cc80f18611c8d4e5d417e553774173e89aa89": {
   "token": "0x95fb0081bb39acce0206632b48f299a212dc02a1",
@@ -1291659,7 +1291683,15 @@
    "buys_h24": 118,
    "sells_h24": 64
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:49+00:00",
+   "liq_usd": 11.743,
+   "fdv_usd": 71743.59763,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 28.7
+  }
  },
  "0x4057438a49df52c01b34abdb83d4f99b23cc3872d99e276e6cd9df528c9368f3": {
   "token": "0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -1291675,7 +1291707,15 @@
    "buys_h24": 5,
    "sells_h24": 4
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:49+00:00",
+   "liq_usd": 0.01541380581,
+   "fdv_usd": 1820045.14679347,
+   "vol_h24": 3145.0462379212,
+   "buys_h24": 3,
+   "sells_h24": 11,
+   "age_h": 28.7
+  }
  },
  "0x543ee959371b89d9c2470bd458ba77b444c2f5ac": {
   "token": "0x45c75f131965ce61726f38f8f3d10676632a3ee5",
@@ -1291691,7 +1291731,15 @@
    "buys_h24": 16,
    "sells_h24": 8
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:49+00:00",
+   "liq_usd": 1.126538008e-14,
+   "fdv_usd": 10340.37065,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 28.7
+  }
  },
  "0x3963f08814dd6f2762f41d693ad9fb4bf661f2ad134b5345c6cdc072a73e94aa": {
   "token": "0x2b10b5637b038a52c4100423a6131e3153060087",
@@ -1291707,7 +1291755,15 @@
    "buys_h24": 1,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:49+00:00",
+   "liq_usd": 984.5935,
+   "fdv_usd": 978.7295937,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 28.7
+  }
  },
  "0x580ad1f5689a15bf76efd622b3a9a906a86591c1": {
   "token": "0xee5fbafff039b7b4c57127002c7e1a9d90a74e41",
@@ -1291723,7 +1291779,15 @@
    "buys_h24": 22,
    "sells_h24": 10
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:49+00:00",
+   "liq_usd": 1.125194016e-14,
+   "fdv_usd": 12426.09764,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 28.8
+  }
  },
  "0x500b9e1afa5623e6212fa24a5ddd10d41227e498a3b8fc01c390b175f334c294": {
   "token": "0x9a14fe82c71a84070d797e8892752a9fbc4e6d11",
@@ -1291739,7 +1291803,15 @@
    "buys_h24": 18,
    "sells_h24": 18
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:49+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 11116826.45,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 28.8
+  }
  },
  "0xf28b6c7ab82aff2351bf8435e8fe98e465407bce7dd80ca8bb1a9a22284a5dfd": {
   "token": "0x4a522c4c2d5a7547d69c57ed7b1281a34c1c3935",
@@ -1291755,7 +1291827,15 @@
    "buys_h24": 5,
    "sells_h24": 6
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:49+00:00",
+   "liq_usd": null,
+   "fdv_usd": 7895.533201,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 29.0
+  }
  },
  "0x18a309cd007be2c96bb4b524086ac436717f986ba1e0512de4a85139e350f37c": {
   "token": "0x30bb9a781bee909a4897a13384e0892d1aae0087",
@@ -1291771,7 +1291851,15 @@
    "buys_h24": 1,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:31+00:00",
+   "liq_usd": 983.0338,
+   "fdv_usd": 988.9172617,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 29.1
+  }
  },
  "0x0abf8510ba28b8fbb5fbcbbd59c784468bd896cf4b3c3f7eb73b1fe6d1955ff3": {
   "token": "0xee2fa2898319ed60b2badbe186fe35ae7f23bb34",
@@ -1291787,7 +1291875,15 @@
    "buys_h24": 20,
    "sells_h24": 20
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:31+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 11139381.76,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 29.1
+  }
  },
  "0x28bbffbaffe6ca3e6248d1f87d02cddd37109d2e": {
   "token": "0x3bbb6f7418e6bf163b7c0a17a0cdc6e4bb8a319c",
@@ -1291803,7 +1291899,15 @@
    "buys_h24": 86,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:31+00:00",
+   "liq_usd": 0.0147076586259074,
+   "fdv_usd": 0.1092476388,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 29.1
+  }
  },
  "0x38a6dbada8356f4dcb8c0f21d5cbfed47d9e52d8eb155e5e18e7398e1752650e": {
   "token": "0xb7389b533b2e2c5eca657cfa2d0032ca5f82cb12",
@@ -1291819,7 +1291923,15 @@
    "buys_h24": 1,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:31+00:00",
+   "liq_usd": 0.8043,
+   "fdv_usd": 93.47943624,
+   "vol_h24": 8.6043210608,
+   "buys_h24": 2,
+   "sells_h24": 2,
+   "age_h": 29.2
+  }
  },
  "0x37cf34cce4bb51630944e95bcab8f22d98f70846": {
   "token": "0x26e1ca6321198d81671eec55320eb6042c4cb25b",
@@ -1291835,7 +1291947,15 @@
    "buys_h24": 385,
    "sells_h24": 292
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:31+00:00",
+   "liq_usd": 1.2869,
+   "fdv_usd": 92027.75398,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 29.3
+  }
  },
  "0x589b1ac2d113be26430c1ac8812b8631305cb019": {
   "token": "0x29476af2938a59fdc8c7164f50abc58c7dc966d4",
@@ -1291851,7 +1291971,15 @@
    "buys_h24": 14,
    "sells_h24": 4
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:31+00:00",
+   "liq_usd": 3132.8069,
+   "fdv_usd": 3092.015953,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 29.3
+  }
  },
  "0x30c8e2017d977c676492e81f471e17f1cc71b47bf544e456167ef05d985dd6c7": {
   "token": "0xb7389b533b2e2c5eca657cfa2d0032ca5f82cb12",
@@ -1291867,7 +1291995,15 @@
    "buys_h24": 828,
    "sells_h24": 587
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:31+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 119372.2506,
+   "vol_h24": 4.4904523807,
+   "buys_h24": 3,
+   "sells_h24": 0,
+   "age_h": 29.4
+  }
  },
  "0x32d0a26f503fb008959dc63142b638d683cd17b51f2b2aef9097304c94ddec73": {
   "token": "0xb7389b533b2e2c5eca657cfa2d0032ca5f82cb12",
@@ -1291883,7 +1292019,15 @@
    "buys_h24": 2,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:31+00:00",
+   "liq_usd": 0.0479968215164116,
+   "fdv_usd": 48057.40436,
+   "vol_h24": 0.04193290539,
+   "buys_h24": 1,
+   "sells_h24": 1,
+   "age_h": 29.4
+  }
  },
  "0xcb0d7179aa545291c61fb32994d547fe0d3c6db9e09a05843138e3607c384b3e": {
   "token": "0x2cff6e2a8d869a5b4d2559000a5b4738ac260087",
@@ -1291899,7 +1292043,15 @@
    "buys_h24": 1,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:31+00:00",
+   "liq_usd": 984.6424,
+   "fdv_usd": 995.7100982,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 29.4
+  }
  },
  "0x89963fe19b2e77c6c365609bdd8263b8607278801affe5fd90ce48e5ed863212": {
   "token": "0xc8b8f93b94441ccb9dc5099a485fdc913422e8ac",
@@ -1291915,7 +1292067,15 @@
    "buys_h24": 19,
    "sells_h24": 20
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:31+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 11157047.75,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 29.4
+  }
  },
  "0x1368c143885c186c3deb2e00c24dbd10d30bc7f99245ec9e3b9e936ddf1e92a8": {
   "token": "0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373",
@@ -1291931,7 +1292091,15 @@
    "buys_h24": 6,
    "sells_h24": 6
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:31+00:00",
+   "liq_usd": 0.1609,
+   "fdv_usd": 3528106.20217685,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 29.4
+  }
  },
  "0xf42e2781cbffd54e3c21210e8d601299e21a3a342967e8901249b22095120bdb": {
   "token": "0x0ddcab9ae04bda0c87ecc1640636fa11e8e613e8",
@@ -1291947,7 +1292115,15 @@
    "buys_h24": 1,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:31+00:00",
+   "liq_usd": 0.01620942492,
+   "fdv_usd": 181706.82017799,
+   "vol_h24": 5.4698606918,
+   "buys_h24": 1,
+   "sells_h24": 1,
+   "age_h": 29.4
+  }
  },
  "0x6cceff277ba9b672f110927d48da8f876e328b02081d2ea07ae82fcc5cb6eeec": {
   "token": "0x20429af7ca3b0ce4d99edbaa0693f26c5df05195",
@@ -1291963,7 +1292139,15 @@
    "buys_h24": 1,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:31+00:00",
+   "liq_usd": 0.01620942492,
+   "fdv_usd": 111648.842044767,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 29.4
+  }
  },
  "0x1fe08064f3172a4e8f14e663d3d3b3980bccd2787e97d6effc203ebaeb4e1ab3": {
   "token": "0x07ebb29a38fbcb41563817e5e19f2cec619c90d2",
@@ -1291979,7 +1292163,15 @@
    "buys_h24": 1,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:31+00:00",
+   "liq_usd": 0.0142802784206348,
+   "fdv_usd": 7468605.76012112,
+   "vol_h24": 52.3227740772,
+   "buys_h24": 0,
+   "sells_h24": 8,
+   "age_h": 29.4
+  }
  },
  "0x5b31d2a5cb46710e4b2998cafbebbb4dc3c91a215626f2a6e9ea6c1509be081e": {
   "token": "0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -1291995,7 +1292187,15 @@
    "buys_h24": 8,
    "sells_h24": 7
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:31+00:00",
+   "liq_usd": 0.00922658730786645,
+   "fdv_usd": 1886325.74842154,
+   "vol_h24": 961.5885987306,
+   "buys_h24": 17,
+   "sells_h24": 7,
+   "age_h": 29.4
+  }
  },
  "0x3eace3ddb2745b435f7388f49f006da092ccec9acc9c18a52b65ad1e5743b93f": {
   "token": "0x56910d4409f3a0c78c64dd8d0545ff0705389870",
@@ -1292011,7 +1292211,15 @@
    "buys_h24": 1,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:31+00:00",
+   "liq_usd": 0.01397411321,
+   "fdv_usd": 3532064.3107827,
+   "vol_h24": 1647.0143549884,
+   "buys_h24": 4,
+   "sells_h24": 14,
+   "age_h": 29.4
+  }
  },
  "0xcc7cb3f8029b8cc641554224fe4bc9024a2e39f34fffee6bb928cc5253a99bea": {
   "token": "0xded852de9fe9ba9b6f27f39e8e81cf851a5c79cc",
@@ -1292027,7 +1292235,15 @@
    "buys_h24": 1,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:31+00:00",
+   "liq_usd": 0.01166737589,
+   "fdv_usd": 362217.55853632,
+   "vol_h24": 982.8405641851,
+   "buys_h24": 12,
+   "sells_h24": 4,
+   "age_h": 29.4
+  }
  },
  "0x138c1207c5aedca468e1e77366464e2343110750d1f32bd4b2e80b92bc3bd0a5": {
   "token": "0x511f76a3de41f000ec11ea4fd212fb3587c6cef3",
@@ -1292043,7 +1292259,15 @@
    "buys_h24": 1,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:31+00:00",
+   "liq_usd": 0.01621531276,
+   "fdv_usd": 289080.127975985,
+   "vol_h24": 9.5878426483,
+   "buys_h24": 2,
+   "sells_h24": 0,
+   "age_h": 29.4
+  }
  },
  "0xb293c643610bdf319878fc5df2502dd201045023b667c2c61dff42113f96ff20": {
   "token": "0xc4a5be0df0fd20127aa554cccb3999f19f1f66d8",
@@ -1292059,7 +1292283,15 @@
    "buys_h24": 1,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:31+00:00",
+   "liq_usd": 0.01453240342,
+   "fdv_usd": 1514660.969,
+   "vol_h24": 5634.3183131098,
+   "buys_h24": 21,
+   "sells_h24": 5,
+   "age_h": 29.4
+  }
  },
  "0x2484e4a7a6a79a87b4d84583bb14d6875eac4a62dec9620eeeea17addc130fa9": {
   "token": "0x47b537f7c2c2183967fe5ba883291b8ada490db6",
@@ -1292075,7 +1292307,15 @@
    "buys_h24": 1,
    "sells_h24": 4
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:31+00:00",
+   "liq_usd": 0.0112645207,
+   "fdv_usd": 765034.505716068,
+   "vol_h24": 2922.6738936072,
+   "buys_h24": 11,
+   "sells_h24": 9,
+   "age_h": 29.4
+  }
  },
  "0xdb5c885a9ba4be05fdabb21f925068f776107aa025153868b1599e43e56d9e0c": {
   "token": "0x812486eaea648819853f8e372dc9f1516c7868bd",
@@ -1292091,7 +1292331,15 @@
    "buys_h24": 1,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:31+00:00",
+   "liq_usd": 0.0160210410368568,
+   "fdv_usd": 1314581.39512484,
+   "vol_h24": 106.2122585005,
+   "buys_h24": 2,
+   "sells_h24": 0,
+   "age_h": 29.4
+  }
  },
  "0x0dabbc3cbad3435c4c8938f7e2daf5bd551fb90acbaa1dceb37d15c8b9758813": {
   "token": "0xdab0e8ce3b999d16898709a6dfc44c953bfc43b1",
@@ -1292107,7 +1292355,15 @@
    "buys_h24": 1,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:31+00:00",
+   "liq_usd": 0.0162094249201705,
+   "fdv_usd": 473169.422933373,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 29.4
+  }
  },
  "0x9298a51ced362ab1e65467d36090e16aa19aec84ffa2856a13a84302a15e31fc": {
   "token": "0xdee52f2ab639b6942b0d0f0565400b93b7a0fbe5",
@@ -1292123,7 +1292379,15 @@
    "buys_h24": 1,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:31+00:00",
+   "liq_usd": 0.0162153127608288,
+   "fdv_usd": 278346.661815077,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 29.4
+  }
  },
  "0xc52aad9e7be4f2bb102c596ce079e41386d9b668f84d4d6e282e24f389715635": {
   "token": "0x30de7ae4c9578d110a97367ede9f7765cdce06ea",
@@ -1292139,7 +1292403,15 @@
    "buys_h24": 3,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:24+00:00",
+   "liq_usd": 0.0136757188340667,
+   "fdv_usd": 451436.493250944,
+   "vol_h24": 447.2822583772,
+   "buys_h24": 2,
+   "sells_h24": 0,
+   "age_h": 29.4
+  }
  },
  "0x16c46f48b2490562d43395e2d1bafb2d796b9d4e01e56db8e377d59fe8c378fc": {
   "token": "0xd7321801caae694090694ff55a9323139f043b88",
@@ -1292155,7 +1292427,15 @@
    "buys_h24": 1,
    "sells_h24": 2
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:24+00:00",
+   "liq_usd": 0.0152284314905966,
+   "fdv_usd": 1877603.72193021,
+   "vol_h24": 337.8614364674,
+   "buys_h24": 5,
+   "sells_h24": 1,
+   "age_h": 29.4
+  }
  },
  "0x24645b16f0e2383198dd9a7663f9151524181d96073ae419d768f113de27d832": {
   "token": "0xa1d07be84428d97fe4ba1b1827f6916368f340de",
@@ -1292171,7 +1292451,15 @@
    "buys_h24": 3,
    "sells_h24": 8
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:24+00:00",
+   "liq_usd": 0.00491037112,
+   "fdv_usd": 149548.049782614,
+   "vol_h24": 1736.9452651936,
+   "buys_h24": 17,
+   "sells_h24": 27,
+   "age_h": 29.4
+  }
  },
  "0x9af1aa31822fd32ed71af183e2a11ea8b2930f6ee9f6a4edf70ad1c6a7aff764": {
   "token": "0x18e674231a58c239dc7daedcffe15ec3a24cff5c",
@@ -1292187,7 +1292475,15 @@
    "buys_h24": 1,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:31+00:00",
+   "liq_usd": 0.0156439152836198,
+   "fdv_usd": 2091536.58007726,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 29.4
+  }
  },
  "0xd6c52288af1ddb62a44a307fc427e96a844502c1c528b1da5c2532ebe6dcaa3a": {
   "token": "0x0339f5459fc690ac85f1782e15782a151b4a9e1b",
@@ -1292203,7 +1292499,15 @@
    "buys_h24": 3,
    "sells_h24": 6
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:31+00:00",
+   "liq_usd": 0.0117832104477372,
+   "fdv_usd": 19394475.441501,
+   "vol_h24": 13547.9388518431,
+   "buys_h24": 9,
+   "sells_h24": 9,
+   "age_h": 29.4
+  }
  },
  "0xb9378c398be73d00ad82a8122feaeea3576733fd79f753974bd4eae107107d90": {
   "token": "0x7dbf38976f6d3b9c529e7d9484a71898b409ee6a",
@@ -1292219,7 +1292523,15 @@
    "buys_h24": 1,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:31+00:00",
+   "liq_usd": 0.0131782841486794,
+   "fdv_usd": 5180445.43706287,
+   "vol_h24": 14695.2014876882,
+   "buys_h24": 5,
+   "sells_h24": 9,
+   "age_h": 29.4
+  }
  },
  "0x154b157a9df06ca34f1343f205a54912a462bc213847c2df9f888560f6390f15": {
   "token": "0x94641b97010608c3827fb058074889f19868ff33",
@@ -1292235,7 +1292547,15 @@
    "buys_h24": 11,
    "sells_h24": 10
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:31+00:00",
+   "liq_usd": 0.0118873291642746,
+   "fdv_usd": 2390288.1290651,
+   "vol_h24": 1353.666431856,
+   "buys_h24": 5,
+   "sells_h24": 5,
+   "age_h": 29.4
+  }
  },
  "0xe0f02608202cc9b31b5c3e373837c2f0c527451216603732aab63b7831184e78": {
   "token": "0x98096d17e191b3da1d5f99a6d7b3584351b11e18",
@@ -1292251,7 +1292571,15 @@
    "buys_h24": 3,
    "sells_h24": 2
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:31+00:00",
+   "liq_usd": 0.01414498718,
+   "fdv_usd": 3689420.10928462,
+   "vol_h24": 910.8442649578,
+   "buys_h24": 3,
+   "sells_h24": 5,
+   "age_h": 29.4
+  }
  },
  "0x83c27daa0e36232c9928bf5fef068cec32bf96eb2973a78d33c652a302fd8788": {
   "token": "0x9fae5c14252275bea63cb5bcaac9793cd87c1e18",
@@ -1292267,7 +1292595,15 @@
    "buys_h24": 1,
    "sells_h24": 2
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:31+00:00",
+   "liq_usd": 0.0154726748813428,
+   "fdv_usd": 1108173.02338681,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 29.4
+  }
  },
  "0xcfb95fa63581bbbea7c2794422d4a4e708e710bbc25f37103d684cc26e0b1757": {
   "token": "0x6db6dcf8ae8cafbcd5b93d794665a97eb9efa85d",
@@ -1292283,7 +1292619,15 @@
    "buys_h24": 1,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:31+00:00",
+   "liq_usd": 0.0158655545769015,
+   "fdv_usd": 451397.518065354,
+   "vol_h24": 619.349194725,
+   "buys_h24": 4,
+   "sells_h24": 0,
+   "age_h": 29.4
+  }
  },
  "0x6c4d98905cd4a3e1072cbaeeedebc54650f77f98bae0e9381353db5d034b4bf6": {
   "token": "0x977248f2a66d6757ef4c99c98035aa54db1f1e18",
@@ -1292299,7 +1292643,15 @@
    "buys_h24": 1,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:24+00:00",
+   "liq_usd": 20139.565,
+   "fdv_usd": 19783.6264,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 29.5
+  }
  },
  "0x1f18427be53452d58e0f7b853466c38c9266a5ee83aad487dac5631a7c1ebe93": {
   "token": "0x68bc2d11c5962c6ff4a1dfe57f47adf7d7240646",
@@ -1292315,7 +1292667,15 @@
    "buys_h24": 9,
    "sells_h24": 10
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:24+00:00",
+   "liq_usd": 7843.1973,
+   "fdv_usd": 7739.384953,
+   "vol_h24": 0.259177307,
+   "buys_h24": 0,
+   "sells_h24": 1,
+   "age_h": 29.5
+  }
  },
  "0x285eac0d625ded775b2e439e26fd195868f3095963ff31f3faeabbd0d6b918d2": {
   "token": "0xb0f84edf8908049982f00205381e8fc17d6a1e18",
@@ -1292331,7 +1292691,15 @@
    "buys_h24": 13,
    "sells_h24": 13
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:24+00:00",
+   "liq_usd": 19719.0691,
+   "fdv_usd": 19580.99001,
+   "vol_h24": 12.4995804075,
+   "buys_h24": 0,
+   "sells_h24": 13,
+   "age_h": 29.5
+  }
  },
  "0xfe915a599ae122fa6c4df72bafd623d5e47f7ebd8b0fa13ffe10f38ba44eea31": {
   "token": "0xb9241693ace0c6e4837dfc0f22803de1635657ab",
@@ -1292347,7 +1292715,15 @@
    "buys_h24": 0,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:24+00:00",
+   "liq_usd": 8.0432,
+   "fdv_usd": 112196.7146,
+   "vol_h24": 2.1237175781,
+   "buys_h24": 1,
+   "sells_h24": 1,
+   "age_h": 29.5
+  }
  },
  "0xd5312791a0e9e64ef697705d2ded51f18042f0be1f2eeac335ad822109592d23": {
   "token": "0xa20884b39b6c654cf01d05d2085a6806d67d8108",
@@ -1292363,7 +1292739,15 @@
    "buys_h24": 19,
    "sells_h24": 19
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:24+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 94282199.642,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 29.6
+  }
  },
  "0x625ea7e7ccd08d2f05a9222098df97fd2d9d7ae8489a9b1cb6bc53fe651c381f": {
   "token": "0x2d7ebf35c55819c09428c7f1373747b4507a1e18",
@@ -1292379,7 +1292763,15 @@
    "buys_h24": 9,
    "sells_h24": 15
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:24+00:00",
+   "liq_usd": 20027.1218,
+   "fdv_usd": 19829.36079,
+   "vol_h24": 1.4009813008,
+   "buys_h24": 0,
+   "sells_h24": 1,
+   "age_h": 29.6
+  }
  },
  "0xec3bbfc1b9c3dd7e579473c3103e8cd4558c5b317faf483418a239f09d7625fa": {
   "token": "0x8f78167be8afeca60b33bd19a86be1c122cc6700",
@@ -1292395,7 +1292787,15 @@
    "buys_h24": 3,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:24+00:00",
+   "liq_usd": 7846.2537,
+   "fdv_usd": 7739.559009,
+   "vol_h24": 0.2334354517,
+   "buys_h24": 0,
+   "sells_h24": 1,
+   "age_h": 29.7
+  }
  },
  "0x3bf8d97a529362723605266473104b2e010a7a12b6cf9ce4c1940e9b032019a9": {
   "token": "0x32e9c28f4792fd8ffb157a0ef14ac64ecf920087",
@@ -1292411,7 +1292811,15 @@
    "buys_h24": 1,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:24+00:00",
+   "liq_usd": 983.8381,
+   "fdv_usd": 996.6786598,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 29.7
+  }
  },
  "0xce3ba733c4fe64c75252614074aa37eaa418bb58ab9f124d435f1e3001b0a11b": {
   "token": "0xcb2e6c93818d78e08aae9d6309c82f1cb7e5723e",
@@ -1292427,7 +1292835,15 @@
    "buys_h24": 1,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:24+00:00",
+   "liq_usd": 7995.2978,
+   "fdv_usd": 8114.506835,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 29.7
+  }
  },
  "0x5c2c82b21c6b67df15233b379385f58052f81208341622c8dad81ae35c8796f1": {
   "token": "0xbfaf0ec606854a8cecf4fba6f01b3ca7c2e64d42",
@@ -1292443,7 +1292859,15 @@
    "buys_h24": 17,
    "sells_h24": 17
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:24+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 45887520.79,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 29.8
+  }
  },
  "0x15b724fb9d83f362334afccf123ae4458cb1238de080a57c293fa78c50950e85": {
   "token": "0xb9241693ace0c6e4837dfc0f22803de1635657ab",
@@ -1292459,7 +1292883,15 @@
    "buys_h24": 4,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:24+00:00",
+   "liq_usd": 9.4909,
+   "fdv_usd": 158654.2803,
+   "vol_h24": 8.9716307417,
+   "buys_h24": 1,
+   "sells_h24": 0,
+   "age_h": 29.8
+  }
  },
  "0x6536483e4b33b886b035ee5d8595cfdfbccdbaa36f2c44400b061cae776f14f7": {
   "token": "0xb9241693ace0c6e4837dfc0f22803de1635657ab",
@@ -1292475,7 +1292907,15 @@
    "buys_h24": 7,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:24+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 120193.5139,
+   "vol_h24": 4.6478548625,
+   "buys_h24": 2,
+   "sells_h24": 0,
+   "age_h": 29.8
+  }
  },
  "0x41b5e48c6e972202be0ce7c0f951d7874bd497c4e6036c638c2f676c8f03ed28": {
   "token": "0xb9241693ace0c6e4837dfc0f22803de1635657ab",
@@ -1292491,7 +1292931,15 @@
    "buys_h24": 412,
    "sells_h24": 82
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:24+00:00",
+   "liq_usd": 29047.0319,
+   "fdv_usd": 160753.475,
+   "vol_h24": 255672.467451903,
+   "buys_h24": 1011,
+   "sells_h24": 739,
+   "age_h": 29.8
+  }
  },
  "0xa04a32f3cb8d28be5430c99eae73cfd791a919b43648d88daa30b65d3d375932": {
   "token": "0x20fdea808499e837dae894ed6d9a2d31bc731e18",
@@ -1292507,7 +1292955,15 @@
    "buys_h24": 13,
    "sells_h24": 26
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:24+00:00",
+   "liq_usd": 19603.0869,
+   "fdv_usd": 19841.38557,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 29.9
+  }
  },
  "0xe8b19d13fd7ecdf9227e33f032d4c8c0d5c278ed25b887ae5d1dbdbef9bae2d3": {
   "token": "0x7d78eb78b646dabb7d0a6106ea398a3b33d536cc",
@@ -1292523,7 +1292979,15 @@
    "buys_h24": 116,
    "sells_h24": 90
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:24+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 3419.1529141547,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 29.9
+  }
  },
  "0xbbbf21c8c9918e26f6da83202b2e517b38c94534": {
   "token": "0x20894ee4f00b2fb833a954320db74963e0770511",
@@ -1292539,7 +1293003,15 @@
    "buys_h24": 181,
    "sells_h24": 88
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:24+00:00",
+   "liq_usd": 8050.3888,
+   "fdv_usd": 8132.358534,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 29.9
+  }
  },
  "0x8a6b5476923a88808f87ca956741bc63492a0b13": {
   "token": "0x13b69b38653e368be385c7f650209505cc4126e3",
@@ -1292555,7 +1293027,15 @@
    "buys_h24": 320,
    "sells_h24": 190
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:24+00:00",
+   "liq_usd": 1.7695,
+   "fdv_usd": 97228.27321,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 29.9
+  }
  },
  "0x9cf150ab46738fa84c1357fe3e5b2b944bfa82964eeb8008a71f390da1a725a4": {
   "token": "0x9135c53a013a72e1209db19ba35a7d0b8d056ef6",
@@ -1292571,7 +1293051,15 @@
    "buys_h24": 22,
    "sells_h24": 22
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:24+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 18573781.436,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 30.0
+  }
  },
  "0x984f6e9ec80f42601d0919c24d2d40fa2f748ac77d6849762f9d6cab9f78eb04": {
   "token": "0x6346e1e6662a6138fe6f1575e9cc16a805b2cd65",
@@ -1292587,7 +1293075,15 @@
    "buys_h24": 8,
    "sells_h24": 7
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:24+00:00",
+   "liq_usd": 7896.1212,
+   "fdv_usd": 7844.38543,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 30.0
+  }
  },
  "0x6c9e5ab280643aefcb48dbb8bb560096be0f8a8b0aebfa69364aea306c85271c": {
   "token": "0xbe69f2a82081e74cbe4b5a983a7c31871de75098",
@@ -1292603,7 +1293099,15 @@
    "buys_h24": 49,
    "sells_h24": 43
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:24+00:00",
+   "liq_usd": 7924.6824,
+   "fdv_usd": 7904.664027,
+   "vol_h24": 67.0593599468,
+   "buys_h24": 0,
+   "sells_h24": 2,
+   "age_h": 30.1
+  }
  },
  "0x19114a6999a86be09546acec0b4761bbc0013e20bf3c732653efa00abff3981e": {
   "token": "0xd60e982c8c83ae56631fe21f6582cd1572a10087",
@@ -1292619,7 +1293123,15 @@
    "buys_h24": 1,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:24+00:00",
+   "liq_usd": 1966.2284,
+   "fdv_usd": 997.1798834,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 30.1
+  }
  },
  "0x5a776026fd4282e8f0dc3e89464da9f86ae7cc2c3a820a0939068c78fbb87334": {
   "token": "0x6f6f807dd92e1c60737f87ea962f34173dade9ea",
@@ -1292635,7 +1293147,15 @@
    "buys_h24": 11,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:24+00:00",
+   "liq_usd": 11718.387,
+   "fdv_usd": 11808.436140783,
+   "vol_h24": 381.8876562545,
+   "buys_h24": 2,
+   "sells_h24": 3,
+   "age_h": 30.1
+  }
  },
  "0x0ab43973b38b2feca42775f50885f26a6bce0a0e": {
   "token": "0x38d80eeddfb1f59190180a3a8b6e9f0be2038db8",
@@ -1292651,7 +1293171,15 @@
    "buys_h24": 178,
    "sells_h24": 106
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:24+00:00",
+   "liq_usd": 3.2173,
+   "fdv_usd": 49478.82266,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 30.1
+  }
  },
  "0x90fa2b0502561d402e5601e1455cb1e5b7b89a3bbb298c3edcd382d54dc36b46": {
   "token": "0xefd72fb1a33d150f4968739fd65e44976804846e",
@@ -1292667,7 +1293195,15 @@
    "buys_h24": 13,
    "sells_h24": 13
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:24+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 25218556.537,
+   "vol_h24": 10.318597183,
+   "buys_h24": 4,
+   "sells_h24": 4,
+   "age_h": 30.1
+  }
  },
  "0x6c5fcbca04e3a53df85039531fe85562ebcc64d25e287844024e0cb7c67ad995": {
   "token": "0x83ff6e1d6e4016f5b856f1faae1816b63b4930f9",
@@ -1292683,7 +1293219,15 @@
    "buys_h24": 5,
    "sells_h24": 5
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:24+00:00",
+   "liq_usd": 7852.3665,
+   "fdv_usd": 7932.301984,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 30.2
+  }
  },
  "0xdc0505af4d53af44dede6d9e4a75fb6cb5051319": {
   "token": "0x03533294ae473bd47da646bb5c90adce0708c5c7",
@@ -1292699,7 +1293243,15 @@
    "buys_h24": 23,
    "sells_h24": 12
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:24+00:00",
+   "liq_usd": 1.64300002e-14,
+   "fdv_usd": 8848.114011,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 30.2
+  }
  },
  "0x1c4cd5cec04f803df2bfb6c89239213d48876dcb": {
   "token": "0x289bdb4984088ab43c2e8ef95e040e2a33228890",
@@ -1292715,7 +1293267,15 @@
    "buys_h24": 4,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:24+00:00",
+   "liq_usd": 3.288840033e-15,
+   "fdv_usd": 8227.722789,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 30.2
+  }
  },
  "0x27136a5267cc999e832e9c7a083ed304315d4e4b33989f6316ec6becc9c29821": {
   "token": "0xc4a5be0df0fd20127aa554cccb3999f19f1f66d8",
@@ -1292731,7 +1293291,15 @@
    "buys_h24": 1,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:06+00:00",
+   "liq_usd": 0.007004906885,
+   "fdv_usd": 1084577.909,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 30.2
+  }
  },
  "0x2819c25044bc219b9b7c75a81cb5cecea769efb5e719f28691fd825056ee387e": {
   "token": "0xa1d07be84428d97fe4ba1b1827f6916368f340de",
@@ -1292747,7 +1293315,15 @@
    "buys_h24": 0,
    "sells_h24": 2
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:06+00:00",
+   "liq_usd": 0.00670456508595369,
+   "fdv_usd": 267173.044271167,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 30.2
+  }
  },
  "0xd4fe8488b079d339bfb00bfca04557b2656f9392": {
   "token": "0x1a5edefc0351ab16149a1c34a8f2f9669cc6b6b9",
@@ -1292763,7 +1293339,15 @@
    "buys_h24": 68,
    "sells_h24": 39
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:06+00:00",
+   "liq_usd": 1.332506728e-13,
+   "fdv_usd": 29792.43862,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 30.3
+  }
  },
  "0xd1e2a5ec410781f3fa0a4bb87c60bddfe247a0fdec686f2182213e51f43d465b": {
   "token": "0x897e8be8069e92f6a030416670003550bba814fa",
@@ -1292779,7 +1293363,15 @@
    "buys_h24": 1,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:06+00:00",
+   "liq_usd": 7888.7215,
+   "fdv_usd": 8051.044799,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 30.3
+  }
  },
  "0xf36389f42f34fa446bd8e88ac88e2da01440d05f": {
   "token": "0xd0a3de865e4a9b5e3979d3cb4a77e063c000c464",
@@ -1292795,7 +1293387,15 @@
    "buys_h24": 1,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:06+00:00",
+   "liq_usd": 2630.4318,
+   "fdv_usd": 2684.631431,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 30.3
+  }
  },
  "0x28113a838bd1b1eecd5939eaf3981dd49fb8ca4a": {
   "token": "0xbcd9a5fdc0c352ba360fadf08f3aa4396dc6ddd2",
@@ -1292811,7 +1293411,15 @@
    "buys_h24": 187,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:06+00:00",
+   "liq_usd": 0.01503990951,
+   "fdv_usd": 0.1755193339,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 30.3
+  }
  },
  "0x095ab39a13d57854e042814d065504b19d738f6456176c854630ee833ce17c53": {
   "token": "0x9e4a12939bb30dd4aed2c78ee7e208bf0b8fa032",
@@ -1292827,7 +1293435,15 @@
    "buys_h24": 23,
    "sells_h24": 23
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:06+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 11111958.05,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 30.3
+  }
  },
  "0x9df2f63e38df416b512097aafa56744d7d59dd713f207a5ed23348ae6a57b258": {
   "token": "0xc6bb74df77fd28ff0f7b5d827e07f9df582b0087",
@@ -1292843,7 +1293459,15 @@
    "buys_h24": 1,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:06+00:00",
+   "liq_usd": 984.6424,
+   "fdv_usd": 1007.609918,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 30.4
+  }
  },
  "0xf5a09675a6f362a424aff71d1e20f8248e5006d4d74e91cf5b18f1c47a9a4443": {
   "token": "0xa5e579b4bba232ced219166c32d132f90f298cbe",
@@ -1292859,7 +1293483,15 @@
    "buys_h24": 8,
    "sells_h24": 9
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:06+00:00",
+   "liq_usd": 7864.6835,
+   "fdv_usd": 8020.277659,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 30.5
+  }
  },
  "0xa5fce650b745b36de13ace353218f9ed9ccac4f5c6d6207d05045bf8bb8935f1": {
   "token": "0x409c5e45e2f5cf0501af472e1ebbbbf307e15b5e",
@@ -1292875,7 +1293507,15 @@
    "buys_h24": 1,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:06+00:00",
+   "liq_usd": 3455.9807,
+   "fdv_usd": 3524.489565,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 30.6
+  }
  },
  "0x42ec106100872f2f96e20f93ba7755c2f7b3cb96": {
   "token": "0x7e9586dc72e80daa1587d31a80b3a21743d06a08",
@@ -1292891,7 +1293531,15 @@
    "buys_h24": 423,
    "sells_h24": 255
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:06+00:00",
+   "liq_usd": 1.7694,
+   "fdv_usd": 82961.74701,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 30.7
+  }
  },
  "0x6972aaab7dfb4585e413cf09f82581f2c60dc9b4": {
   "token": "0x105a8c83fddb1a9c5d3edd8a2a31c86d67e592cf",
@@ -1292907,7 +1293555,15 @@
    "buys_h24": 5,
    "sells_h24": 4
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:06+00:00",
+   "liq_usd": 2791.7774,
+   "fdv_usd": 2695.772957,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 30.7
+  }
  },
  "0x795552653dcc7ab8801c86d2eb1917b61713ddf7": {
   "token": "0xcc3c17173cda7048365488212d027e90ad008c23",
@@ -1292923,7 +1293579,15 @@
    "buys_h24": 8,
    "sells_h24": 2
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:06+00:00",
+   "liq_usd": 1.147923014e-14,
+   "fdv_usd": 19409.0251,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 30.7
+  }
  },
  "0xa9c12dc91d308ab749c924cf95f4ece4daf27c01": {
   "token": "0xb90a19ff0af67f7779aff50a882a9cff42446400",
@@ -1292939,7 +1293603,15 @@
    "buys_h24": 0,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:06+00:00",
+   "liq_usd": 119.8429,
+   "fdv_usd": 1166598.25443953,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 30.7
+  }
  },
  "0x851c102f19f5ef38c0115845ca7f61b7cc057548": {
   "token": "0x6c1c799dded06271db2c18962d0f6c59c941f592",
@@ -1292955,7 +1293627,15 @@
    "buys_h24": 203,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:06+00:00",
+   "liq_usd": 0.0161410423,
+   "fdv_usd": 0.08975223188,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 30.8
+  }
  },
  "0x6ae9f1c09908aae0174026ca9ecc897a91bc95d5": {
   "token": "0x9ca6a57be71292444b9a8b2b1ad4117da0005fc7",
@@ -1292971,7 +1293651,15 @@
    "buys_h24": 1,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:06+00:00",
+   "liq_usd": 3.278980033e-15,
+   "fdv_usd": 16392.98627,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 30.8
+  }
  },
  "0x5a4517eb1382810efc921b2483a74cded1b6c0854d11a57c9ceb71a4aec23e7d": {
   "token": "0xecd1cc49fa3d050a84abdbcf4fb23eaa48950087",
@@ -1292987,7 +1293675,15 @@
    "buys_h24": 1,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:06+00:00",
+   "liq_usd": 983.0338,
+   "fdv_usd": 1002.368468,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 30.8
+  }
  },
  "0x49b4fa23e8ae3d9057ad1394a92fb54e229841a5": {
   "token": "0x0a4a20eb947cd06d8552165c2fdecf51129bf299",
@@ -1293003,7 +1293699,15 @@
    "buys_h24": 15,
    "sells_h24": 13
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:06+00:00",
+   "liq_usd": 1.310528021e-14,
+   "fdv_usd": 16474.73567,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 30.8
+  }
  },
  "0x92c9851a2567d4a2547eaf16b0762730bd5b9d60": {
   "token": "0x5f7a1737ce31100b31188977e3e06121117ea0a8",
@@ -1293019,7 +1293723,15 @@
    "buys_h24": 13,
    "sells_h24": 9
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:06+00:00",
+   "liq_usd": 1.473300023e-14,
+   "fdv_usd": 19221.06932,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 30.9
+  }
  },
  "0x9955dbbcd8428051c09c7abad1c9e52623a0efc201f2c0e2dec74aa78b457a7c": {
   "token": "0xa91f73396898e7de5c1c1fb67ce25b9ecd227e9f",
@@ -1293035,7 +1293747,15 @@
    "buys_h24": 5,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:06+00:00",
+   "liq_usd": 7862.5009,
+   "fdv_usd": 7855.829576,
+   "vol_h24": 19.5838298575,
+   "buys_h24": 0,
+   "sells_h24": 1,
+   "age_h": 30.9
+  }
  },
  "0xf9b40e2c4501e046999ea5c32066ed3444456a9e": {
   "token": "0xb19ac5cad81db6fe3fb0cf9e9ae5d85678c1c166",
@@ -1293051,7 +1293771,15 @@
    "buys_h24": 19,
    "sells_h24": 15
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:06+00:00",
+   "liq_usd": 2.291842032e-14,
+   "fdv_usd": 18608.24517,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 30.9
+  }
  },
  "0x8d7e1972410d28f127c5b80c96cc5530c5ae62d3": {
   "token": "0x67cb3dbfcd8779970e38425ec7ccac4a53126f24",
@@ -1293067,7 +1293795,15 @@
    "buys_h24": 54,
    "sells_h24": 43
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:06+00:00",
+   "liq_usd": 5.564202105e-14,
+   "fdv_usd": 25104.72257,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 31.0
+  }
  },
  "0x3ae038eb9455635287378316056d063b6db8d11d472752fa06f49f7689443dc2": {
   "token": "0x633752b37e2fa111824b1c1c41c3af0575701e18",
@@ -1293083,7 +1293819,15 @@
    "buys_h24": 2,
    "sells_h24": 2
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:06+00:00",
+   "liq_usd": 19390.4268,
+   "fdv_usd": 19489.24403,
+   "vol_h24": 9.340060953,
+   "buys_h24": 0,
+   "sells_h24": 1,
+   "age_h": 31.0
+  }
  },
  "0xe9d4a9eb7471b443f16425b2ac5f91aca84b624553c41da5ad9be057bfe52a65": {
   "token": "0xc979bf2671322ab605f7ac1ef73088427a4b0780",
@@ -1293099,7 +1293843,15 @@
    "buys_h24": 0,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:06+00:00",
+   "liq_usd": 0.1609,
+   "fdv_usd": 1788.79977,
+   "vol_h24": 1.3950737707,
+   "buys_h24": 1,
+   "sells_h24": 14,
+   "age_h": 31.0
+  }
  },
  "0xfb148012e2ec81419bd768c2787ef7223fa2d23e85495fd92c9ee74e40dbd5b9": {
   "token": "0x5f6fcb6fde690ef7af26b7f5cc5f98296df11e18",
@@ -1293115,7 +1293867,15 @@
    "buys_h24": 1,
    "sells_h24": 2
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:06+00:00",
+   "liq_usd": 32777.7666,
+   "fdv_usd": 32671.32183,
+   "vol_h24": 0.04149002023,
+   "buys_h24": 1,
+   "sells_h24": 1,
+   "age_h": 31.0
+  }
  },
  "0x88b573a62daed2dd5c891bd398b9fbc833208bb85426a0f6dd148ad523a40a42": {
   "token": "0x8800c428400f8310359d9f300cc5bd9751ccf2f0",
@@ -1293131,7 +1293891,15 @@
    "buys_h24": 1,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:06+00:00",
+   "liq_usd": 97308.7634,
+   "fdv_usd": 98839.83157,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 31.1
+  }
  },
  "0x580f629e08f2368915335ba06cb52dc79618acb977cc48d9f8afd113536d3eb9": {
   "token": "0xa99816a2a6f28f63a41a9e9475fa6bd3f41d0087",
@@ -1293147,7 +1293915,15 @@
    "buys_h24": 1,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:06+00:00",
+   "liq_usd": 982.2295,
+   "fdv_usd": 999.3399447,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 31.1
+  }
  },
  "0xbec631d026442d86dfa7bef777a77d860a463b115e649d3ea09dfc269d4eaa20": {
   "token": "0x42ac53e0772e3d7c53ecb63bd8a316e8211590f9",
@@ -1293163,7 +1293939,15 @@
    "buys_h24": 2,
    "sells_h24": 2
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:06+00:00",
+   "liq_usd": 7844.8059,
+   "fdv_usd": 8105.631347,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 31.2
+  }
  },
  "0x4df811b12abbf5a0d42f57559924830c957ec5e8": {
   "token": "0xffff2b39e2f8aaf32865a0d93a8b5776cd94f1d1",
@@ -1293179,7 +1293963,15 @@
    "buys_h24": 1,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:06+00:00",
+   "liq_usd": 294282.1287,
+   "fdv_usd": 503502.9491,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 31.2
+  }
  },
  "0x89e045b85a7681e10f3622a6166e371f411cb346": {
   "token": "0xffff2b39e2f8aaf32865a0d93a8b5776cd94f1d1",
@@ -1293195,7 +1293987,15 @@
    "buys_h24": 2,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:06+00:00",
+   "liq_usd": 195550.3713,
+   "fdv_usd": 501865.1157,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 31.2
+  }
  },
  "0x1970ba7a28fc0e4aa41ca3e0b71814a870f1b835af66b64b22c7c91a0d8acf75": {
   "token": "0x859f3c7c6461b2682e5afb4b9a7fe497cdb349f0",
@@ -1294139,7 +1294939,15 @@
    "buys_h24": 25,
    "sells_h24": 21
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:35+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 12564.3554822087,
+   "vol_h24": 5342.4977649456,
+   "buys_h24": 25,
+   "sells_h24": 21,
+   "age_h": 24.2
+  }
  },
  "0xf3a95182f01fe2387c9cbe744ea0afb9de5718aeb969e5d72693ea1dfa479bfe": {
   "token": "0x938ba333266e805d2278c1efbc933bce1ef80d7c",
@@ -1294155,7 +1294963,15 @@
    "buys_h24": 119,
    "sells_h24": 88
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:35+00:00",
+   "liq_usd": 29635.4688,
+   "fdv_usd": 46394.5664667071,
+   "vol_h24": 41255.7145530662,
+   "buys_h24": 119,
+   "sells_h24": 88,
+   "age_h": 24.2
+  }
  },
  "0x16d959cfcd74bd594f939c4d9c3977836ba20b77fb23f2ae0bee6db39530f82d": {
   "token": "0x3cc7f5ca6a259913ee28b4531279a5c1a43ec448",
@@ -1294171,7 +1294987,15 @@
    "buys_h24": 4,
    "sells_h24": 4
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:35+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 10640.81539,
+   "vol_h24": 0.3052725055,
+   "buys_h24": 4,
+   "sells_h24": 4,
+   "age_h": 24.2
+  }
  },
  "0xfbafdd6383fd10130cddc5a109c0d8979398ce82f8832d98157a74f2c52575f1": {
   "token": "0x0339f5459fc690ac85f1782e15782a151b4a9e1b",
@@ -1294187,7 +1295011,15 @@
    "buys_h24": 3,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:35+00:00",
+   "liq_usd": 0.00701206728093191,
+   "fdv_usd": 20684545.4036586,
+   "vol_h24": 529.0745920784,
+   "buys_h24": 3,
+   "sells_h24": 1,
+   "age_h": 24.3
+  }
  },
  "0xa05cd8aa0e9963ea9fffe01ca98c0e9f7fbdc4710d0a435cfa6515311f167303": {
   "token": "0xc4a5be0df0fd20127aa554cccb3999f19f1f66d8",
@@ -1294203,7 +1295035,15 @@
    "buys_h24": 4,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:35+00:00",
+   "liq_usd": 0.00880396458715155,
+   "fdv_usd": 1716726.928,
+   "vol_h24": 17418.4358982622,
+   "buys_h24": 24,
+   "sells_h24": 16,
+   "age_h": 24.3
+  }
  },
  "0x6db94ebbba324596b6a1b63a93e1758f3990d6c86f462ef3b7420a367e1022eb": {
   "token": "0xa1d07be84428d97fe4ba1b1827f6916368f340de",
@@ -1294219,7 +1295059,15 @@
    "buys_h24": 1,
    "sells_h24": 5
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:35+00:00",
+   "liq_usd": 0.00348806294408522,
+   "fdv_usd": 34912.9088978224,
+   "vol_h24": 2803.8809682889,
+   "buys_h24": 19,
+   "sells_h24": 17,
+   "age_h": 24.3
+  }
  },
  "0x8b7737c9dba7ac57ad5874df13727bea867d4931ac410081942e3d01c60320e1": {
   "token": "0xd7321801caae694090694ff55a9323139f043b88",
@@ -1294235,7 +1295083,15 @@
    "buys_h24": 3,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:35+00:00",
+   "liq_usd": 0.006962218967,
+   "fdv_usd": 1851065.33237289,
+   "vol_h24": 1294.5245025954,
+   "buys_h24": 3,
+   "sells_h24": 1,
+   "age_h": 24.3
+  }
  },
  "0x133befc1d628ea2aa52d1c295febb307129122855129c2ca921af86b011aa597": {
   "token": "0x94641b97010608c3827fb058074889f19868ff33",
@@ -1294251,7 +1295107,15 @@
    "buys_h24": 0,
    "sells_h24": 2
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:35+00:00",
+   "liq_usd": 0.00705511205439276,
+   "fdv_usd": 2329950.28432183,
+   "vol_h24": 4667.7043550826,
+   "buys_h24": 8,
+   "sells_h24": 24,
+   "age_h": 24.3
+  }
  },
  "0x8d59e257265dee493430dba19d256ef5851adef9f2236f88b4b37048a882ce20": {
   "token": "0x30de7ae4c9578d110a97367ede9f7765cdce06ea",
@@ -1294267,7 +1295131,15 @@
    "buys_h24": 2,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:35+00:00",
+   "liq_usd": 0.00704299423802269,
+   "fdv_usd": 454352.866815494,
+   "vol_h24": 1340.5425170066,
+   "buys_h24": 3,
+   "sells_h24": 1,
+   "age_h": 24.3
+  }
  },
  "0xfc8cf59e17c9190d37728fdfe7782e3b12f59020a8dbcb7b5e17de4e8bda0b68": {
   "token": "0x47b537f7c2c2183967fe5ba883291b8ada490db6",
@@ -1294283,7 +1295155,15 @@
    "buys_h24": 4,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:35+00:00",
+   "liq_usd": 0.00662184179917306,
+   "fdv_usd": 825794.313823824,
+   "vol_h24": 2115.3261247646,
+   "buys_h24": 7,
+   "sells_h24": 3,
+   "age_h": 24.3
+  }
  },
  "0x65d15d0ef2fa7b076e425c75d552a7aee87dc95a68055f4c61e6dd9d4d4e9c6d": {
   "token": "0xfeeca8bda3d978823ca10d417cba0f136a677777",
@@ -1294299,7 +1295179,15 @@
    "buys_h24": 122,
    "sells_h24": 104
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:35+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 27381.4227221082,
+   "vol_h24": 30241.2433977728,
+   "buys_h24": 122,
+   "sells_h24": 104,
+   "age_h": 24.3
+  }
  },
  "0xd756ebf4785507f3df6a0f404faa2e9890b71f4d375027c0e8e2c5e8c94b706e": {
   "token": "0xc2539b4ed6fd2c6e9ca192b52fe8d34b5bcc9afe",
@@ -1294315,7 +1295203,15 @@
    "buys_h24": 124,
    "sells_h24": 98
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:35+00:00",
+   "liq_usd": 27148.3659,
+   "fdv_usd": 39002.3124183183,
+   "vol_h24": 41357.6817275507,
+   "buys_h24": 124,
+   "sells_h24": 98,
+   "age_h": 24.3
+  }
  },
  "0x12854c6e5680523083e40ca4ccfea11ff15daf538a5299973057d540cdcbdfc6": {
   "token": "0xeea0d81d11fbe6d0343e324809ced7d113960087",
@@ -1294331,7 +1295227,15 @@
    "buys_h24": 1,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:35+00:00",
+   "liq_usd": 981.586,
+   "fdv_usd": 968.5226528,
+   "vol_h24": 3.1422501,
+   "buys_h24": 1,
+   "sells_h24": 1,
+   "age_h": 24.3
+  }
  },
  "0x51d13f3278d57051b05a697cfe02692d03b8dda70fcbc4d8eddbe298a6b8aa32": {
   "token": "0x259554bd7a181a44e38476ad4a2960835d8e8e04",
@@ -1294347,7 +1295251,15 @@
    "buys_h24": 1,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:35+00:00",
+   "liq_usd": 97310.0503,
+   "fdv_usd": 96546.65721,
+   "vol_h24": 0.1002803693,
+   "buys_h24": 1,
+   "sells_h24": 0,
+   "age_h": 24.4
+  }
  },
  "0x835cc1450e5c1f5faf8f790536889b66fa493101fcea1ddf99c47977bacd9245": {
   "token": "0x2ff1e3ba580a691c3be2503035f2b61c461a7777",
@@ -1294363,7 +1295275,15 @@
    "buys_h24": 123,
    "sells_h24": 106
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:35+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 27415.696597561,
+   "vol_h24": 4312.0124323245,
+   "buys_h24": 16,
+   "sells_h24": 15,
+   "age_h": 24.5
+  }
  },
  "0x67e3c36b3ebcd2fa9e816743ae96a7a860c13d94f5303e46e7a144af7fe81355": {
   "token": "0x1340e2847de38cea0c4d794c7bc1c74571d7b579",
@@ -1294379,7 +1295299,15 @@
    "buys_h24": 122,
    "sells_h24": 87
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:35+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 45142.7489373912,
+   "vol_h24": 7958.4299401476,
+   "buys_h24": 16,
+   "sells_h24": 10,
+   "age_h": 24.5
+  }
  },
  "0xcbad6d6b43abe800e8523195cc9b8e484d65b9b285db7ab6a4ee21aa45271009": {
   "token": "0x48cc782be062d74658ac78020b42273594d61e18",
@@ -1294395,7 +1295323,15 @@
    "buys_h24": 1,
    "sells_h24": 2
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:35+00:00",
+   "liq_usd": 20309.7581,
+   "fdv_usd": 20023.81955,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 24.5
+  }
  },
  "0x624e019574706d7a53183474d8212280524931ee71bc6f068c369d78cd257e04": {
   "token": "0xe590e9c0b7b8c816219fde54299ef92d3b716b7b",
@@ -1294411,7 +1295347,15 @@
    "buys_h24": 2,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:35+00:00",
+   "liq_usd": 8075.9661,
+   "fdv_usd": 7950.844872,
+   "vol_h24": 153.091611826,
+   "buys_h24": 1,
+   "sells_h24": 1,
+   "age_h": 24.6
+  }
  },
  "0x25271efc9aa24002d1a38ca482b352f1d245a4905cbea794283d3b14e25ebace": {
   "token": "0xc43a4a80659780b89beefc2d104547970cd0652e",
@@ -1294427,7 +1295371,15 @@
    "buys_h24": 8,
    "sells_h24": 9
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:35+00:00",
+   "liq_usd": 7837.4062,
+   "fdv_usd": 7708.110652,
+   "vol_h24": 545.4326683346,
+   "buys_h24": 6,
+   "sells_h24": 7,
+   "age_h": 24.6
+  }
  },
  "0xa43cca51f448b08a0f0ea6c22d55e8ba28881b6f": {
   "token": "0x6816eac6bcf1ed3316415a798b432f6b5f061b83",
@@ -1294443,7 +1295395,15 @@
    "buys_h24": 302,
    "sells_h24": 209
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:35+00:00",
+   "liq_usd": 0.9652,
+   "fdv_usd": 57813.62554,
+   "vol_h24": 69438.9568196572,
+   "buys_h24": 183,
+   "sells_h24": 147,
+   "age_h": 24.6
+  }
  },
  "0x5cedaded54254364f87fa1025f1da2e9c1163ff86c2012ac85e8351a6b14568f": {
   "token": "0xbe8adfa439f361c663db86d57139faf8ad57d28b",
@@ -1294459,7 +1295419,15 @@
    "buys_h24": 45,
    "sells_h24": 56
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:35+00:00",
+   "liq_usd": 8670.7279,
+   "fdv_usd": 8582.776965,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 24.6
+  }
  },
  "0x57c6eb8128f84e61027b41ecfdcaba144a8d2db38e505ed539c1728be92769aa": {
   "token": "0xebf76f9c8b3a7f101b74b5eca3a407b9e9d6dc5c",
@@ -1294475,7 +1295443,15 @@
    "buys_h24": 107,
    "sells_h24": 83
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:35+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 34718.8976113242,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 24.6
+  }
  },
  "0x8e91970720844e3508f1e46e8fc2de3d6a9edca9b6472251fbe4adb8c3a815db": {
   "token": "0x00733c2cc76d1fc97f0fa0fa1a5ee1db2d027777",
@@ -1294491,7 +1295467,15 @@
    "buys_h24": 118,
    "sells_h24": 105
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:35+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 26482.4018685909,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 24.7
+  }
  },
  "0x7b76ca65e654cf582a60e796759fe2deb5294af56d526f775215bb6ebcd56ed7": {
   "token": "0x0d2b684a6a658d6b445e74200d1559dfb59b7f71",
@@ -1294507,7 +1295491,15 @@
    "buys_h24": 56,
    "sells_h24": 47
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:35+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 17632.480180956,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 24.7
+  }
  },
  "0x92af36b63991471cdf78f9275f7c6fe9d0cc49fd109c5728509faf8e44a4b0f7": {
   "token": "0xb38f86d7027dbd50a9d6ca89734584b19cb30087",
@@ -1294523,7 +1295515,15 @@
    "buys_h24": 1,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:35+00:00",
+   "liq_usd": 983.0338,
+   "fdv_usd": 969.201864,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 24.7
+  }
  },
  "0x685e888db25de8a12b5ca6217a6bfd60b48e91266136580eab64ae57d8f98fac": {
   "token": "0xfa2372f09cda0ec52515d8576df98a4b81fafe94",
@@ -1294539,7 +1295539,15 @@
    "buys_h24": 32,
    "sells_h24": 32
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:35+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 18372411.5985,
+   "vol_h24": 46.5227917519,
+   "buys_h24": 18,
+   "sells_h24": 18,
+   "age_h": 24.7
+  }
  },
  "0x8768fa74bfff9c301db212aef32e3242933b77f2": {
   "token": "0x81d071c01b6112e74e0975a09301e5c057f71dd1",
@@ -1294555,7 +1295563,15 @@
    "buys_h24": 59,
    "sells_h24": 18
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:35+00:00",
+   "liq_usd": 0.4826,
+   "fdv_usd": 59051.34515,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 24.7
+  }
  },
  "0xdd7abd9f694a02ba7319c63564a7121ecbb691dc": {
   "token": "0x31e797856eac4cfdf1de0c2bc0aba7f6d4f8efd2",
@@ -1294571,7 +1295587,15 @@
    "buys_h24": 4,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:35+00:00",
+   "liq_usd": 0.001578388483,
+   "fdv_usd": 3189.111933,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 24.7
+  }
  },
  "0x94a6d914e17ed37d881ec5f377cbc838ef6609d2a376ebab4b7e1919b2e2d603": {
   "token": "0x1ac7d2cc39f3b2d572e141741fad09c568b21e18",
@@ -1294587,7 +1295611,15 @@
    "buys_h24": 1,
    "sells_h24": 2
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:17+00:00",
+   "liq_usd": 20265.1563,
+   "fdv_usd": 20012.85834,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 24.7
+  }
  },
  "0xdbe5d5c15abeb3fc5e2ef845281d6ffb7db071d2f4b12c3fc2044f9fc0eefd97": {
   "token": "0x8fc6c22182428d5309b3dd1d037ec428a12bea1f",
@@ -1294603,7 +1295635,15 @@
    "buys_h24": 84,
    "sells_h24": 68
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:17+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 28424.4090586593,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 24.7
+  }
  },
  "0x6dda2303e8befdb570abc706ad469dd94e87bdd8669c988220bab6440b8b8a2f": {
   "token": "0x4d8bcfaa2e8f3570699e356f7ca9854bbf78286c",
@@ -1294619,7 +1295659,15 @@
    "buys_h24": 11,
    "sells_h24": 6
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:17+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 6861.1928939679,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 24.7
+  }
  },
  "0x34db879dbb313538473d33a06d0313869780cf98625d99af513541d4e0bc107a": {
   "token": "0xd7b5219cf0dfd947e6d7dbd6b6f328b1983b7777",
@@ -1294635,7 +1295683,15 @@
    "buys_h24": 115,
    "sells_h24": 99
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:17+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 26135.7302958476,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 24.8
+  }
  },
  "0x2ca7603c01579dd1fcfc0bb041ac68e2cffd07f945f0c0b72439be8222eb2d13": {
   "token": "0x2e79ae9744926f445f21ab7ce83143fdeb877777",
@@ -1294651,7 +1295707,15 @@
    "buys_h24": 26,
    "sells_h24": 18
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:17+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 11718.7443070619,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 24.8
+  }
  },
  "0x29b4d82141fdf8b2098a32a1044b3d7a930e7a5fafade2007d40cd105b3716f2": {
   "token": "0xecd54b20b0478902ae9511891b952eeac48a0939",
@@ -1294667,7 +1295731,15 @@
    "buys_h24": 94,
    "sells_h24": 68
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:17+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 29620.8728259556,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 24.8
+  }
  },
  "0x19fe385e8b510bd2d098612a844baae7055f0d7f9fc613c24fbfd510abd04be4": {
   "token": "0xc869cbc384f3a81fa753e6e95a61414b1fa4f27c",
@@ -1294683,7 +1295755,15 @@
    "buys_h24": 16,
    "sells_h24": 16
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:17+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 91659674.104,
+   "vol_h24": 16.2224217281,
+   "buys_h24": 5,
+   "sells_h24": 5,
+   "age_h": 24.9
+  }
  },
  "0xa161ec87350bba817c771d831e2dedda0db0541a695931b501e3c1c992a0f14d": {
   "token": "0xa2b4a69bfb0df03fcba3b3b58bacb5c806e32020",
@@ -1294699,7 +1295779,15 @@
    "buys_h24": 100,
    "sells_h24": 74
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:17+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 33292.3924758941,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 24.9
+  }
  },
  "0xa6c9582ceb832d80893b35e14e6b10772c539bec": {
   "token": "0x877ab61410f57efe8a78cd16e51c98c25057574e",
@@ -1294715,7 +1295803,15 @@
    "buys_h24": 212,
    "sells_h24": 6
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:17+00:00",
+   "liq_usd": 0.1609,
+   "fdv_usd": 14.5570835448,
+   "vol_h24": 8165.6221523529,
+   "buys_h24": 123,
+   "sells_h24": 6,
+   "age_h": 24.9
+  }
  },
  "0xf254cae06afed4d73b2873118a4e55ee208ccbb65b4657886ae0148b854dc4b0": {
   "token": "0x2ef56aff6c8acd64b5e16ef11cb759eb2f840237",
@@ -1294731,7 +1295827,15 @@
    "buys_h24": 25,
    "sells_h24": 16
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:17+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 9570.9632406675,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 25.0
+  }
  },
  "0xc30d9871c73809aec03bb183bff9f25394307567f4167d79acc8f1fb844fc010": {
   "token": "0x8c401a14512a6c2e09ea047f00e03416b0121e18",
@@ -1294747,7 +1295851,15 @@
    "buys_h24": 228,
    "sells_h24": 392
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:17+00:00",
+   "liq_usd": 20399.1075,
+   "fdv_usd": 20472.31217,
+   "vol_h24": 22632.9419847613,
+   "buys_h24": 127,
+   "sells_h24": 243,
+   "age_h": 25.0
+  }
  },
  "0xe3b5c496e8c5d24b4eda4fc56f02e5870f87928f2525c54efc200ebb82208a5d": {
   "token": "0xbc1aa7f7dbf4df8f3220aaab77e7971502d07777",
@@ -1294763,7 +1295875,15 @@
    "buys_h24": 124,
    "sells_h24": 104
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:17+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 29646.8011169714,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 25.0
+  }
  },
  "0x7c129eb6d798221ef1b402e7a549c852008ee5da695418c151ae30859c78c7f7": {
   "token": "0x6c7cb17418ca650a4d7f4072e36300c08bb8b0a3",
@@ -1294779,7 +1295899,15 @@
    "buys_h24": 56,
    "sells_h24": 47
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:17+00:00",
+   "liq_usd": 16307.9692,
+   "fdv_usd": 16703.6645668277,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 25.0
+  }
  },
  "0xbb60a3fd31bb975ce82b84955056dde217eb364ed2fdcb05b8b3296183fea160": {
   "token": "0x7ecd2213bd3c3bd2c4eac56a7fe92db241880087",
@@ -1294795,7 +1295923,15 @@
    "buys_h24": 1,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:17+00:00",
+   "liq_usd": 983.0338,
+   "fdv_usd": 970.9802833,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 25.0
+  }
  },
  "0x9aebd1ad0376ca09420e106a9b89f6116e13190db8f3dbf7cbddd132cb031929": {
   "token": "0x381e752dceb194665cc88b16f4a4567567141e18",
@@ -1294811,7 +1295947,15 @@
    "buys_h24": 1,
    "sells_h24": 2
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:17+00:00",
+   "liq_usd": 20436.1452,
+   "fdv_usd": 20162.44348,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 25.0
+  }
  },
  "0xc007eec99f7bb099b9ec72bb8b41fe93df775525997d373e6590c087f283c07a": {
   "token": "0x62dbf61a924f5fd75f191305b6b1ad6f5c533e43",
@@ -1294827,7 +1295971,15 @@
    "buys_h24": 30,
    "sells_h24": 31
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:17+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 44047594.01,
+   "vol_h24": 47.0225696214,
+   "buys_h24": 16,
+   "sells_h24": 17,
+   "age_h": 25.1
+  }
  },
  "0x4f02b92e658f8e7f01041c3b8c5ef230b79fb25f0129fc7a7a255f2409e1e3d4": {
   "token": "0x75d984389ef0901823cacc907452a5a1478dbd38",
@@ -1294843,7 +1295995,15 @@
    "buys_h24": 120,
    "sells_h24": 93
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:17+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 45120.389238262,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 25.1
+  }
  },
  "0xb705a87a390aec8730533083c55380b05ed3a0231fbd37ed6763162b90787bf5": {
   "token": "0xacc0e48656d9f58975b378eec8066e4c49eb7777",
@@ -1294859,7 +1296019,15 @@
    "buys_h24": 124,
    "sells_h24": 105
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:17+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 25631.8842498458,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 25.2
+  }
  },
  "0x0238b46e8340ab325f2ef51cc0772b2fb66429df27cf8458f333f455cd42cd92": {
   "token": "0x923fe444d441aff037305c9c40c1006f956983c0",
@@ -1294875,7 +1296043,15 @@
    "buys_h24": 28,
    "sells_h24": 20
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:17+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 10751.6995423676,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 25.2
+  }
  },
  "0x43e99a81dca2f5e9c6926d758268aaf9db08be7e": {
   "token": "0xc0b6614b4623f6c0cf37b72ee7d07590dbc5e424",
@@ -1294891,7 +1296067,15 @@
    "buys_h24": 60,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:17+00:00",
+   "liq_usd": 0.01932736184,
+   "fdv_usd": 3.541377118,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 25.3
+  }
  },
  "0x7580704cf725c63c318cbf86547d6437fc0cbf675a4bf797ce6881c1b317ece1": {
   "token": "0xc312d7bbe7cfbb029e04b2e86df171779b13ab77",
@@ -1294907,7 +1296091,15 @@
    "buys_h24": 114,
    "sells_h24": 86
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:17+00:00",
+   "liq_usd": 28877.4823,
+   "fdv_usd": 42102.7891123683,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 25.3
+  }
  },
  "0x753e586098b03116e497eb50be12d10b36a717c8be69ae2436ba4efbb79b357a": {
   "token": "0x9aa056f577abecebe5c28bf16074b62d30207777",
@@ -1294923,7 +1296115,15 @@
    "buys_h24": 126,
    "sells_h24": 106
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:17+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 27008.2130860101,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 25.3
+  }
  },
  "0x715b07f3397a3da728519b5adb1c49ff933f23288b2984688ea5db75b8da7a33": {
   "token": "0xfa7157caa88b75f2ca7310888d4219ba810b4e2a",
@@ -1294939,7 +1296139,15 @@
    "buys_h24": 25,
    "sells_h24": 18
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:17+00:00",
+   "liq_usd": 11825.5217,
+   "fdv_usd": 34028.18531,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 25.3
+  }
  },
  "0x2f9c614b588f6f3526031615f95a48adabe0ad29": {
   "token": "0xc1f0f474f5f7e3ee4559e439cfb924585de7ea98",
@@ -1294955,7 +1296163,15 @@
    "buys_h24": 282,
    "sells_h24": 218
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:17+00:00",
+   "liq_usd": 1.7695,
+   "fdv_usd": 62661.7483,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 25.3
+  }
  },
  "0xbf1484289644f06cfa3501569ed9a9c2990bd27aa43373a4207dd675f1760836": {
   "token": "0xb559a6496dc70b833bd6417fd67e237e98b00087",
@@ -1294971,7 +1296187,15 @@
    "buys_h24": 1,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:17+00:00",
+   "liq_usd": 983.8381,
+   "fdv_usd": 968.5311866,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 25.3
+  }
  },
  "0x898b027a47e57f2d3bd0c44a3b350455616c032b": {
   "token": "0x20b2c964844fcdf7de53cec15aa83881fb2bd707",
@@ -1294987,7 +1296211,15 @@
    "buys_h24": 207,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:17+00:00",
+   "liq_usd": 0.00641645849301451,
+   "fdv_usd": 0.009877295058,
+   "vol_h24": 14136.1883406542,
+   "buys_h24": 101,
+   "sells_h24": 3,
+   "age_h": 25.7
+  }
  },
  "0x48fe8b0e041376fdf4f1da46e7b922f0016a521d2c02d97f08462cf944214a60": {
   "token": "0x89874cbc66d97b7d1dbfa4484f8b188234480087",
@@ -1295003,7 +1296235,15 @@
    "buys_h24": 1,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:17+00:00",
+   "liq_usd": 981.586,
+   "fdv_usd": 964.3248163,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 25.7
+  }
  },
  "0xc34d0dee6f749aceff6a7dcf2374661f62cca0495bb9ef420e9d677ce2c0541a": {
   "token": "0xdcfe85399a679c16bd5faa6562c840efb9fee626",
@@ -1295019,7 +1296259,15 @@
    "buys_h24": 2,
    "sells_h24": 2
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:17+00:00",
+   "liq_usd": 0.3217,
+   "fdv_usd": 6.2882746666,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 25.7
+  }
  },
  "0x85770077a949e22cb02fc5232137ebef9f171895": {
   "token": "0x17eab16ce2c48437b70faffd6143aab4680a134e",
@@ -1295035,7 +1296283,15 @@
    "buys_h24": 218,
    "sells_h24": 114
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:17+00:00",
+   "liq_usd": 0.6435,
+   "fdv_usd": 85609.87601,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 25.8
+  }
  },
  "0x632c819a0f31cbe0df599c07e157ed789e5fff0f136c065ad79952e4b8784c92": {
   "token": "0x421e7a9768a0b5a6db05c37b0b104d8fbb7c3126",
@@ -1295051,7 +1296307,15 @@
    "buys_h24": 2,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:17+00:00",
+   "liq_usd": 7848.3449,
+   "fdv_usd": 7878.999105,
+   "vol_h24": 17.1120981138,
+   "buys_h24": 15,
+   "sells_h24": 9,
+   "age_h": 25.9
+  }
  },
  "0x22708bdfa50a617ef5bae9832d739a29190084364500568237462c06275a9951": {
   "token": "0x9add24ebc692c71159eafa8d2a9c296c33ac0087",
@@ -1295067,7 +1296331,15 @@
    "buys_h24": 1,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:09+00:00",
+   "liq_usd": 982.1806,
+   "fdv_usd": 964.9422746,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 26.0
+  }
  },
  "0xac8da5fd3b444bbb5b274041985465ac1f5dbd43906355230ba2874b514e282a": {
   "token": "0xe73a2730cefb4a1bef431f70a0b35355e88e5bfc",
@@ -1295083,7 +1296355,15 @@
    "buys_h24": 23,
    "sells_h24": 23
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:09+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 15906444.016,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 26.1
+  }
  },
  "0xf3d74cf0e6c3185e646f2c5a6498476b3af26fb2edf385ba7c5109c00fb4e6f9": {
   "token": "0xdb721da4c7128a9047de8c72398a8aa77bbd4cb5",
@@ -1295099,7 +1296379,15 @@
    "buys_h24": 10,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:09+00:00",
+   "liq_usd": 10971.2254,
+   "fdv_usd": 11020.0555322656,
+   "vol_h24": 79.4190192362,
+   "buys_h24": 15,
+   "sells_h24": 0,
+   "age_h": 26.2
+  }
  },
  "0x90f12f92158613adbdc5ff6ec486fbb30e65eb2266e1cefa8f245ccbed73cf4f": {
   "token": "0x9a9ae8f81722469e1ef5e0ccd291efaa74bbfdba",
@@ -1295115,7 +1296403,15 @@
    "buys_h24": 50,
    "sells_h24": 49
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:09+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 11133893.31,
+   "vol_h24": 45.1073954894,
+   "buys_h24": 18,
+   "sells_h24": 18,
+   "age_h": 26.3
+  }
  },
  "0x6985122026b643e1cccc2ca479c0022b77976f4738ff0b8cc8900f75ebfa1edf": {
   "token": "0x3a98fb1a0467aa6846588bb126978cc7c20f0087",
@@ -1295131,7 +1296427,15 @@
    "buys_h24": 1,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:09+00:00",
+   "liq_usd": 984.6424,
+   "fdv_usd": 967.9010022,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 26.4
+  }
  },
  "0xc28d8a0d2c3112ed66c6697f4bd82da5fa18676b71e05a2168e5507764c8d591": {
   "token": "0x602710ac74d9b00a943d82f388dc4623c70206f7",
@@ -1295147,7 +1296451,15 @@
    "buys_h24": 8,
    "sells_h24": 10
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:09+00:00",
+   "liq_usd": 7836.9236,
+   "fdv_usd": 7697.640785,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 26.4
+  }
  },
  "0xe7e6b2d36c91ccbe11103e85a56d4f164c04111a": {
   "token": "0x3893093dd735621d60cfccf8e5688956e494ec98",
@@ -1295163,7 +1296475,15 @@
    "buys_h24": 202,
    "sells_h24": 4
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:09+00:00",
+   "liq_usd": 0.0299265206,
+   "fdv_usd": 0.756310206,
+   "vol_h24": 6.3962031487,
+   "buys_h24": 18,
+   "sells_h24": 11,
+   "age_h": 26.4
+  }
  },
  "0xf776a0364947158220ff9d67679adf962cdbeb6b0b7945982f2cf1c7e6f5c542": {
   "token": "0xfd85fb4f2914f750d65e1311c7b58eab2610298f",
@@ -1295179,7 +1296499,15 @@
    "buys_h24": 1,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:09+00:00",
+   "liq_usd": 7813.5985,
+   "fdv_usd": 7681.543638,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 26.4
+  }
  },
  "0x6dc34c3f724db734e03358cf387f4bf738054967": {
   "token": "0x5dcc6c20bb93b855194ac17a56e727fb6ccf2c07",
@@ -1295195,7 +1296523,15 @@
    "buys_h24": 12,
    "sells_h24": 9
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:09+00:00",
+   "liq_usd": 2682.0688,
+   "fdv_usd": 2649.1144,
+   "vol_h24": 5.8149830156,
+   "buys_h24": 0,
+   "sells_h24": 1,
+   "age_h": 26.4
+  }
  },
  "0x619b1234ee2b5123fc63fe39bca33ac26f9776094a758b54688d3d7d8c88b256": {
   "token": "0xb5b79b74f8c7ff8bd44b59b2d2d7beea624aa0f8",
@@ -1295211,7 +1296547,15 @@
    "buys_h24": 9,
    "sells_h24": 9
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:09+00:00",
+   "liq_usd": 7712.2548,
+   "fdv_usd": 7606.928772,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 26.4
+  }
  },
  "0x4317344c03026cbee862ed4eec28493bac2a6feb": {
   "token": "0x01b595e3fce544d758e0faa4e50f823401810c04",
@@ -1295227,7 +1296571,15 @@
    "buys_h24": 6,
    "sells_h24": 6
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:09+00:00",
+   "liq_usd": 2961.4878,
+   "fdv_usd": 3048.83675,
+   "vol_h24": 106.9301980398,
+   "buys_h24": 0,
+   "sells_h24": 2,
+   "age_h": 26.4
+  }
  },
  "0xb1cfb08bb25927e507283631bb30e9215821dcd7": {
   "token": "0x494a0dd2df5eec644b25acb563dc399853bfa62c",
@@ -1295243,7 +1296595,15 @@
    "buys_h24": 87,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:09+00:00",
+   "liq_usd": 0.01954369557,
+   "fdv_usd": 0.6730153361,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 26.5
+  }
  },
  "0x56d4c1100654bca9816e8ca54ad086c15cbc0e2db07ceab0a1044d0e286041d8": {
   "token": "0x47b537f7c2c2183967fe5ba883291b8ada490db6",
@@ -1295259,7 +1296619,15 @@
    "buys_h24": 1,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:09+00:00",
+   "liq_usd": 0.007000663664,
+   "fdv_usd": 879882.624996718,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 26.5
+  }
  },
  "0x478af89e5ece4524117cc2c19c579ad5fea6edc085348154d13d14b2e9b67633": {
   "token": "0xa1d07be84428d97fe4ba1b1827f6916368f340de",
@@ -1295275,7 +1296643,15 @@
    "buys_h24": 0,
    "sells_h24": 2
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:09+00:00",
+   "liq_usd": 0.00688802124,
+   "fdv_usd": 200858.429998893,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 26.5
+  }
  },
  "0x73bfb8096cb2b71b423beb8601ef99603073317f5cf821450fc1a2d207474dcd": {
   "token": "0xfc6e817619a5c780c553fc8c0a546ab43daaf2ea",
@@ -1295291,7 +1296667,15 @@
    "buys_h24": 21,
    "sells_h24": 21
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:09+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 43713906.28,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 26.5
+  }
  },
  "0x92ada99836949f18b16c940f3e4ef49e04e7eaf1c9e0dd53c874f6cd5ddfe8c7": {
   "token": "0xfdddc5b8e2cdd7e1535f2d88e39b8a8ebc713b1d",
@@ -1295307,7 +1296691,15 @@
    "buys_h24": 3,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:09+00:00",
+   "liq_usd": 1063.6262,
+   "fdv_usd": 1056.9348,
+   "vol_h24": 53.0351396163,
+   "buys_h24": 0,
+   "sells_h24": 1,
+   "age_h": 26.6
+  }
  },
  "0x05d4433621556154ebcbcce7ebde3389f837c4a07ae8053a8c4bbf77ac18005b": {
   "token": "0x3fb1684ac127d6917dd5388505f87d18d16dec48",
@@ -1295323,7 +1296715,15 @@
    "buys_h24": 1,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:09+00:00",
+   "liq_usd": 7847.8623,
+   "fdv_usd": 7877.377347,
+   "vol_h24": 5.0041424826,
+   "buys_h24": 0,
+   "sells_h24": 1,
+   "age_h": 26.7
+  }
  },
  "0x90b893d94acb144d9460ed5836be39505df5aa541965c04475adc3958380f7e7": {
   "token": "0x49336e0934f3a49c37490c087c35dc77865a0087",
@@ -1295339,7 +1296739,15 @@
    "buys_h24": 1,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:09+00:00",
+   "liq_usd": 983.8381,
+   "fdv_usd": 967.1183082,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 26.7
+  }
  },
  "0xa435dbf599f82381950f38363cebb7db02a3e57c77e1acbed03cf918c4859edc": {
   "token": "0xed4c541de882d82b482c4615515c14902a18d256",
@@ -1295355,7 +1296763,15 @@
    "buys_h24": 25,
    "sells_h24": 25
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:09+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 89422755.71,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 26.7
+  }
  },
  "0x1310328412b17dfb826a699e8a7160b14d72be7943a01413e81dc4d470d29ea5": {
   "token": "0x0a3a1db20bfe6589fad3cf1c0aec1940f923c4fa",
@@ -1295371,7 +1296787,15 @@
    "buys_h24": 1,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:09+00:00",
+   "liq_usd": 7875.0482,
+   "fdv_usd": 7744.681847,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 26.7
+  }
  },
  "0xd36d95a641abb9f521c8c0d8ca7713cdbbd81585": {
   "token": "0x47fa5dc8d054b682c7b7c3948686bd2b555ce243",
@@ -1295387,7 +1296811,15 @@
    "buys_h24": 614,
    "sells_h24": 435
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:09+00:00",
+   "liq_usd": 5.1476,
+   "fdv_usd": 115497.0613,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 26.7
+  }
  },
  "0xa5e2c7f36fbad7582b23877f8dad6f138e37d88b50fe5ffe3a07528ffa123849": {
   "token": "0x13a95e44a9e17e59d078d313a001304479103ba3",
@@ -1295403,7 +1296835,15 @@
    "buys_h24": 0,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:09+00:00",
+   "liq_usd": 0.9652,
+   "fdv_usd": 99721181700.0,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 26.7
+  }
  },
  "0xfed238ba0becd9e0738933884cbd19c7d0911c35": {
   "token": "0xee094d07847cd531b27b7409fbb049d1247495e1",
@@ -1295419,7 +1296859,15 @@
    "buys_h24": 56,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:09+00:00",
+   "liq_usd": 0.01927142669,
+   "fdv_usd": 3.8604789558,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 26.7
+  }
  },
  "0xefb35e49fbd9f613c8ed4e59b188742fd1af14cb20d714f0103f74f18ce31de7": {
   "token": "0xc602f616fd202bcc695ad20e3d108913b8e39801",
@@ -1295435,7 +1296883,15 @@
    "buys_h24": 1,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:09+00:00",
+   "liq_usd": 97331.1233,
+   "fdv_usd": 95580.03471,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 26.8
+  }
  },
  "0x0a892a5f92cae309315877431acc15ad5142633b2412a88fedd9268f066781b7": {
   "token": "0xd4fd3ce47761319d8166a2cc34a177fd9369f054",
@@ -1295451,7 +1296907,15 @@
    "buys_h24": 1,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:09+00:00",
+   "liq_usd": 4022.8619,
+   "fdv_usd": 3950.190161,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 27.0
+  }
  },
  "0x171e78758ecba25c5d9bd683c13d4a8b52df096a9a0525c78746f5f7deb22cf4": {
   "token": "0x5aa12d987a253a9e3295b82699255a7d1c140087",
@@ -1295467,7 +1296931,15 @@
    "buys_h24": 1,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:09+00:00",
+   "liq_usd": 982.2295,
+   "fdv_usd": 964.5758872,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 27.0
+  }
  },
  "0xc753db266a53965d9bc4c9aefc69c12934daf7299570661b1985f46b38a59e4e": {
   "token": "0xaf6afaf9aeb75b19012479696f053a874bcce2f2",
@@ -1295483,7 +1296955,15 @@
    "buys_h24": 10,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:09+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 4840.941538,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 27.1
+  }
  },
  "0xbed8105ae4b33a182fc83745b19b485bb57a5c3e": {
   "token": "0x39dbed3a2bd333467115de45665cc57f813c4571",
@@ -1295499,7 +1296979,15 @@
    "buys_h24": 11,
    "sells_h24": 19
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:09+00:00",
+   "liq_usd": 1029.5232,
+   "fdv_usd": 78756049.6396075,
+   "vol_h24": 11789.4259643045,
+   "buys_h24": 52,
+   "sells_h24": 53,
+   "age_h": 27.1
+  }
  },
  "0xe2a24f095463082bce50b6887a841d3bd508ac9c3639b88e4d3aff8b95b6cb0f": {
   "token": "0xea06a81b54c59c205b6cc190cf0a20c774c0c896",
@@ -1295515,7 +1297003,15 @@
    "buys_h24": 1,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:09+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 1261.282677,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 27.2
+  }
  },
  "0x1d11fe7ea465c8a6c22dfb67256a7fd26a9d25138d516110fb1f0588d448fee5": {
   "token": "0x1f9860482fadf47c835c51682c8a5175631f1272",
@@ -1295531,7 +1297027,15 @@
    "buys_h24": 1,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:49:09+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 1353.340339,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 27.2
+  }
  },
  "0x056d039074fccd49a456f2ce0e2a25882e9d332caf13c6adec8668ed7484094b": {
   "token": "0x5ae84e9c4e4d6d915b141c41e073ab515613ae28",
@@ -1295547,7 +1297051,15 @@
    "buys_h24": 3,
    "sells_h24": 3
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:52+00:00",
+   "liq_usd": 7760.5137,
+   "fdv_usd": 7636.219835,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 27.3
+  }
  },
  "0xe0a2def662d2fa45d66202a68c487c534eef163a9ee450b4b3147e42ea3fd36a": {
   "token": "0xc0aef050bdaf9d313351b1f0f4bef3a3b3c600e5",
@@ -1295563,7 +1297075,15 @@
    "buys_h24": 4,
    "sells_h24": 3
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:52+00:00",
+   "liq_usd": 7638.2578,
+   "fdv_usd": 7597.551666,
+   "vol_h24": 560.1379087189,
+   "buys_h24": 7,
+   "sells_h24": 9,
+   "age_h": 27.3
+  }
  },
  "0xf716471787e213a96f984f2b9f6d32dfd8cb175c": {
   "token": "0xa0e3e9754e3b0d15308ad7386a9fe3354c22268d",
@@ -1295579,7 +1297099,15 @@
    "buys_h24": 4,
    "sells_h24": 7
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:52+00:00",
+   "liq_usd": 2649.2819,
+   "fdv_usd": 2607.685769,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 27.3
+  }
  },
  "0xf746bf924039db8a5e951ec22a863ddfa3f3a89dfd53afeb29f6b7dde683ac96": {
   "token": "0x12e9c01e16a83b088453af06c68717749c447006",
@@ -1295595,7 +1297123,15 @@
    "buys_h24": 1,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:52+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 1349.206078,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 27.3
+  }
  },
  "0x9a6313aa2ce07e8cb517685ce0e6875d407f8a4769ad7a3b7581ae50bc154538": {
   "token": "0xbf03eda8a97f072d93aecd07fd7ab919dfd66c4f",
@@ -1295611,7 +1297147,15 @@
    "buys_h24": 2,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:52+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 2613.722968,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 27.4
+  }
  },
  "0x3adcc20f1d456208440c2cc9b366191374f84fdccfc479fd0e14dc8c3d7ee711": {
   "token": "0xeb892ba7e22471dbf64f21853bcf4ae8d4160087",
@@ -1295627,7 +1297171,15 @@
    "buys_h24": 1,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:52+00:00",
+   "liq_usd": 982.9849,
+   "fdv_usd": 967.3928876,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 27.4
+  }
  },
  "0x784f393b600fb16638cee49bc15e1ea39f8a7586a8bb414767d372e6d4f46e49": {
   "token": "0xaf315d4cdb207859ea9b09caed67ff2fc67d4fff",
@@ -1295643,7 +1297195,15 @@
    "buys_h24": 1,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:52+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 1490.628252,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 27.4
+  }
  },
  "0x2797424326374b2192340b1ab7c4ad27e66bf97373c49bfc25958ca2161d95aa": {
   "token": "0x8ceb6231db7f4a82a4fd8e8a79821c398fe0be16",
@@ -1295659,7 +1297219,15 @@
    "buys_h24": 2,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:52+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 2013.724491,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 27.5
+  }
  },
  "0x38d0ddb97bac5e9addee44822ab50d8153575ea4586212e56d58eee550d5a397": {
   "token": "0xa11d0a8e93a529d69086bbcbd95ce61848fab54d",
@@ -1295675,7 +1297243,15 @@
    "buys_h24": 1,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:52+00:00",
+   "liq_usd": 7844.4842,
+   "fdv_usd": 7720.524413,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 27.5
+  }
  },
  "0xa4b09eaa3742f5a1f4ef4ddd267b8a2565ec44302a8b6b8b708044b6cadb8531": {
   "token": "0xab1a6a6d38c560af14a7c538dfa2f5f504af0e49",
@@ -1295691,7 +1297267,15 @@
    "buys_h24": 2,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:52+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 1928.926602,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 27.5
+  }
  },
  "0x791c1e08688fa78e1491654d3ec633257698ba2651882a72d7882d36cbcd4b17": {
   "token": "0x5ec4925e9909d50747d6a38dacb233817eb3f620",
@@ -1295707,7 +1297291,15 @@
    "buys_h24": 1,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:52+00:00",
+   "liq_usd": 7844.4842,
+   "fdv_usd": 7714.282492,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 27.5
+  }
  },
  "0xc3af7f094e328a42d1712b1a8e622d03b681a44a8bdd8ec5eeea9afa783b568f": {
   "token": "0x51250b135174ca09450ec01c4aff73cf69dbb590",
@@ -1295723,7 +1297315,15 @@
    "buys_h24": 3,
    "sells_h24": 2
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:52+00:00",
+   "liq_usd": 0.1609,
+   "fdv_usd": 278653313.314683,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 27.6
+  }
  },
  "0x2e515511cf1f41e5ed962914fc63797ac25fccadf6d7cee53ddaf59032734741": {
   "token": "0xca0665ab897d674b47589dddff4301f73bec4ec0",
@@ -1295739,7 +1297339,15 @@
    "buys_h24": 11,
    "sells_h24": 11
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:52+00:00",
+   "liq_usd": 7843.6799,
+   "fdv_usd": 7716.454139,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 27.6
+  }
  },
  "0x20da46b80bcde9cb92098bd844bf1a8cb48f0ccaf1a055cfa0400e200e2c0a07": {
   "token": "0xd1c94387a932c0580f99559a5e29cce283399597",
@@ -1295755,7 +1297363,15 @@
    "buys_h24": 2,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:52+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 1300.183471,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 27.6
+  }
  },
  "0x590a680913b05f2f122ac7d590d8b9ef973d2f6ba60e36fa8bd04a3530847915": {
   "token": "0xe04b568411bd99ec36db94b8cbed42a73d74aa85",
@@ -1295771,7 +1297387,15 @@
    "buys_h24": 18,
    "sells_h24": 20
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:52+00:00",
+   "liq_usd": 7844.1625,
+   "fdv_usd": 7715.163979,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 27.6
+  }
  },
  "0x73cedf301c1909c6ad24900a9e662ef81f88a6dceada883d4dfba35361db7060": {
   "token": "0xeeb5f37e0b11db6e332aff8d28ec7654237a2c3e",
@@ -1295787,7 +1297411,15 @@
    "buys_h24": 2,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:52+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 1211.739689,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 27.7
+  }
  },
  "0xecbf650e1a1973e19cc6d997fb7e88b35f1e9031a8f6f73fdc57cb55decc8edd": {
   "token": "0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -1295803,7 +1297435,15 @@
    "buys_h24": 10,
    "sells_h24": 21
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:52+00:00",
+   "liq_usd": 0.005890232686,
+   "fdv_usd": 1802721.22563008,
+   "vol_h24": 7231.1230297664,
+   "buys_h24": 22,
+   "sells_h24": 29,
+   "age_h": 27.7
+  }
  },
  "0x29bfc7658fe4ca8571f17350844070351c4b139e4b2d8ae06b97fb26681159a3": {
   "token": "0x30de7ae4c9578d110a97367ede9f7765cdce06ea",
@@ -1295819,7 +1297459,15 @@
    "buys_h24": 4,
    "sells_h24": 6
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:52+00:00",
+   "liq_usd": 0.005286465628,
+   "fdv_usd": 322580.764886356,
+   "vol_h24": 2607.3872316626,
+   "buys_h24": 6,
+   "sells_h24": 18,
+   "age_h": 27.7
+  }
  },
  "0x0ee067c9a51f51f1de4b26b8ef8c3f76cc794d32233aece0c465f717e738df97": {
   "token": "0x020bfc650a365f8bb26819deaabf3e21291018b4",
@@ -1295835,7 +1297483,15 @@
    "buys_h24": 6,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:52+00:00",
+   "liq_usd": 0.00643749706027568,
+   "fdv_usd": 53174545.8003806,
+   "vol_h24": 1380.5364073611,
+   "buys_h24": 7,
+   "sells_h24": 4,
+   "age_h": 27.7
+  }
  },
  "0xc43dcefaa4eb990735db7fba634a4315f44288a61f942017ac8cd5ca1a367a3e": {
   "token": "0x18e674231a58c239dc7daedcffe15ec3a24cff5c",
@@ -1295851,7 +1297507,15 @@
    "buys_h24": 8,
    "sells_h24": 6
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:52+00:00",
+   "liq_usd": 0.006139257185,
+   "fdv_usd": 2269730.95965091,
+   "vol_h24": 1054.9572938363,
+   "buys_h24": 4,
+   "sells_h24": 6,
+   "age_h": 27.7
+  }
  },
  "0x7f5fb888e49f39a62fd99b011ed0db42d27c9a3738b05f0cafdf552d1b16cab4": {
   "token": "0xaa07a0e9209e16ac99708c3ec70159c6ef3128a3",
@@ -1295867,7 +1297531,15 @@
    "buys_h24": 1,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:52+00:00",
+   "liq_usd": 0.00701143177263318,
+   "fdv_usd": 22933868.8085752,
+   "vol_h24": 0.0007428322649,
+   "buys_h24": 2,
+   "sells_h24": 2,
+   "age_h": 27.7
+  }
  },
  "0x1fb5f0e5abb97beb5a1509149cbb77ce626df52244e585368947a09e94b5a75f": {
   "token": "0x07ebb29a38fbcb41563817e5e19f2cec619c90d2",
@@ -1295883,7 +1297555,15 @@
    "buys_h24": 0,
    "sells_h24": 2
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:52+00:00",
+   "liq_usd": 0.00595716882092868,
+   "fdv_usd": 7641441.63998101,
+   "vol_h24": 1532.8725863682,
+   "buys_h24": 7,
+   "sells_h24": 3,
+   "age_h": 27.7
+  }
  },
  "0x49e8d0ca848355a62806c155cd3b072f776d6e4ce85a2c8666e3e2eb12933c9e": {
   "token": "0x6245e67affa44a23077f0ea7f981a8dc743a0c47",
@@ -1295899,7 +1297579,15 @@
    "buys_h24": 0,
    "sells_h24": 2
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:52+00:00",
+   "liq_usd": 0.00633747109995535,
+   "fdv_usd": 1781725.88889959,
+   "vol_h24": 6314.8619750672,
+   "buys_h24": 9,
+   "sells_h24": 6,
+   "age_h": 27.7
+  }
  },
  "0xff0f95176ab4373e3e90f6eb8e4a7156494558af5157d833c4200882673de1ba": {
   "token": "0xe8ffd7e24187f72afb08d75b1bb13088a989a791",
@@ -1295915,7 +1297603,15 @@
    "buys_h24": 1,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:52+00:00",
+   "liq_usd": 0.01579537999,
+   "fdv_usd": 2176731.67857558,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 27.7
+  }
  },
  "0xf5e52cf6378c70fa97703f84805ec53356cfd5120cfd0a0d51caef6458fc56f6": {
   "token": "0x1b3087297530ab0961c55b3b4b3db26b13b6bcf5",
@@ -1295931,7 +1297627,15 @@
    "buys_h24": 2,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:52+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 1376.938374,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 27.7
+  }
  },
  "0xeb9ea9ec6a496ed776ac7c90b4f17e7d05656578dad8a684954ac54212ee3b07": {
   "token": "0x7060d9b803ee8bb2a2dc3f4b0bb8caca88940087",
@@ -1295947,7 +1297651,15 @@
    "buys_h24": 1,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:52+00:00",
+   "liq_usd": 983.0338,
+   "fdv_usd": 966.7817469,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 27.7
+  }
  },
  "0x86ff491c29ae2690200f2869daf235e3eadcffdf3206ce67ac7758eb261c941f": {
   "token": "0x84184c01ad00970b56f8f43a272a13dd45c561ce",
@@ -1295963,7 +1297675,15 @@
    "buys_h24": 6,
    "sells_h24": 6
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:52+00:00",
+   "liq_usd": 7845.5418,
+   "fdv_usd": 7750.034354,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 27.7
+  }
  },
  "0x423662c8476efa54bbe27c396380a380a3d7d1a2b46daa7ac157f1b3b5926d6c": {
   "token": "0x32a3f7277e8a8b5b45683c95df536e1194667dc6",
@@ -1295979,7 +1297699,15 @@
    "buys_h24": 11,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:52+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 17299.02145,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 27.8
+  }
  },
  "0x409542e143984d3f3b0a13d51c148afc33f8e37c42a5ded0c19d1535748ad838": {
   "token": "0x461be6bded29c1a0b62eae2f8abdd3f6a00428ab",
@@ -1295995,7 +1297723,15 @@
    "buys_h24": 5,
    "sells_h24": 9
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:52+00:00",
+   "liq_usd": 7753.5966,
+   "fdv_usd": 7633.6461,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 27.8
+  }
  },
  "0x7ef40eb946dfe28b43cd80db199faa14c809de3e": {
   "token": "0x38288f28a0de4e7c4a595068e5fbbaf374bc1a6e",
@@ -1296011,7 +1297747,15 @@
    "buys_h24": 189,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:52+00:00",
+   "liq_usd": 0.02095645101,
+   "fdv_usd": 0.3614199829,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 27.9
+  }
  },
  "0x0721b9c7edb8ec8e3cc4b40b1642f0e126f7d57cd7faddb832b31fc47aa83ee1": {
   "token": "0x8f4792eaa0cb3d118ecf6595d374efcea8f64e57",
@@ -1296027,7 +1297771,15 @@
    "buys_h24": 11,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:49+00:00",
+   "liq_usd": 9.51498e-13,
+   "fdv_usd": 17741.11603,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 27.9
+  }
  },
  "0x6f2ab467fccd158fb46854b9ce5d685efd22e385397b9883d374850e619d277f": {
   "token": "0x6b781992ccb81e255d82153e2733483b17f75702",
@@ -1296043,7 +1297795,15 @@
    "buys_h24": 19,
    "sells_h24": 19
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:49+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 44314469.62,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 27.9
+  }
  },
  "0xaf75ac2df1a5bbc52c30cfdd904cb0501914e2c3ae5b5f97540e343424552507": {
   "token": "0x38d5d6a6a08650bee0470ee1b0db3416cf9a25ae",
@@ -1296059,7 +1297819,15 @@
    "buys_h24": 1,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:49+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 1060.798402,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 28.0
+  }
  },
  "0x6c3eaf12398792c072fa77f0ea9e86ecf890ebd9f485b14fbd8a82e19c315745": {
   "token": "0x187148e6fa6f41bf5bf22d543313521e3b951e18",
@@ -1296075,7 +1297843,15 @@
    "buys_h24": 3,
    "sells_h24": 3
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:49+00:00",
+   "liq_usd": 21682.7238,
+   "fdv_usd": 21486.76338,
+   "vol_h24": 0.00764948962,
+   "buys_h24": 0,
+   "sells_h24": 1,
+   "age_h": 28.0
+  }
  },
  "0x15fb3808a026b9978b63228bff7420dc7a2a6afcc81671ff3c5b0acbb9146f38": {
   "token": "0xcdf067271d4dd3ced741ebe951898e520be9f7f4",
@@ -1296091,7 +1297867,15 @@
    "buys_h24": 1,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:49+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 923.1330605,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 28.0
+  }
  },
  "0x098e2225d17d855249ed83fd5016b3500070a6df9cf5a412c5ce9de480fdbd61": {
   "token": "0xc8a918aaa0ec7d7483500c6e81f325fe99ed397e",
@@ -1296107,7 +1297891,15 @@
    "buys_h24": 3,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:49+00:00",
+   "liq_usd": 7883.7348,
+   "fdv_usd": 7793.307704,
+   "vol_h24": 189.4933739852,
+   "buys_h24": 2,
+   "sells_h24": 4,
+   "age_h": 28.0
+  }
  },
  "0xe4f24eb218005471cc1cdc96b673416478e0bd2d9bf4a40cfdd004d542225e02": {
   "token": "0x5dff4eade6b96fdc9b3ddf3d56ea032daee91e18",
@@ -1296123,7 +1297915,15 @@
    "buys_h24": 2,
    "sells_h24": 5
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:49+00:00",
+   "liq_usd": 20122.0309,
+   "fdv_usd": 19968.72893,
+   "vol_h24": 0.1856736905,
+   "buys_h24": 0,
+   "sells_h24": 1,
+   "age_h": 28.0
+  }
  },
  "0x5dab2460c19140344db0faf2d54a0c18bf438576e0f34d4bc4c4878bf3c2a259": {
   "token": "0x808425452806d474be95f57174a8735fddd90087",
@@ -1296139,7 +1297939,15 @@
    "buys_h24": 1,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:49+00:00",
+   "liq_usd": 983.8381,
+   "fdv_usd": 968.4639067,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 28.1
+  }
  },
  "0x0201205b9132892a5e08cf07675bf7f84e65906b391a67191ec648b7164238ca": {
   "token": "0xc07fe48dfe87bbf8b3328873974297c9481f1e18",
@@ -1296155,7 +1297963,15 @@
    "buys_h24": 3,
    "sells_h24": 5
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:49+00:00",
+   "liq_usd": 20131.6827,
+   "fdv_usd": 19981.21743,
+   "vol_h24": 0.6380233664,
+   "buys_h24": 0,
+   "sells_h24": 1,
+   "age_h": 28.1
+  }
  },
  "0x411e29db1c073e7cbdf2c6e62633c09190f8fdde546a6ad520b4e9027d352227": {
   "token": "0x411e699faa40f4166e18910b113608dc342d383a",
@@ -1296171,7 +1297987,15 @@
    "buys_h24": 2,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:49+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 1401.309115,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 28.1
+  }
  },
  "0xec5c2f8bfbc76041b1799254a9ba640d367724c6c7bb4eb12db53c9f171273a5": {
   "token": "0x5c21b8237122177c622c9fdb22b08b38d1d6d05a",
@@ -1296187,7 +1298011,15 @@
    "buys_h24": 1,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:49+00:00",
+   "liq_usd": 97418.6328,
+   "fdv_usd": 96028.16149,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 28.1
+  }
  },
  "0x6d5f79a8ed79cab2f03bc14a6e556fdc9bf5c493f65f01edfedfe16b3f64983c": {
   "token": "0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec",
@@ -1296203,7 +1298035,15 @@
    "buys_h24": 1,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:49+00:00",
+   "liq_usd": 0.0158261165147308,
+   "fdv_usd": 20909748.0197142,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 28.1
+  }
  },
  "0xdf56458696717fa119662ab9fea5477980c8d26aa786d6e1f29c856bad75ecc9": {
   "token": "0xbbe4bce131545aef5b9680a276a6de89a5bb36ac",
@@ -1296219,7 +1298059,15 @@
    "buys_h24": 4,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:49+00:00",
+   "liq_usd": 4027.0443,
+   "fdv_usd": 4046.536082,
+   "vol_h24": 2.7706673382,
+   "buys_h24": 1,
+   "sells_h24": 2,
+   "age_h": 28.1
+  }
  },
  "0xdc0ec0366042e66aed3ee9858b8ad66790a33d68de7a07375cb98446f63779a6": {
   "token": "0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -1296235,7 +1298083,15 @@
    "buys_h24": 1,
    "sells_h24": 0
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:49+00:00",
+   "liq_usd": 0.003404510213,
+   "fdv_usd": 1844214.47693315,
+   "vol_h24": 2545.2960631815,
+   "buys_h24": 4,
+   "sells_h24": 5,
+   "age_h": 28.1
+  }
  },
  "0xe7b8ed9fc7b8a08a21d709b70c0e48fb4a44fcab3fa440afdfab57af6b5b5511": {
   "token": "0x42e4c3f264f6c75c07df2e0cc816eb4feeb69da1",
@@ -1296251,7 +1298107,15 @@
    "buys_h24": 0,
    "sells_h24": 2
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:49+00:00",
+   "liq_usd": 0.006659754235,
+   "fdv_usd": 99206.75692,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 28.1
+  }
  },
  "0x84e5372995d2a52b8ea8b7dc7dcad4b1309dceb6f39481b5a01cde217842c11d": {
   "token": "0x45242320dbb855eea8fd36804c6487e10e97fcf9",
@@ -1296267,7 +1298131,15 @@
    "buys_h24": 17,
    "sells_h24": 4
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:49+00:00",
+   "liq_usd": 0.0172588210066998,
+   "fdv_usd": 2730303.01549942,
+   "vol_h24": 2560.3085043419,
+   "buys_h24": 3,
+   "sells_h24": 1,
+   "age_h": 28.1
+  }
  },
  "0x157b5d38b8e1e4a00aa209c06a242a8466f2674a47d1c16c303a44013bfe6805": {
   "token": "0xb256c4de221837cbae160cb3c7f2069b6587106d",
@@ -1296283,7 +1298155,15 @@
    "buys_h24": 19,
    "sells_h24": 20
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:49+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 90845398.584,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 28.2
+  }
  },
  "0xefe14f53a6768bb0b6a58039063151f4b0136923dd7ece3d39fe191930459e1d": {
   "token": "0xf1b0dd16b3b3012bf048bf3c236694c64030ae0b",
@@ -1296299,7 +1298179,15 @@
    "buys_h24": 578,
    "sells_h24": 456
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:49+00:00",
+   "liq_usd": 74979.3703,
+   "fdv_usd": 106882.5425,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 28.2
+  }
  },
  "0x8d04b384f49d8fc29696ce4494f8dc44839927961e6c25a0ff77c769205e96af": {
   "token": "0x539184719948fc6b45640686887345d16af4999e",
@@ -1296315,7 +1298203,15 @@
    "buys_h24": 1,
    "sells_h24": 1
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:49+00:00",
+   "liq_usd": 7891.1345,
+   "fdv_usd": 7773.501424,
+   "vol_h24": 0.0,
+   "buys_h24": 0,
+   "sells_h24": 0,
+   "age_h": 28.2
+  }
  },
  "0x77002688a700776d752839b1f1c9c0d9fcc76d247927028b954670d4425d1648": {
   "token": "0xe9000fd3c9105bd5ddb01ec55f74108b29b81e18",
@@ -1296331,7 +1298227,15 @@
    "buys_h24": 2,
    "sells_h24": 2
   },
-  "outcome": null
+  "outcome": {
+   "at": "2027-01-01T20:48:49+00:00",
+   "liq_usd": 20787.682,
+   "fdv_usd": 20571.9262,
+   "vol_h24": 314.3454135722,
+   "buys_h24": 0,
+   "sells_h24": 3,
+   "age_h": 28.2
+  }
  },
  "0xd2b96febc6842c1ca3c018ddceb6a736beeee4b1faed66c53a0624d4c0b6b30a": {
   "token": "0x2d3398dce9b5497636359b671cad39bcce750087",
@@ -1300330,6 +1302234,3206 @@
    "vol_h24": 62.6536596055,
    "buys_h24": 0,
    "sells_h24": 6
+  },
+  "outcome": null
+ },
+ "0xcfceaac975ca2fb92b8669a98aba60ddab56312a317ab130bd4f7d3f8ab12e31": {
+  "token": "0xfc85215cfcd226928a84e9a7c7615be951895457",
+  "name": "WSB / SLV",
+  "symbol": "WSB",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:42:41Z",
+  "first": {
+   "at": "2027-01-01T20:46:23+00:00",
+   "liq_usd": 5027.482,
+   "fdv_usd": 5027.131329,
+   "vol_h24": 31.5052581144,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x08a5e9518df478bf12056c8c14aac87afce8cf7d072c0512368c9bf717815939": {
+  "token": "0x30c9c51e06faa8cc71e4c101a69a9ed8d01ee91a",
+  "name": "HOODER / USDG 60.1%",
+  "symbol": "HOODER",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:39:46Z",
+  "first": {
+   "at": "2027-01-01T20:46:23+00:00",
+   "liq_usd": 0.6423,
+   "fdv_usd": 6621.413523,
+   "vol_h24": 0.08780871999,
+   "buys_h24": 0,
+   "sells_h24": 1
+  },
+  "outcome": null
+ },
+ "0xb5325243516374b3ba4947e07f7d4f03763cfe84fe89103e022551e02267c9b3": {
+  "token": "0x898088924dbcfbda6ee19c426f46196d32577777",
+  "name": "POOP / WETH 1%",
+  "symbol": "POOP",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:38:34Z",
+  "first": {
+   "at": "2027-01-01T20:46:23+00:00",
+   "liq_usd": 29566.7747,
+   "fdv_usd": 121513.1455,
+   "vol_h24": 31608.8141043254,
+   "buys_h24": 117,
+   "sells_h24": 98
+  },
+  "outcome": null
+ },
+ "0xbf0a97646e1c1d62e1195cf735836c8b331a42aeb30ec4eef5c25b9f933147d6": {
+  "token": "0x05551c3c60bf0ac4b15a3b121a2985e655c81d60",
+  "name": "Hemmy / WETH 1%",
+  "symbol": "Hemmy",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:38:22Z",
+  "first": {
+   "at": "2027-01-01T20:46:23+00:00",
+   "liq_usd": 26805.6014,
+   "fdv_usd": 172345.1391,
+   "vol_h24": 43446.6239521075,
+   "buys_h24": 117,
+   "sells_h24": 95
+  },
+  "outcome": null
+ },
+ "0x3470e6971fe1dab8ebbb1423c59e682921d3be9f1c41e344e99c5c69a6623290": {
+  "token": "0xdc728d5860e8d5f48263179f33d4371d00800087",
+  "name": "SHITCOIN / WETH",
+  "symbol": "SHITCOIN",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:37:21Z",
+  "first": {
+   "at": "2027-01-01T20:46:23+00:00",
+   "liq_usd": 982.8245,
+   "fdv_usd": 982.7574134,
+   "vol_h24": 4.7682459,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x4fdd0fcaab26d628c81862429172149e4371125503c3c8a48e0fe024daa16ef3": {
+  "token": "0xaf166e0f7ce15996c8812253d1deba5cb6d97777",
+  "name": "Hemmy / WETH 1%",
+  "symbol": "Hemmy",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:36:04Z",
+  "first": {
+   "at": "2027-01-01T20:46:23+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 63598.04201,
+   "vol_h24": 10081.1543203632,
+   "buys_h24": 44,
+   "sells_h24": 37
+  },
+  "outcome": null
+ },
+ "0x606a12418acc992c93b58a7dcc0c8c5648f1f9b80735c5c88664c74a7078637c": {
+  "token": "0x58d40e69e60cfad0c2fe3bb31b937ddfb42b8017",
+  "name": "LM / WETH 1%",
+  "symbol": "LM",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:36:02Z",
+  "first": {
+   "at": "2027-01-01T20:46:23+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 65757.8476,
+   "vol_h24": 12865.5996765477,
+   "buys_h24": 43,
+   "sells_h24": 33
+  },
+  "outcome": null
+ },
+ "0x9d03a1dec1a8de6c134465036fe3a8ba61edd2d4": {
+  "token": "0x8ee08170e66995ea628b0fee3f95959b0f97ed48",
+  "name": "MMTEST4 / WETH 1%",
+  "symbol": "MMTEST4",
+  "dex": "uniswap-v3-robinhood",
+  "created": "2027-01-01T20:34:16Z",
+  "first": {
+   "at": "2027-01-01T20:46:23+00:00",
+   "liq_usd": 3.21134e-15,
+   "fdv_usd": 0.1679327844,
+   "vol_h24": 0.009505417895,
+   "buys_h24": 4,
+   "sells_h24": 1
+  },
+  "outcome": null
+ },
+ "0x94ba27e5daa912039de5e8759e550678e5063bc8f383f68db9242cd09595a72b": {
+  "token": "0xf1188517fedd3782cd327a429e22ecdb61cfedf2",
+  "name": "Hemmy / WETH 1%",
+  "symbol": "Hemmy",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:33:27Z",
+  "first": {
+   "at": "2027-01-01T20:46:23+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 62784.78363,
+   "vol_h24": 12717.3081241489,
+   "buys_h24": 49,
+   "sells_h24": 35
+  },
+  "outcome": null
+ },
+ "0x920afc2e7d96e0b01b09e85db0268470460fe4cbfc910017500816f5cbe52b96": {
+  "token": "0xedbf91223639800bcd5756815caf908df3b890be",
+  "name": "PRIORS / WETH",
+  "symbol": "PRIORS",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:31:22Z",
+  "first": {
+   "at": "2027-01-01T20:46:23+00:00",
+   "liq_usd": 0.01499878755,
+   "fdv_usd": 1037671.9063272,
+   "vol_h24": 0.2501510517,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x0eaf6e6ba9725b43d557df785e6a2dc4296895f45ba739a86cbbe9a4834068e8": {
+  "token": "0xbe465dc13a15757ecbcafe85c270dac46530c486",
+  "name": "RECEIPT / WETH",
+  "symbol": "RECEIPT",
+  "dex": "pons-v3",
+  "created": "2027-01-01T20:30:40Z",
+  "first": {
+   "at": "2027-01-01T20:46:23+00:00",
+   "liq_usd": 7885.7174,
+   "fdv_usd": 7881.880745,
+   "vol_h24": 230.7396968656,
+   "buys_h24": 1,
+   "sells_h24": 2
+  },
+  "outcome": null
+ },
+ "0xf55b458f7c7bcff10a7e395e69e2b54cba8d208d": {
+  "token": "0xa202ce2f70fa79a6b3bdf3a11f9773aa9c71bd26",
+  "name": "SHAREHOLDER / WETH 0.01%",
+  "symbol": "SHAREHOLDER",
+  "dex": "uniswap-v3-robinhood",
+  "created": "2027-01-01T20:29:54Z",
+  "first": {
+   "at": "2027-01-01T20:46:23+00:00",
+   "liq_usd": 3.209940029e-15,
+   "fdv_usd": 5866.704089,
+   "vol_h24": 7.0868385259,
+   "buys_h24": 6,
+   "sells_h24": 2
+  },
+  "outcome": null
+ },
+ "0x586623bc028508b2e2e9dcc1865ebe03b4ee2204f70ffe4346f427d249c35d34": {
+  "token": "0x656f19bfb7d397b7f65127cf764027f046927777",
+  "name": "LM / WETH 1%",
+  "symbol": "LM",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:28:31Z",
+  "first": {
+   "at": "2027-01-01T20:46:23+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 125021.7871,
+   "vol_h24": 28319.4089510908,
+   "buys_h24": 113,
+   "sells_h24": 91
+  },
+  "outcome": null
+ },
+ "0x9549664a134dbb6581e71d63c67be381b4372dfc4dec522d5534be27f18ca79a": {
+  "token": "0xed54572bac52476eeac2763ffc70205334f836fa",
+  "name": "Hemmy / WETH 1%",
+  "symbol": "Hemmy",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:28:22Z",
+  "first": {
+   "at": "2027-01-01T20:46:23+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 132568.1888,
+   "vol_h24": 24946.5863627097,
+   "buys_h24": 91,
+   "sells_h24": 65
+  },
+  "outcome": null
+ },
+ "0xe3e6c0d8a89d77b0b2040f7df2d86d0a9841c182": {
+  "token": "0xac19fe40aae25dd1c1a0065a8ba63af9c95185ae",
+  "name": "SHAREHOLDER / WETH 0.01%",
+  "symbol": "SHAREHOLDER",
+  "dex": "uniswap-v3-robinhood",
+  "created": "2027-01-01T20:25:41Z",
+  "first": {
+   "at": "2027-01-01T20:46:23+00:00",
+   "liq_usd": 3.213700012e-15,
+   "fdv_usd": 5868.511921,
+   "vol_h24": 1.7498943,
+   "buys_h24": 2,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x1cdc5d7f31a3f8f2e5f8de65542a61288f69b6b4e609a55fb48aacd08774624e": {
+  "token": "0x69f5755d37f2b340d7fdebf198b3b5a9af5135bd",
+  "name": "LM / WETH 1%",
+  "symbol": "LM",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:23:23Z",
+  "first": {
+   "at": "2027-01-01T20:46:23+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 118635.3478,
+   "vol_h24": 25809.7166384482,
+   "buys_h24": 89,
+   "sells_h24": 69
+  },
+  "outcome": null
+ },
+ "0x56fd486fc7072c90a777bae72be2a9bcc2d17c096590fda283fb78e942b47f45": {
+  "token": "0x68aff8b2babdff5117db39c025859a17b42e1e18",
+  "name": "BIRD / NVDA",
+  "symbol": "BIRD",
+  "dex": "long-xyz",
+  "created": "2027-01-01T20:23:19Z",
+  "first": {
+   "at": "2027-01-01T20:46:23+00:00",
+   "liq_usd": 20466.2241,
+   "fdv_usd": 20470.41233,
+   "vol_h24": 1062.1918125565,
+   "buys_h24": 2,
+   "sells_h24": 4
+  },
+  "outcome": null
+ },
+ "0x8fce3cd374a57aa0ed1bbce9f5c8e0c9c1de3781a4cad652dfe128fdd84ee346": {
+  "token": "0x0ff9072a1ead154d92c2d2fef16afba6028ce2b2",
+  "name": "OPTIMUS / USDG",
+  "symbol": "OPTIMUS",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:22:04Z",
+  "first": {
+   "at": "2027-01-01T20:46:23+00:00",
+   "liq_usd": 0.00251686654621689,
+   "fdv_usd": 1260053.07284694,
+   "vol_h24": 497.3760538258,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xed5a9dd4d8069c3e930497d89bff9e23be4a4a54": {
+  "token": "0x0d56d24d6edc39e12d1bcda3108757c87bdfd911",
+  "name": "SHAREHOLDER / WETH 0.01%",
+  "symbol": "SHAREHOLDER",
+  "dex": "uniswap-v3-robinhood",
+  "created": "2027-01-01T20:20:24Z",
+  "first": {
+   "at": "2027-01-01T20:46:23+00:00",
+   "liq_usd": 3.217100012e-15,
+   "fdv_usd": 5874.179046,
+   "vol_h24": 1.68796089,
+   "buys_h24": 2,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x4d7faf37ad3ab82522579e572c5865d707f0573d": {
+  "token": "0x9d6ddc411db72916c27b401208d10b360555b542",
+  "name": "MOONCAT / WETH",
+  "symbol": "MOONCAT",
+  "dex": "uniswap-v2-robinhood",
+  "created": "2027-01-01T20:18:52Z",
+  "first": {
+   "at": "2027-01-01T20:46:23+00:00",
+   "liq_usd": 191252.1628,
+   "fdv_usd": 103562.24541,
+   "vol_h24": 7183.7179898,
+   "buys_h24": 46,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xc5c6ea318900d22e61ba760660b99060556e14d13abb922e601db0ad462d69b7": {
+  "token": "0xec8890e119758041a239e796795757ce34f47777",
+  "name": "Hemmy / WETH 1%",
+  "symbol": "Hemmy",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:18:32Z",
+  "first": {
+   "at": "2027-01-01T20:46:25+00:00",
+   "liq_usd": 4.95147610484436e-14,
+   "fdv_usd": 126212.8941,
+   "vol_h24": 29644.0025953369,
+   "buys_h24": 125,
+   "sells_h24": 107
+  },
+  "outcome": null
+ },
+ "0x0661892f4150258c8c6e8330b57f943031ee56867876f8defaa7fdcee1d0a571": {
+  "token": "0x3a084696194da6132c920b649db328ae0671673c",
+  "name": "LM / WETH 1%",
+  "symbol": "LM",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:18:20Z",
+  "first": {
+   "at": "2027-01-01T20:46:25+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 135490.7937,
+   "vol_h24": 26959.6976582373,
+   "buys_h24": 92,
+   "sells_h24": 68
+  },
+  "outcome": null
+ },
+ "0x7778ad107b1369e0afc841156e34a37b242506a6494295e82748aef3f8cb0701": {
+  "token": "0x33bb4b3413216b901692c9f55499b39bdb7e0087",
+  "name": "MINE / WETH",
+  "symbol": "MINE",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:17:07Z",
+  "first": {
+   "at": "2027-01-01T20:46:25+00:00",
+   "liq_usd": 982.8245,
+   "fdv_usd": 983.8592486,
+   "vol_h24": 9.5558265,
+   "buys_h24": 1,
+   "sells_h24": 1
+  },
+  "outcome": null
+ },
+ "0x125683b09568f05d61fc650b8c4ab799229594661693197c42f103fa2a4b4810": {
+  "token": "0x8f22f534aa4742079abaadc5fbc3da9f39e31e18",
+  "name": "LLAMA / NVDA",
+  "symbol": "LLAMA",
+  "dex": "long-xyz",
+  "created": "2027-01-01T20:12:40Z",
+  "first": {
+   "at": "2027-01-01T20:46:25+00:00",
+   "liq_usd": 20389.6341,
+   "fdv_usd": 20452.19668,
+   "vol_h24": 1925.6375783254,
+   "buys_h24": 6,
+   "sells_h24": 10
+  },
+  "outcome": null
+ },
+ "0x986b6f9507dd5fbdbd828782b9891052b0f07cf811f55dd4cb4016b311091a14": {
+  "token": "0x40ee90a66e8b707488fb44b73e3c426febae9bf8",
+  "name": "ORBLIVION / WETH",
+  "symbol": "ORBLIVION",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:11:11Z",
+  "first": {
+   "at": "2027-01-01T20:46:25+00:00",
+   "liq_usd": 0.01608468253,
+   "fdv_usd": 11081.72026,
+   "vol_h24": 9.816711955e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x6c8d5fbc4f52d8630b6c4a63d7758bd78c2dd87e60e521766fad40c08b088381": {
+  "token": "0xaead3b6b04882b56a2dc9abbf49af407fe1ad901",
+  "name": "MVA / WETH",
+  "symbol": "MVA",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:11:11Z",
+  "first": {
+   "at": "2027-01-01T20:46:25+00:00",
+   "liq_usd": 0.01608468253,
+   "fdv_usd": 77035.02217,
+   "vol_h24": 9.816711955e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xeec8660a272c25cad11b6b2e4bde6771e37eb6c722270f6ddd4d37c3650e942a": {
+  "token": "0x89da5167eb1a0067f9b3e39a544ef8d4b9c41e18",
+  "name": "SIT / WETH",
+  "symbol": "SIT",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:11:11Z",
+  "first": {
+   "at": "2027-01-01T20:46:25+00:00",
+   "liq_usd": 0.01608468253,
+   "fdv_usd": 131189.586409161,
+   "vol_h24": 9.816711955e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xc5e1a2cc8864a333e79b117aa8382f51e3e6f0ebd674cb18e8e84bfcc6fa2360": {
+  "token": "0x3fcd140c68d067c6a71ca328a90fe8d688b81e18",
+  "name": "SI / WETH",
+  "symbol": "SI",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:11:11Z",
+  "first": {
+   "at": "2027-01-01T20:46:25+00:00",
+   "liq_usd": 0.01608468253,
+   "fdv_usd": 61671.6395266456,
+   "vol_h24": 9.816711955e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xf76999abf3f979d996d55bfa89c1efafd452f5f3c83150bb5d6ed37e7662f33c": {
+  "token": "0x109b383a42305dc48855b9b791c202002c6b391f",
+  "name": "ORBANCY / WETH",
+  "symbol": "ORBANCY",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:11:11Z",
+  "first": {
+   "at": "2027-01-01T20:46:25+00:00",
+   "liq_usd": 0.01608468253,
+   "fdv_usd": 10420.4594281305,
+   "vol_h24": 9.816711955e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xa7d0a29bc3ef49a208307af692a325ec4c827c4453c6a0908156d12e2df69d0d": {
+  "token": "0x4e74eaa2d6006d0d5195a870037d0fbf0e33b928",
+  "name": "KIVO / WETH",
+  "symbol": "KIVO",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:11:11Z",
+  "first": {
+   "at": "2027-01-01T20:46:25+00:00",
+   "liq_usd": 0.01608468253,
+   "fdv_usd": 42642.41713,
+   "vol_h24": 9.816711955e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x1e7da2007af607298bbfccf963441276995b47f5fe1eac90c3118fe9d84ca341": {
+  "token": "0x5e900b41adaba86881a07c2e7f5f761e601f027c",
+  "name": "OCTIO / WETH",
+  "symbol": "OCTIO",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:11:11Z",
+  "first": {
+   "at": "2027-01-01T20:46:25+00:00",
+   "liq_usd": 0.01608468253,
+   "fdv_usd": 46109.81629,
+   "vol_h24": 9.816711955e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xa1fc030f28de6201aefc0b640e7de7c9c36ed53d64ca15bc2beeb6bca9832d2e": {
+  "token": "0xf51fb54de60f6e16252e852a5ed0e60b8307606a",
+  "name": "NVDAx3L / WETH",
+  "symbol": "NVDAx3L",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:11:11Z",
+  "first": {
+   "at": "2027-01-01T20:46:25+00:00",
+   "liq_usd": 0.01608468253,
+   "fdv_usd": 71480.0991859203,
+   "vol_h24": 9.816711955e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x54cde138bfc018d66d4a390bce42ca2afbdf5bd27c8900ab09d919348a22aa8c": {
+  "token": "0xfe936755185353b63a81dd72b47533eb6021018e",
+  "name": "QUOTUM / USDG",
+  "symbol": "QUOTUM",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:11:05Z",
+  "first": {
+   "at": "2027-01-01T20:46:25+00:00",
+   "liq_usd": 0.01499328805,
+   "fdv_usd": 101353.753946774,
+   "vol_h24": 0.2502178583,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x8b3e6ef64e328489be758051e81bc4e83a74d12984e7c8b4a75d7ba585886ec4": {
+  "token": "0x42afa2124ca5a2b83898e46b2da9a190995b1e18",
+  "name": "SCHIFFY / USDG",
+  "symbol": "SCHIFFY",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:11:05Z",
+  "first": {
+   "at": "2027-01-01T20:46:25+00:00",
+   "liq_usd": 0.015014141574052,
+   "fdv_usd": 677774.513422821,
+   "vol_h24": 0.2502837189,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x0b6d3063a6cf14fe09944421a876384c3becea31": {
+  "token": "0x23a12b6f4b0c5b4e6e8eb15f0f8243d5b205a527",
+  "name": "MMTEST3 / WETH 1%",
+  "symbol": "MMTEST3",
+  "dex": "uniswap-v3-robinhood",
+  "created": "2027-01-01T20:10:46Z",
+  "first": {
+   "at": "2027-01-01T20:46:25+00:00",
+   "liq_usd": 4.83504e-15,
+   "fdv_usd": 0.1685903023,
+   "vol_h24": 0.009603738763,
+   "buys_h24": 5,
+   "sells_h24": 2
+  },
+  "outcome": null
+ },
+ "0x605bbdd87aea6020eb949f5076f713226e6eac00ce47e355122755095fe90f95": {
+  "token": "0x0ddcab9ae04bda0c87ecc1640636fa11e8e613e8",
+  "name": "TEXEL / WETH",
+  "symbol": "TEXEL",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:10:43Z",
+  "first": {
+   "at": "2027-01-01T20:46:25+00:00",
+   "liq_usd": 0.0160835848,
+   "fdv_usd": 190941.760350381,
+   "vol_h24": 9.816041993e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xb77f81440db24ecad0f25a1fef85c8787225edacff9b39cca79800bcb34b2c6e": {
+  "token": "0x6511c233790ec10f7d673c64dc82c3f941d57828",
+  "name": "OAK / WETH",
+  "symbol": "OAK",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:10:43Z",
+  "first": {
+   "at": "2027-01-01T20:46:25+00:00",
+   "liq_usd": 0.0160835848,
+   "fdv_usd": 279321.890823972,
+   "vol_h24": 9.816041993e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x148436990ecab3dd268b0987f32749cd06d3b9130fe44977959a3fe0298e5604": {
+  "token": "0x20429af7ca3b0ce4d99edbaa0693f26c5df05195",
+  "name": "QHOOKS / WETH",
+  "symbol": "QHOOKS",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:10:43Z",
+  "first": {
+   "at": "2027-01-01T20:46:25+00:00",
+   "liq_usd": 0.0160835848,
+   "fdv_usd": 109384.608865534,
+   "vol_h24": 9.816041993e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xc32d33fed1c6ae53e46e7b0ea2e60883649baba2dd13ed5592535eabaf79e230": {
+  "token": "0x72190344f83c95d0470405429f375f68774b53bc",
+  "name": "FRANK / WETH",
+  "symbol": "FRANK",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:10:43Z",
+  "first": {
+   "at": "2027-01-01T20:46:25+00:00",
+   "liq_usd": 0.0160835848,
+   "fdv_usd": 80340.601170833,
+   "vol_h24": 9.816041993e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xc22ae943fe3f7d6f30c4bb6f999649649118ed8af1b0824a8f5a3c84d1859a8d": {
+  "token": "0x7e21e220670419b98dfa9edbb56c9a2ee7961e18",
+  "name": "DECLAWDE / WETH",
+  "symbol": "DECLAWDE",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:10:43Z",
+  "first": {
+   "at": "2027-01-01T20:46:25+00:00",
+   "liq_usd": 0.01608468253,
+   "fdv_usd": 124455.6855,
+   "vol_h24": 9.816041993e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xdf7557d950683ac314c24f06e59774e1170dd86c98259ea248bfc0e530221669": {
+  "token": "0xf733c4b7247d334060be639117a0610ef5227423",
+  "name": "OCAT / WETH",
+  "symbol": "OCAT",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:10:43Z",
+  "first": {
+   "at": "2027-01-01T20:46:28+00:00",
+   "liq_usd": 0.0160835848,
+   "fdv_usd": 26003.99628,
+   "vol_h24": 9.816041993e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xeb78ae224fbb2874a91acfa8b03c12751bcf78bb45b21cce8a2c6c4541fc7917": {
+  "token": "0x6db6dcf8ae8cafbcd5b93d794665a97eb9efa85d",
+  "name": "ALAMAYO / WETH",
+  "symbol": "ALAMAYO",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:10:43Z",
+  "first": {
+   "at": "2027-01-01T20:46:28+00:00",
+   "liq_usd": 0.0160835848,
+   "fdv_usd": 512853.016802304,
+   "vol_h24": 9.816041993e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xcb5af246071c2538613fbe8677648c8f800b0f70cbba21ee466cb80969d00650": {
+  "token": "0x511f76a3de41f000ec11ea4fd212fb3587c6cef3",
+  "name": "DARWIN / WETH",
+  "symbol": "DARWIN",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:10:43Z",
+  "first": {
+   "at": "2027-01-01T20:46:28+00:00",
+   "liq_usd": 0.0160835848,
+   "fdv_usd": 290670.136483534,
+   "vol_h24": 9.816041993e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xacc040b0109b0178ab82840d8ccc80f3561d5250ed0835a7b6185fa04b73ea7c": {
+  "token": "0xdee52f2ab639b6942b0d0f0565400b93b7a0fbe5",
+  "name": "HARMONIC / WETH",
+  "symbol": "HARMONIC",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:10:43Z",
+  "first": {
+   "at": "2027-01-01T20:46:28+00:00",
+   "liq_usd": 0.0160835848,
+   "fdv_usd": 287360.762963577,
+   "vol_h24": 9.816041993e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x30e9e23187db8c670389f19c6937542135f0c0e4da922401b46ba62ca8e3d506": {
+  "token": "0x812486eaea648819853f8e372dc9f1516c7868bd",
+  "name": "UBIK / WETH",
+  "symbol": "UBIK",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:10:41Z",
+  "first": {
+   "at": "2027-01-01T20:46:28+00:00",
+   "liq_usd": 0.0158537212247423,
+   "fdv_usd": 2189781.65452823,
+   "vol_h24": 14.4340704771,
+   "buys_h24": 1,
+   "sells_h24": 2
+  },
+  "outcome": null
+ },
+ "0x5f2936248be745530a48249670f5aa50998742a2d565fcb9d02a9f5d040ead6f": {
+  "token": "0x98096d17e191b3da1d5f99a6d7b3584351b11e18",
+  "name": "BONER / WETH",
+  "symbol": "BONER",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:10:41Z",
+  "first": {
+   "at": "2027-01-01T20:46:28+00:00",
+   "liq_usd": 0.0160835848,
+   "fdv_usd": 3839988.93160266,
+   "vol_h24": 9.816041993e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x58201cc6333a3e389fe7f3b4f6c9cc8ed8544d1fd0fed133e68ffaf6b2afd3a8": {
+  "token": "0xedbf91223639800bcd5756815caf908df3b890be",
+  "name": "PRIORS / WETH",
+  "symbol": "PRIORS",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:10:41Z",
+  "first": {
+   "at": "2027-01-01T20:46:28+00:00",
+   "liq_usd": 0.0160835848,
+   "fdv_usd": 1039385.11774111,
+   "vol_h24": 9.816041993e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x6f7d4765716cdf2aaced70475eb1c072a4704dcd71f319288a9cb537d9c397b4": {
+  "token": "0x47b537f7c2c2183967fe5ba883291b8ada490db6",
+  "name": "OFFROUTER / WETH",
+  "symbol": "OFFROUTER",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:10:41Z",
+  "first": {
+   "at": "2027-01-01T20:46:28+00:00",
+   "liq_usd": 0.015014266198362,
+   "fdv_usd": 741149.732929161,
+   "vol_h24": 613.059375447,
+   "buys_h24": 1,
+   "sells_h24": 4
+  },
+  "outcome": null
+ },
+ "0x935b44b21e8551573bee1a97cf8e745a83880dc93fecc722c4172ace3396293f": {
+  "token": "0xdab0e8ce3b999d16898709a6dfc44c953bfc43b1",
+  "name": "GIWA / WETH",
+  "symbol": "GIWA",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:10:41Z",
+  "first": {
+   "at": "2027-01-01T20:46:28+00:00",
+   "liq_usd": 0.0160835848,
+   "fdv_usd": 588130.246451098,
+   "vol_h24": 9.816041993e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xf9952f6d1ce4ec4e5e192b9443f999b67e9b08412fe124b1234bbdc8b57c8bbb": {
+  "token": "0x18e674231a58c239dc7daedcffe15ec3a24cff5c",
+  "name": "HOOKR / WETH",
+  "symbol": "HOOKR",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:10:41Z",
+  "first": {
+   "at": "2027-01-01T20:46:28+00:00",
+   "liq_usd": 0.0160835848,
+   "fdv_usd": 2312013.8784973,
+   "vol_h24": 9.816041993e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x5e77a18ad0e9b28bcc105c7fdafeb4c6278785813fec605e23b5f90eb28d85fb": {
+  "token": "0x30de7ae4c9578d110a97367ede9f7765cdce06ea",
+  "name": "PANGEA / WETH",
+  "symbol": "PANGEA",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:10:41Z",
+  "first": {
+   "at": "2027-01-01T20:46:28+00:00",
+   "liq_usd": 0.0149112374475611,
+   "fdv_usd": 325684.027975756,
+   "vol_h24": 631.9619044653,
+   "buys_h24": 1,
+   "sells_h24": 2
+  },
+  "outcome": null
+ },
+ "0x79fe8d44deba6cc7d8b9634e47ecc16bb5d7a811eeba6d6ec1978a1066b33682": {
+  "token": "0x45242320dbb855eea8fd36804c6487e10e97fcf9",
+  "name": "TENDIES / WETH",
+  "symbol": "TENDIES",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:10:41Z",
+  "first": {
+   "at": "2027-01-01T20:46:28+00:00",
+   "liq_usd": 0.0160835848003376,
+   "fdv_usd": 2729355.02513539,
+   "vol_h24": 9.816041993e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xcb6fb621928c068a68cbbefef3f35a19ca7a5ffb352ad34b29952ecb5a41d39c": {
+  "token": "0x07ebb29a38fbcb41563817e5e19f2cec619c90d2",
+  "name": "BUN / WETH",
+  "symbol": "BUN",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:10:41Z",
+  "first": {
+   "at": "2027-01-01T20:46:28+00:00",
+   "liq_usd": 0.01608468253,
+   "fdv_usd": 7672581.86699394,
+   "vol_h24": 9.816041993e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x539ebd178324e4474694ecf1368dcbad5563cc06c42dd7a8ff49dd5f5ae94ade": {
+  "token": "0xded852de9fe9ba9b6f27f39e8e81cf851a5c79cc",
+  "name": "ROBINCAT / WETH",
+  "symbol": "ROBINCAT",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:10:41Z",
+  "first": {
+   "at": "2027-01-01T20:46:28+00:00",
+   "liq_usd": 0.01608468253,
+   "fdv_usd": 360088.076098904,
+   "vol_h24": 9.816041993e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x66155d1442f3ff31b3d81a6fd6945df596cd4b81cdb6dbcb336e8e74d0bb1990": {
+  "token": "0xc4a5be0df0fd20127aa554cccb3999f19f1f66d8",
+  "name": "NANA / WETH",
+  "symbol": "NANA",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:10:39Z",
+  "first": {
+   "at": "2027-01-01T20:46:28+00:00",
+   "liq_usd": 0.01608468253,
+   "fdv_usd": 1855187.723,
+   "vol_h24": 9.816041993e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x9e7fc0e9ae73f1f19eff30d622d9a8a855b34ccb86cec5a58a8e8245fec8b206": {
+  "token": "0xa1d07be84428d97fe4ba1b1827f6916368f340de",
+  "name": "PYTHIA / WETH",
+  "symbol": "PYTHIA",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:10:39Z",
+  "first": {
+   "at": "2027-01-01T20:46:28+00:00",
+   "liq_usd": 0.0154636928469685,
+   "fdv_usd": 14732.8391068636,
+   "vol_h24": 8.4355584092,
+   "buys_h24": 3,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xbc4e223ab91e287084553afa11035a5d31d0c1b71db577fa539112db92238501": {
+  "token": "0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
+  "name": "microduck / WETH",
+  "symbol": "microduck",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:10:39Z",
+  "first": {
+   "at": "2027-01-01T20:46:28+00:00",
+   "liq_usd": 0.0160835848,
+   "fdv_usd": 1789181.73347801,
+   "vol_h24": 9.816041993e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xc5d1b895c6c02c9f11e1ab41001448673bb50e52a1f95753ec2222e6870051dc": {
+  "token": "0x7dbf38976f6d3b9c529e7d9484a71898b409ee6a",
+  "name": "ZZZ / WETH",
+  "symbol": "ZZZ",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:10:39Z",
+  "first": {
+   "at": "2027-01-01T20:46:28+00:00",
+   "liq_usd": 0.01608468253,
+   "fdv_usd": 6456834.50085646,
+   "vol_h24": 9.816041993e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xdf56f3d05c16f0c5567cd50aab9ff662590b00141f44adf6e38602f3b6e4c416": {
+  "token": "0x94641b97010608c3827fb058074889f19868ff33",
+  "name": "VRAX / WETH",
+  "symbol": "VRAX",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:10:39Z",
+  "first": {
+   "at": "2027-01-01T20:46:28+00:00",
+   "liq_usd": 0.0160170421544914,
+   "fdv_usd": 2409851.16461709,
+   "vol_h24": 720.4732869462,
+   "buys_h24": 3,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x69a618f92d144cbc485efddc008a6106d374c606ecb88ef1e2c68fa67fe35929": {
+  "token": "0xd7321801caae694090694ff55a9323139f043b88",
+  "name": "JUGGERNAUT / WETH",
+  "symbol": "JUGGERNAUT",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:10:39Z",
+  "first": {
+   "at": "2027-01-01T20:46:28+00:00",
+   "liq_usd": 0.015686009687208,
+   "fdv_usd": 2013961.16866968,
+   "vol_h24": 213.2444102496,
+   "buys_h24": 1,
+   "sells_h24": 2
+  },
+  "outcome": null
+ },
+ "0x840f8ceb15936d489c5afc5d595acd8d619f8252e56eeea21e1eda7712ae595a": {
+  "token": "0x9fae5c14252275bea63cb5bcaac9793cd87c1e18",
+  "name": "CLAWDE / WETH",
+  "symbol": "CLAWDE",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:10:39Z",
+  "first": {
+   "at": "2027-01-01T20:46:30+00:00",
+   "liq_usd": 0.0160835848,
+   "fdv_usd": 1010524.75820394,
+   "vol_h24": 9.816041993e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xd0e88c23a1c676056a952cd9c22ca52303236824c4d6f28758edb01306c91ca8": {
+  "token": "0x72be1277e198d0c476869253cb4e62807e14533c",
+  "name": "RAETO / WETH",
+  "symbol": "RAETO",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:10:39Z",
+  "first": {
+   "at": "2027-01-01T20:46:30+00:00",
+   "liq_usd": 0.0160835848,
+   "fdv_usd": 1278494.76301502,
+   "vol_h24": 9.816041993e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x8833601561703ae0580249a0f14e8ed7a48fbf97cad10ccf73dea7aa57ecf8a1": {
+  "token": "0x0339f5459fc690ac85f1782e15782a151b4a9e1b",
+  "name": "WALLET / WETH",
+  "symbol": "WALLET",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:10:39Z",
+  "first": {
+   "at": "2027-01-01T20:46:30+00:00",
+   "liq_usd": 0.0160835848,
+   "fdv_usd": 21977974.5565528,
+   "vol_h24": 9.816041993e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x700db98ddfa77e8ba15df70686da2e0cc54bfff8aaecccc40d2b3a0f11c05c17": {
+  "token": "0x56910d4409f3a0c78c64dd8d0545ff0705389870",
+  "name": "Index / WETH",
+  "symbol": "Index",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:10:39Z",
+  "first": {
+   "at": "2027-01-01T20:46:30+00:00",
+   "liq_usd": 0.01608468253,
+   "fdv_usd": 4284789.20360885,
+   "vol_h24": 9.816041993e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x5f307d5179190151d3472e71379a844809c1fb41f938b2e21889fa96e2910f45": {
+  "token": "0x45242320dbb855eea8fd36804c6487e10e97fcf9",
+  "name": "TENDIES / WETH",
+  "symbol": "TENDIES",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:08:57Z",
+  "first": {
+   "at": "2027-01-01T20:46:30+00:00",
+   "liq_usd": 0.0149651836,
+   "fdv_usd": 2724414.53451326,
+   "vol_h24": 0.2502652407,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xc54149df5a228b44f92c21b59678ddce8304872d2e0f58d4151128c59d60ec1b": {
+  "token": "0x6245e67affa44a23077f0ea7f981a8dc743a0c47",
+  "name": "FRONG / WETH",
+  "symbol": "FRONG",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:08:57Z",
+  "first": {
+   "at": "2027-01-01T20:46:30+00:00",
+   "liq_usd": 0.0149648364,
+   "fdv_usd": 1710330.12927528,
+   "vol_h24": 0.2502652407,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x3c0630b9194b718268e06e450b6d43d4391229cab529380e045b2ecd60591eb1": {
+  "token": "0x78d4282e26c1e2574fc28568cefc6507e4527777",
+  "name": "BUTTCOIN / WETH 1%",
+  "symbol": "BUTTCOIN",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:08:35Z",
+  "first": {
+   "at": "2027-01-01T20:46:30+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 134597.1911,
+   "vol_h24": 30205.0139396594,
+   "buys_h24": 127,
+   "sells_h24": 104
+  },
+  "outcome": null
+ },
+ "0xfdc027412d8550c0fad74390b699d8e376f471bbc6e8891d810afdf993cc7312": {
+  "token": "0x66dee0de332342d1565d817ddb27c237a09c6c67",
+  "name": "PLANTERN / WETH",
+  "symbol": "PLANTERN",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:08:31Z",
+  "first": {
+   "at": "2027-01-01T20:46:30+00:00",
+   "liq_usd": 11484.2875,
+   "fdv_usd": 11484.26634,
+   "vol_h24": 0.3152852862,
+   "buys_h24": 1,
+   "sells_h24": 1
+  },
+  "outcome": null
+ },
+ "0x5199e2797177a53347b38509a7931211e9f214f5886683c089db7f5a2c68f55b": {
+  "token": "0x102d4506785b39424881368c5ccbc60384167fa8",
+  "name": "NEMOTRON / WETH 1%",
+  "symbol": "NEMOTRON",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:08:22Z",
+  "first": {
+   "at": "2027-01-01T20:46:30+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 175310.4583,
+   "vol_h24": 46079.4203826922,
+   "buys_h24": 126,
+   "sells_h24": 95
+  },
+  "outcome": null
+ },
+ "0x0924e9ea1aa985ebf5fd2faf92cb55208349b3dd7d6495a407dbce1646154344": {
+  "token": "0xa1d07be84428d97fe4ba1b1827f6916368f340de",
+  "name": "PYTHIA / USDG 7%",
+  "symbol": "PYTHIA",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:07:27Z",
+  "first": {
+   "at": "2027-01-01T20:46:30+00:00",
+   "liq_usd": 9.9551,
+   "fdv_usd": 13736.6233673404,
+   "vol_h24": 1.2040706907,
+   "buys_h24": 3,
+   "sells_h24": 1
+  },
+  "outcome": null
+ },
+ "0x122ed2f42e5ae6671437e00f54d2cbefc52dcf833aafc20493d96c15615fdcdb": {
+  "token": "0x47b537f7c2c2183967fe5ba883291b8ada490db6",
+  "name": "OFFROUTER / USDG",
+  "symbol": "OFFROUTER",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:07:02Z",
+  "first": {
+   "at": "2027-01-01T20:46:30+00:00",
+   "liq_usd": 0.01500256613,
+   "fdv_usd": 781172.28899916,
+   "vol_h24": 0.2501045549,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x7b3d0811575069f19eb398dff3d4fc1661bedee872a5671e8ebafa33f1335835": {
+  "token": "0xfa868e5dd4a90ec6bad3447792d9f896044d1e18",
+  "name": "ENTROPIC / USDG",
+  "symbol": "ENTROPIC",
+  "dex": "long-xyz",
+  "created": "2027-01-01T20:05:00Z",
+  "first": {
+   "at": "2027-01-01T20:46:30+00:00",
+   "liq_usd": 19905.5276,
+   "fdv_usd": 19976.68574,
+   "vol_h24": 808.7415093104,
+   "buys_h24": 2,
+   "sells_h24": 4
+  },
+  "outcome": null
+ },
+ "0x805823e794caa9cbe65090dbfb93cd4a3a14f8a0ecd0ae2a9bcba7850ba470be": {
+  "token": "0xd7321801caae694090694ff55a9323139f043b88",
+  "name": "JUGGERNAUT / WETH",
+  "symbol": "JUGGERNAUT",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:04:51Z",
+  "first": {
+   "at": "2027-01-01T20:46:30+00:00",
+   "liq_usd": 0.01495770119,
+   "fdv_usd": 2022745.91404994,
+   "vol_h24": 0.2502714644,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xbade0a6f3fb78806e6394e7709dcc2284a3d7e0fe6bf62a7a30e85d5edd730b8": {
+  "token": "0x98096d17e191b3da1d5f99a6d7b3584351b11e18",
+  "name": "BONER / USDG",
+  "symbol": "BONER",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:04:51Z",
+  "first": {
+   "at": "2027-01-01T20:46:30+00:00",
+   "liq_usd": 0.01498370009,
+   "fdv_usd": 3831645.09970904,
+   "vol_h24": 0.2500611038,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xf758a71a5a04e88ecfa0be2842d83f1c249d0b3227e751b28ca69d6509e1a629": {
+  "token": "0x07ebb29a38fbcb41563817e5e19f2cec619c90d2",
+  "name": "BUN / USDG",
+  "symbol": "BUN",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:04:51Z",
+  "first": {
+   "at": "2027-01-01T20:46:30+00:00",
+   "liq_usd": 0.0150137639752053,
+   "fdv_usd": 7585850.86160738,
+   "vol_h24": 0.2456497534,
+   "buys_h24": 0,
+   "sells_h24": 1
+  },
+  "outcome": null
+ },
+ "0x3f3764511599432a7f6e80c82b7f437d89282ffb": {
+  "token": "0xa127199f375bb769ef32464cb2952808f055606c",
+  "name": "NEMOTRON / NVDA",
+  "symbol": "NEMOTRON",
+  "dex": "pons-v2",
+  "created": "2027-01-01T20:03:03Z",
+  "first": {
+   "at": "2027-01-01T20:46:30+00:00",
+   "liq_usd": 3239.4191,
+   "fdv_usd": 3263.23614,
+   "vol_h24": 161.4406966032,
+   "buys_h24": 3,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xe6e492f4ce48a3f3fa9afaa6472dd845d53091305e6b9e00dce6af6ea6136ae0": {
+  "token": "0xe129b3e6b3308e7957ddfb29ae1c2fef97c62253",
+  "name": "GOD / WETH 1%",
+  "symbol": "GOD",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:02:51Z",
+  "first": {
+   "at": "2027-01-01T20:46:30+00:00",
+   "liq_usd": null,
+   "fdv_usd": 141549.439,
+   "vol_h24": 29490.125690652,
+   "buys_h24": 95,
+   "sells_h24": 73
+  },
+  "outcome": null
+ },
+ "0x108f9d7b5f522af5441c44b670e884cf771812903164669abd6ac65c81c5a334": {
+  "token": "0x98096d17e191b3da1d5f99a6d7b3584351b11e18",
+  "name": "BONER / WETH",
+  "symbol": "BONER",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:02:49Z",
+  "first": {
+   "at": "2027-01-01T20:46:30+00:00",
+   "liq_usd": 0.01498217359,
+   "fdv_usd": 3819145.83688055,
+   "vol_h24": 0.2569225112,
+   "buys_h24": 0,
+   "sells_h24": 1
+  },
+  "outcome": null
+ },
+ "0x8cd03596f5e53beb271dac52dd6fd0b56d95e3d716864e3ca870458630ba1f93": {
+  "token": "0x94641b97010608c3827fb058074889f19868ff33",
+  "name": "VRAX / WETH",
+  "symbol": "VRAX",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:02:49Z",
+  "first": {
+   "at": "2027-01-01T20:46:30+00:00",
+   "liq_usd": 0.01497734739,
+   "fdv_usd": 2380452.83912344,
+   "vol_h24": 0.2502714644,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x228919157b4df1cb1e293ac42f3ea657008edf48de0ee61a3a9cb10b0d277731": {
+  "token": "0x812486eaea648819853f8e372dc9f1516c7868bd",
+  "name": "UBIK / USDG",
+  "symbol": "UBIK",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:02:49Z",
+  "first": {
+   "at": "2027-01-01T20:46:30+00:00",
+   "liq_usd": 0.0149822729974026,
+   "fdv_usd": 2228022.40509543,
+   "vol_h24": 0.2501793539,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xf734dc246dd89599b59d1ed9ae13f0f5f784e4b4f14fc45c19001758d33ce955": {
+  "token": "0x4db3ed04d8b0428a57dd90cfcb8147d6c66a0835",
+  "name": "GOD / WETH 1%",
+  "symbol": "GOD",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:02:12Z",
+  "first": {
+   "at": "2027-01-01T20:46:32+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 22125.12947,
+   "vol_h24": 0.06588614587,
+   "buys_h24": 3,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xf8e111b3341682843f5d9a4b23e431f3adc7885533fcae2631d8234716a6c778": {
+  "token": "0x2c7e17174f97b6bba7c6b0d3571c0ab9196d2338",
+  "name": "GOD / WETH 1%",
+  "symbol": "GOD",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:01:39Z",
+  "first": {
+   "at": "2027-01-01T20:46:32+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 22124.00494,
+   "vol_h24": 0.06588878837,
+   "buys_h24": 3,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x1dd19a86d369c4f75eedfd9fae9aebd02974bd4654ccc3e8a5d82bd1f8699e44": {
+  "token": "0x115bb93498e5f84f9620b1c1c03ae0c947c7a72b",
+  "name": "GOD / WETH 1%",
+  "symbol": "GOD",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:01:10Z",
+  "first": {
+   "at": "2027-01-01T20:46:32+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 22124.43934,
+   "vol_h24": 0.06588878837,
+   "buys_h24": 3,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x3969cc83b669cfa8f4ecfc6e3d3f97b6ed2acd556c83d919a2407e65fb1454f8": {
+  "token": "0x812486eaea648819853f8e372dc9f1516c7868bd",
+  "name": "UBIK / WETH",
+  "symbol": "UBIK",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:00:52Z",
+  "first": {
+   "at": "2027-01-01T20:46:32+00:00",
+   "liq_usd": 0.01501137601,
+   "fdv_usd": 2177587.27526906,
+   "vol_h24": 0.2445161128,
+   "buys_h24": 0,
+   "sells_h24": 1
+  },
+  "outcome": null
+ },
+ "0x95e706e61f72875ce8b831e64dccd9dfba7cfea7e331a586ffd93a81bd836056": {
+  "token": "0x020bfc650a365f8bb26819deaabf3e21291018b4",
+  "name": "CASHCAT / USDG",
+  "symbol": "CASHCAT",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:00:52Z",
+  "first": {
+   "at": "2027-01-01T20:46:32+00:00",
+   "liq_usd": 0.01499391251,
+   "fdv_usd": 50561673.5633058,
+   "vol_h24": 0.250113541,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xb72f59e0478cc978ccd15b2bde01f73b6eb2b84e46b3d829c9e447bc178e4d3a": {
+  "token": "0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
+  "name": "microduck / USDG",
+  "symbol": "microduck",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T20:00:52Z",
+  "first": {
+   "at": "2027-01-01T20:46:32+00:00",
+   "liq_usd": 0.0149935381996715,
+   "fdv_usd": 1788839.3069294,
+   "vol_h24": 1139.6557162192,
+   "buys_h24": 1,
+   "sells_h24": 1
+  },
+  "outcome": null
+ },
+ "0xcd04b008b8679657d49c562551f5afbb686091337712046a4bfa68e7c9d23daa": {
+  "token": "0xc4a5be0df0fd20127aa554cccb3999f19f1f66d8",
+  "name": "NANA / USDG",
+  "symbol": "NANA",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:58:42Z",
+  "first": {
+   "at": "2027-01-01T20:46:32+00:00",
+   "liq_usd": 0.0150024099040512,
+   "fdv_usd": 1852026.883,
+   "vol_h24": 0.2630546421,
+   "buys_h24": 0,
+   "sells_h24": 1
+  },
+  "outcome": null
+ },
+ "0xc2cd88812c53c4eac00ecc62bfb6e338aab89ce8fab9508ff5b53a26e58da19f": {
+  "token": "0x56910d4409f3a0c78c64dd8d0545ff0705389870",
+  "name": "Index / WETH",
+  "symbol": "Index",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:58:42Z",
+  "first": {
+   "at": "2027-01-01T20:46:32+00:00",
+   "liq_usd": 0.0149818359186222,
+   "fdv_usd": 4286150.66707763,
+   "vol_h24": 0.2503047967,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x308eb4edf008fc6db92bb8fa0028c5f487611a0eb079112f87d68aa9d744a29f": {
+  "token": "0x02d562099f2784688ed3ec238611857d49547777",
+  "name": "LeanBadge / WETH 1%",
+  "symbol": "LeanBadge",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:58:32Z",
+  "first": {
+   "at": "2027-01-01T20:46:32+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 130151.947,
+   "vol_h24": 28822.048914753,
+   "buys_h24": 118,
+   "sells_h24": 106
+  },
+  "outcome": null
+ },
+ "0x01e3cf3cc5c26b7ecb8b1596f725c4e4ed910e43c8605867e3f13d0f263a21bf": {
+  "token": "0xbb1f43dbdda66aab83518ab93d7ba14a4318c88b",
+  "name": "GOD / WETH 1%",
+  "symbol": "GOD",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:58:21Z",
+  "first": {
+   "at": "2027-01-01T20:46:32+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 75597.47661,
+   "vol_h24": 14027.2150671993,
+   "buys_h24": 57,
+   "sells_h24": 45
+  },
+  "outcome": null
+ },
+ "0x1c3832f4d5e0318cb7dec0357d150001a9af243c22cbbef3d10af1227ec00d6f": {
+  "token": "0xbc2283d12b1f2f46c1613ae672e95c55b69ca414",
+  "name": "PULP / USDG 86.144%",
+  "symbol": "PULP",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:57:52Z",
+  "first": {
+   "at": "2027-01-01T20:46:32+00:00",
+   "liq_usd": 7.0649,
+   "fdv_usd": 636.4307524028,
+   "vol_h24": 0.3678944312,
+   "buys_h24": 2,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xd604aa4a21c5878e3814fe1375e461fcf65b94a8f68bc56e819789f65a13cf4c": {
+  "token": "0xa4a6dc35b856f508c0e929e54d00e0b1bdd00087",
+  "name": "sam / WETH",
+  "symbol": "sam",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:56:56Z",
+  "first": {
+   "at": "2027-01-01T20:46:32+00:00",
+   "liq_usd": 982.0217,
+   "fdv_usd": 985.5774725,
+   "vol_h24": 7.972173,
+   "buys_h24": 1,
+   "sells_h24": 1
+  },
+  "outcome": null
+ },
+ "0x44ca1e7325352a7c212b241bb1eb61e899c6c81ecbb90b637c7540359c6dfd5e": {
+  "token": "0x30de7ae4c9578d110a97367ede9f7765cdce06ea",
+  "name": "PANGEA / WETH",
+  "symbol": "PANGEA",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:56:36Z",
+  "first": {
+   "at": "2027-01-01T20:46:32+00:00",
+   "liq_usd": 0.01502000516,
+   "fdv_usd": 356969.083742534,
+   "vol_h24": 0.2301832965,
+   "buys_h24": 0,
+   "sells_h24": 1
+  },
+  "outcome": null
+ },
+ "0x86a3eb5a0a3057aa81491a695bc6ba1e7bad1a4987c69c3326954f39d51b3aaf": {
+  "token": "0x9fae5c14252275bea63cb5bcaac9793cd87c1e18",
+  "name": "CLAWDE / USDG",
+  "symbol": "CLAWDE",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:56:36Z",
+  "first": {
+   "at": "2027-01-01T20:46:32+00:00",
+   "liq_usd": 0.01499192123,
+   "fdv_usd": 1027149.65901587,
+   "vol_h24": 0.2500867052,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x6d9c4729ec13c56596354d9a72fc6500645254512c26de9f3004d397975e27b3": {
+  "token": "0x0339f5459fc690ac85f1782e15782a151b4a9e1b",
+  "name": "WALLET / WETH",
+  "symbol": "WALLET",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:55:33Z",
+  "first": {
+   "at": "2027-01-01T20:46:32+00:00",
+   "liq_usd": 0.0149901298555885,
+   "fdv_usd": 21950111.3832006,
+   "vol_h24": 704.3345350312,
+   "buys_h24": 2,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x7f2750a38ebe54f31497d72245e2b9c7e627a6dfd535ba210ba1b8addc1bb079": {
+  "token": "0xc4a5be0df0fd20127aa554cccb3999f19f1f66d8",
+  "name": "NANA / WETH",
+  "symbol": "NANA",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:55:33Z",
+  "first": {
+   "at": "2027-01-01T20:46:32+00:00",
+   "liq_usd": 0.01497432196,
+   "fdv_usd": 1834068.861,
+   "vol_h24": 43.6649134644,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x7d3bbce7b3f1b10ecd0195266c60cc028df36854c6bba5a4a695b79e4ca75706": {
+  "token": "0xbc2283d12b1f2f46c1613ae672e95c55b69ca414",
+  "name": "PULP / USDG 55.74%",
+  "symbol": "PULP",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:52:04Z",
+  "first": {
+   "at": "2027-01-01T20:46:32+00:00",
+   "liq_usd": 4.0142,
+   "fdv_usd": 935.8478307062,
+   "vol_h24": 2.0598630841,
+   "buys_h24": 3,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x5f1a1954753815b400266ff379d970025741c95fdefd06c1738bbfee9864e931": {
+  "token": "0x23fc5b460d3ae70fc0c85ba20aef3b233f866ba4",
+  "name": "NULL / WETH",
+  "symbol": "NULL",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:51:11Z",
+  "first": {
+   "at": "2027-01-01T20:46:32+00:00",
+   "liq_usd": 3518.6433,
+   "fdv_usd": 3517.100811,
+   "vol_h24": 1.897451478,
+   "buys_h24": 1,
+   "sells_h24": 1
+  },
+  "outcome": null
+ },
+ "0xe048206d7c6b91e744ef46ea293148762730af5a96bf0d674e7cd83e5d016c32": {
+  "token": "0x0eaf0beb3086a0da9081ca3bfeb86d977a587777",
+  "name": "SRO / WETH 1%",
+  "symbol": "SRO",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:48:32Z",
+  "first": {
+   "at": "2027-01-01T20:46:32+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 126579.8905,
+   "vol_h24": 29579.3335915312,
+   "buys_h24": 122,
+   "sells_h24": 102
+  },
+  "outcome": null
+ },
+ "0x36cd67be88e839dcb72483306a2090b6dd5772570fe86ceef35d767c3f16d3bf": {
+  "token": "0xaf6b5687bb8cd207b06592c88c110d7a2ae17a6c",
+  "name": "LeanBadge / WETH 1%",
+  "symbol": "LeanBadge",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:48:14Z",
+  "first": {
+   "at": "2027-01-01T20:46:32+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 140342.3562,
+   "vol_h24": 46764.723169582,
+   "buys_h24": 128,
+   "sells_h24": 106
+  },
+  "outcome": null
+ },
+ "0xf5ec11e342c1e48c1bec58d087e95e145c801479b7453f97d0f96c74c8fab36a": {
+  "token": "0x6506e4b5e3c136b382eef7068e44590960f8ff0f",
+  "name": "LeanBadge / WETH 1%",
+  "symbol": "LeanBadge",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:47:27Z",
+  "first": {
+   "at": "2027-01-01T20:47:05+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 25986.14852,
+   "vol_h24": 1316.2174534791,
+   "buys_h24": 9,
+   "sells_h24": 5
+  },
+  "outcome": null
+ },
+ "0x6f47c7e02af1dbc9a9304232d6c762c0057341ca20eb559f16e0b4e220f0a284": {
+  "token": "0xff080c8ce2e5feadaca0da81314ae59d232d4afd",
+  "name": "MU / USDG 0.025%",
+  "symbol": "MU",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:47:06Z",
+  "first": {
+   "at": "2027-01-01T20:47:05+00:00",
+   "liq_usd": 1221.7467,
+   "fdv_usd": 3682717.93891724,
+   "vol_h24": 223.8108894517,
+   "buys_h24": 2,
+   "sells_h24": 2
+  },
+  "outcome": null
+ },
+ "0xedc651642e18494aba6835e92b35d99908fe6fc3": {
+  "token": "0x057d877c500a4a0f715a6b00901510f481de4527",
+  "name": "H / WETH",
+  "symbol": "H",
+  "dex": "uniswap-v2-robinhood",
+  "created": "2027-01-01T19:46:29Z",
+  "first": {
+   "at": "2027-01-01T20:47:05+00:00",
+   "liq_usd": 124117.2422,
+   "fdv_usd": 79843.0625405,
+   "vol_h24": 13730.6486128,
+   "buys_h24": 170,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x94c74220dfb1411222d1c6f33607c7e148182f90a2b062731d178e8d653ac952": {
+  "token": "0x99829d789193ba8da7484fe4b6603077e66a1e18",
+  "name": "BDUCK / USDG",
+  "symbol": "BDUCK",
+  "dex": "long-xyz",
+  "created": "2027-01-01T19:44:35Z",
+  "first": {
+   "at": "2027-01-01T20:47:05+00:00",
+   "liq_usd": 19923.8321,
+   "fdv_usd": 19959.67466,
+   "vol_h24": 1.241349635,
+   "buys_h24": 1,
+   "sells_h24": 3
+  },
+  "outcome": null
+ },
+ "0x425d9575a91eb269834387346f3486a5108a2996ffb5abe63c6e180ab7bd0002": {
+  "token": "0xa614836dc7f1be46d1970b7a1809a027fc3cd465",
+  "name": "NETTEDOUT / NVDA",
+  "symbol": "NETTEDOUT",
+  "dex": "pons-v3",
+  "created": "2027-01-01T19:39:49Z",
+  "first": {
+   "at": "2027-01-01T20:47:05+00:00",
+   "liq_usd": 7111.4681,
+   "fdv_usd": 7136.889974,
+   "vol_h24": 0.3143442649,
+   "buys_h24": 1,
+   "sells_h24": 1
+  },
+  "outcome": null
+ },
+ "0xc3e5cff7ff0bf0e5bf0480722df9b3da4fa8a759": {
+  "token": "0xa47fccd08393a9d46389b4c6db929fd4a7aa4dea",
+  "name": "GAPE / WETH 0.01%",
+  "symbol": "GAPE",
+  "dex": "uniswap-v3-robinhood",
+  "created": "2027-01-01T19:39:01Z",
+  "first": {
+   "at": "2027-01-01T20:47:05+00:00",
+   "liq_usd": 84108.1729,
+   "fdv_usd": 155010.8144,
+   "vol_h24": 263510.290819661,
+   "buys_h24": 584,
+   "sells_h24": 354
+  },
+  "outcome": null
+ },
+ "0x76b0da0637b0f80fa36cd1d354dfda59cdd0b31914530e2cee6bcacf6f1e9580": {
+  "token": "0x9dfdbd3ded423680ee01601887f30ad4e6b27777",
+  "name": "SRO / WETH 1%",
+  "symbol": "SRO",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:38:24Z",
+  "first": {
+   "at": "2027-01-01T20:47:05+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 124194.2354,
+   "vol_h24": 29750.0074275468,
+   "buys_h24": 122,
+   "sells_h24": 104
+  },
+  "outcome": null
+ },
+ "0x2f2e4f3e417401eb09a57d36600048708a9cd0a821655a94bcda1a39fd8e56a2": {
+  "token": "0x8743be6119029373fb1a1c5c74c92b1528a81e18",
+  "name": "LEVI / USDG",
+  "symbol": "LEVI",
+  "dex": "long-xyz",
+  "created": "2027-01-01T19:38:23Z",
+  "first": {
+   "at": "2027-01-01T20:47:05+00:00",
+   "liq_usd": 19879.897,
+   "fdv_usd": 19955.32438,
+   "vol_h24": 9.7466361922,
+   "buys_h24": 1,
+   "sells_h24": 2
+  },
+  "outcome": null
+ },
+ "0x549c79c95946d61e2b392d20a890c9682f367d695f2f20cf8afb27a1c3657afe": {
+  "token": "0xd1be25e256c7fc450dca7df4b5caccb51d661abe",
+  "name": "LeanBadge / WETH 1%",
+  "symbol": "LeanBadge",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:38:19Z",
+  "first": {
+   "at": "2027-01-01T20:47:05+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 160700.3894,
+   "vol_h24": 36217.8397586963,
+   "buys_h24": 120,
+   "sells_h24": 95
+  },
+  "outcome": null
+ },
+ "0xd3e9b95f2330d79de1df3e0101d82c4704ce063abd05f9f16f07606b8c797805": {
+  "token": "0x3c103062c8391f6ae8824134b417d5631e5b0087",
+  "name": "LUMEN / WETH",
+  "symbol": "LUMEN",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:36:49Z",
+  "first": {
+   "at": "2027-01-01T20:47:05+00:00",
+   "liq_usd": 981.2188,
+   "fdv_usd": 985.886004,
+   "vol_h24": 6.3858762,
+   "buys_h24": 1,
+   "sells_h24": 1
+  },
+  "outcome": null
+ },
+ "0x6a616ce5d56abafc383f663aaaa6ce12b412fca5cbd6d7b8558fdc36c1d5d7a4": {
+  "token": "0xaead3b6b04882b56a2dc9abbf49af407fe1ad901",
+  "name": "MVA / WETH",
+  "symbol": "MVA",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:32:13Z",
+  "first": {
+   "at": "2027-01-01T20:47:05+00:00",
+   "liq_usd": 0.01608059098,
+   "fdv_usd": 74866.29137,
+   "vol_h24": 9.814214823e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x030962fd6a4e72a841d62670ab399dc5f29dd1e20e609c11567d5c6c8a3e446c": {
+  "token": "0xf51fb54de60f6e16252e852a5ed0e60b8307606a",
+  "name": "NVDAx3L / WETH",
+  "symbol": "NVDAx3L",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:32:13Z",
+  "first": {
+   "at": "2027-01-01T20:47:05+00:00",
+   "liq_usd": 0.01608059098,
+   "fdv_usd": 71425.975222374,
+   "vol_h24": 9.814214823e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x8173226b52faf19e9355dafef1e9d2d1e9fb871e6c34db212a41010cd787e267": {
+  "token": "0x109b383a42305dc48855b9b791c202002c6b391f",
+  "name": "ORBANCY / WETH",
+  "symbol": "ORBANCY",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:32:13Z",
+  "first": {
+   "at": "2027-01-01T20:47:05+00:00",
+   "liq_usd": 0.0160805909830537,
+   "fdv_usd": 10416.5656511653,
+   "vol_h24": 9.814214823e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x9a68b79df0bedd2bb84150d2aa3eae01c712775157982b54bf9350174932f3c5": {
+  "token": "0x3fcd140c68d067c6a71ca328a90fe8d688b81e18",
+  "name": "SI / WETH",
+  "symbol": "SI",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:32:13Z",
+  "first": {
+   "at": "2027-01-01T20:47:05+00:00",
+   "liq_usd": 0.01608059098,
+   "fdv_usd": 61621.7431477892,
+   "vol_h24": 9.814214823e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x6e91a492760f9df6406a5e649278cad49d61d0268e324050129cc72755bd1212": {
+  "token": "0x40ee90a66e8b707488fb44b73e3c426febae9bf8",
+  "name": "ORBLIVION / WETH",
+  "symbol": "ORBLIVION",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:32:13Z",
+  "first": {
+   "at": "2027-01-01T20:47:05+00:00",
+   "liq_usd": 0.0160805909830537,
+   "fdv_usd": 10769.70714,
+   "vol_h24": 9.814214823e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x8ce527d1af1e30acea1a233df4947b74ebe70604cdae34f07f08debebc5f9f28": {
+  "token": "0x89da5167eb1a0067f9b3e39a544ef8d4b9c41e18",
+  "name": "SIT / WETH",
+  "symbol": "SIT",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:32:13Z",
+  "first": {
+   "at": "2027-01-01T20:47:05+00:00",
+   "liq_usd": 0.01608059098,
+   "fdv_usd": 130919.292539635,
+   "vol_h24": 9.814214823e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x6c971a75351524d6a181e018d1c9fef78f2ebdb025d3fe8a35b8781733892eb6": {
+  "token": "0x4e74eaa2d6006d0d5195a870037d0fbf0e33b928",
+  "name": "KIVO / WETH",
+  "symbol": "KIVO",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:32:13Z",
+  "first": {
+   "at": "2027-01-01T20:47:05+00:00",
+   "liq_usd": 0.0160805909830537,
+   "fdv_usd": 41696.93879,
+   "vol_h24": 9.814214823e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x5bb4c363462521dcfd301b97647c92f9c84a83bf477522520884f1f0a208e51e": {
+  "token": "0x5e900b41adaba86881a07c2e7f5f761e601f027c",
+  "name": "OCTIO / WETH",
+  "symbol": "OCTIO",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:32:13Z",
+  "first": {
+   "at": "2027-01-01T20:47:05+00:00",
+   "liq_usd": 0.01608059098,
+   "fdv_usd": 44811.6716,
+   "vol_h24": 9.814214823e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xc1be14fda53f239386b1cfdaa91e71aac941f2bf741f2869d45b2011b801ea3f": {
+  "token": "0x6511c233790ec10f7d673c64dc82c3f941d57828",
+  "name": "OAK / WETH",
+  "symbol": "OAK",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:31:45Z",
+  "first": {
+   "at": "2027-01-01T20:47:05+00:00",
+   "liq_usd": 0.0160805909830537,
+   "fdv_usd": 279261.689873993,
+   "vol_h24": 9.814214823e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x3c837ac4e9bbe66b18e91c0b727b7261b37b9e96f1ccd4d18473582a3107a200": {
+  "token": "0x0ddcab9ae04bda0c87ecc1640636fa11e8e613e8",
+  "name": "TEXEL / WETH",
+  "symbol": "TEXEL",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:31:45Z",
+  "first": {
+   "at": "2027-01-01T20:47:05+00:00",
+   "liq_usd": 0.0160805909830537,
+   "fdv_usd": 185374.096949684,
+   "vol_h24": 9.814214823e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xe3c258213b31568d44e3b1f838dfead80e2536972a09dfb99b31ee5bdb70f3cf": {
+  "token": "0x511f76a3de41f000ec11ea4fd212fb3587c6cef3",
+  "name": "DARWIN / WETH",
+  "symbol": "DARWIN",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:31:45Z",
+  "first": {
+   "at": "2027-01-01T20:47:22+00:00",
+   "liq_usd": 0.01607639964,
+   "fdv_usd": 296533.27791139,
+   "vol_h24": 9.811656786e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x969ac2efc136dff6a9767fa4f6dab6fc4a3abbed558a5d9a5e2dc6a7c5677315": {
+  "token": "0xdee52f2ab639b6942b0d0f0565400b93b7a0fbe5",
+  "name": "HARMONIC / WETH",
+  "symbol": "HARMONIC",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:31:45Z",
+  "first": {
+   "at": "2027-01-01T20:47:22+00:00",
+   "liq_usd": 0.0160805909830537,
+   "fdv_usd": 287285.137309964,
+   "vol_h24": 9.814214823e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x059fc51f31a19d484eac258c51cc7c80c1f616d044f3385c91f4d3ff9cfb790b": {
+  "token": "0x20429af7ca3b0ce4d99edbaa0693f26c5df05195",
+  "name": "QHOOKS / WETH",
+  "symbol": "QHOOKS",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:31:45Z",
+  "first": {
+   "at": "2027-01-01T20:47:22+00:00",
+   "liq_usd": 0.01607639964,
+   "fdv_usd": 109337.299040855,
+   "vol_h24": 9.811656786e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xe5cf521a00703a927d15c6074f0bb2f0f286b5e6059f9db346a39eefbf3f4c6c": {
+  "token": "0x6db6dcf8ae8cafbcd5b93d794665a97eb9efa85d",
+  "name": "ALAMAYO / WETH",
+  "symbol": "ALAMAYO",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:31:45Z",
+  "first": {
+   "at": "2027-01-01T20:47:22+00:00",
+   "liq_usd": 0.0160805909830537,
+   "fdv_usd": 512647.826832507,
+   "vol_h24": 9.814214823e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xaf913921207ed6d7dc664e1b7e8bafb8230847f44cbaf62a7e6cbd75f1bdc174": {
+  "token": "0x7e21e220670419b98dfa9edbb56c9a2ee7961e18",
+  "name": "DECLAWDE / WETH",
+  "symbol": "DECLAWDE",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:31:45Z",
+  "first": {
+   "at": "2027-01-01T20:47:22+00:00",
+   "liq_usd": 0.01607639964,
+   "fdv_usd": 123767.25,
+   "vol_h24": 9.811656786e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x537c84115ab7f9df7ca47682cc05ec0899b2c7f2b7f8e95de8961ca11b49861a": {
+  "token": "0x72190344f83c95d0470405429f375f68774b53bc",
+  "name": "FRANK / WETH",
+  "symbol": "FRANK",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:31:45Z",
+  "first": {
+   "at": "2027-01-01T20:47:22+00:00",
+   "liq_usd": 0.01607639964,
+   "fdv_usd": 80276.9827211781,
+   "vol_h24": 9.811656786e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x6a6ff7c3613b09618eff231f5667ee3b534649c0871943cd2528ba35b0822652": {
+  "token": "0xf733c4b7247d334060be639117a0610ef5227423",
+  "name": "OCAT / WETH",
+  "symbol": "OCAT",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:31:45Z",
+  "first": {
+   "at": "2027-01-01T20:47:22+00:00",
+   "liq_usd": 0.0160805909830537,
+   "fdv_usd": 26111.43317,
+   "vol_h24": 9.811656786e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xbbc62f05183246d35d7925976887a253291415a2c1bf62b929e48604a66033c0": {
+  "token": "0x98096d17e191b3da1d5f99a6d7b3584351b11e18",
+  "name": "BONER / WETH",
+  "symbol": "BONER",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:31:44Z",
+  "first": {
+   "at": "2027-01-01T20:47:22+00:00",
+   "liq_usd": 0.0160436595892823,
+   "fdv_usd": 3825877.03243116,
+   "vol_h24": 25.1651780726,
+   "buys_h24": 1,
+   "sells_h24": 2
+  },
+  "outcome": null
+ },
+ "0x8a388654c8d9badf22fcb7d35f221adc983c3ae43291aa7c4807a2b2e57a38b6": {
+  "token": "0x47b537f7c2c2183967fe5ba883291b8ada490db6",
+  "name": "OFFROUTER / WETH",
+  "symbol": "OFFROUTER",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:31:44Z",
+  "first": {
+   "at": "2027-01-01T20:47:22+00:00",
+   "liq_usd": 0.01608059098,
+   "fdv_usd": 787856.077294163,
+   "vol_h24": 9.811656786e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x711a0c4c6438b1366140bac8316decfed0eb75f47484ccff2c46de9ab2e4e9c5": {
+  "token": "0x30de7ae4c9578d110a97367ede9f7765cdce06ea",
+  "name": "PANGEA / WETH",
+  "symbol": "PANGEA",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:31:44Z",
+  "first": {
+   "at": "2027-01-01T20:47:22+00:00",
+   "liq_usd": 0.0154827867008308,
+   "fdv_usd": 365773.71473795,
+   "vol_h24": 400.0801896975,
+   "buys_h24": 1,
+   "sells_h24": 2
+  },
+  "outcome": null
+ },
+ "0x75381089eb0539131b551c3ca22bc8b29bd78dad1ccf138ab188889339e0a422": {
+  "token": "0xedbf91223639800bcd5756815caf908df3b890be",
+  "name": "PRIORS / WETH",
+  "symbol": "PRIORS",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:31:44Z",
+  "first": {
+   "at": "2027-01-01T20:47:22+00:00",
+   "liq_usd": 0.0160805909830537,
+   "fdv_usd": 1036463.72144573,
+   "vol_h24": 9.811656786e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xb81b24a83ffde811d276b374da894e4d0ffdcf46c181f71da908afcf5582da94": {
+  "token": "0xded852de9fe9ba9b6f27f39e8e81cf851a5c79cc",
+  "name": "ROBINCAT / WETH",
+  "symbol": "ROBINCAT",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:31:44Z",
+  "first": {
+   "at": "2027-01-01T20:47:22+00:00",
+   "liq_usd": 0.0160805909830537,
+   "fdv_usd": 364998.252363791,
+   "vol_h24": 9.811656786e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xe8988f9e96ec161579910b075a7d8327bef502335e21ed4c4dc7bf12157bbfb8": {
+  "token": "0x9fae5c14252275bea63cb5bcaac9793cd87c1e18",
+  "name": "CLAWDE / WETH",
+  "symbol": "CLAWDE",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:31:44Z",
+  "first": {
+   "at": "2027-01-01T20:47:22+00:00",
+   "liq_usd": 0.01608059098,
+   "fdv_usd": 1026849.30027771,
+   "vol_h24": 9.811656786e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x8784e241f6d9a7d1263171b4650e3587566fb38705a76b7cb483e25f9bad3026": {
+  "token": "0x45242320dbb855eea8fd36804c6487e10e97fcf9",
+  "name": "TENDIES / WETH",
+  "symbol": "TENDIES",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:31:44Z",
+  "first": {
+   "at": "2027-01-01T20:47:22+00:00",
+   "liq_usd": 0.01608059098,
+   "fdv_usd": 2721687.87876779,
+   "vol_h24": 9.811656786e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x3e279ee65fab3d5be72c44c0a76aaf0ce3580cb1c5b879ab88439cd687abd9d1": {
+  "token": "0x07ebb29a38fbcb41563817e5e19f2cec619c90d2",
+  "name": "BUN / WETH",
+  "symbol": "BUN",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:31:44Z",
+  "first": {
+   "at": "2027-01-01T20:47:22+00:00",
+   "liq_usd": 0.0160805909830538,
+   "fdv_usd": 7626646.97617469,
+   "vol_h24": 9.811656786e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xdf93baed6fc0ef699309cbf78804df86945ace31ea554b641249e6c48519c6a5": {
+  "token": "0xdab0e8ce3b999d16898709a6dfc44c953bfc43b1",
+  "name": "GIWA / WETH",
+  "symbol": "GIWA",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:31:44Z",
+  "first": {
+   "at": "2027-01-01T20:47:22+00:00",
+   "liq_usd": 0.01607639964,
+   "fdv_usd": 587867.25829105,
+   "vol_h24": 9.811656786e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xe35ed4825b0bb6828d12806edb38e2fb7676becfaae7b994cf3fd96ca2fa5cca": {
+  "token": "0x18e674231a58c239dc7daedcffe15ec3a24cff5c",
+  "name": "HOOKR / WETH",
+  "symbol": "HOOKR",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:31:44Z",
+  "first": {
+   "at": "2027-01-01T20:47:22+00:00",
+   "liq_usd": 0.01607639964,
+   "fdv_usd": 2308315.20571669,
+   "vol_h24": 9.811656786e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xf30b0b00bf0c189e565ce018d06361838d540c63a059277ccdbe8dfcc567123b": {
+  "token": "0x0339f5459fc690ac85f1782e15782a151b4a9e1b",
+  "name": "WALLET / WETH",
+  "symbol": "WALLET",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:31:40Z",
+  "first": {
+   "at": "2027-01-01T20:47:22+00:00",
+   "liq_usd": 0.0160867911945843,
+   "fdv_usd": 21776570.3534146,
+   "vol_h24": 647.8908234352,
+   "buys_h24": 3,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x92e343eedb9ff88a16f9ddc8941ca9ce4796a2ef54bfd09bdfbcd1adfdb634f3": {
+  "token": "0x7dbf38976f6d3b9c529e7d9484a71898b409ee6a",
+  "name": "ZZZ / WETH",
+  "symbol": "ZZZ",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:31:40Z",
+  "first": {
+   "at": "2027-01-01T20:47:22+00:00",
+   "liq_usd": 0.0160805909830537,
+   "fdv_usd": 6406898.62726713,
+   "vol_h24": 9.814214823e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x741feccd71800a6a2fb3923b856e3d1fa9f5693915597e6bb05724494ed79bbf": {
+  "token": "0xc4a5be0df0fd20127aa554cccb3999f19f1f66d8",
+  "name": "NANA / WETH",
+  "symbol": "NANA",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:31:40Z",
+  "first": {
+   "at": "2027-01-01T20:47:22+00:00",
+   "liq_usd": 0.0159956469833879,
+   "fdv_usd": 1810557.143,
+   "vol_h24": 3.5791136833,
+   "buys_h24": 3,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x4a85e3f995d45b9e19150872f626130d00422c6d7482573b32b032167ffb56df": {
+  "token": "0x94641b97010608c3827fb058074889f19868ff33",
+  "name": "VRAX / WETH",
+  "symbol": "VRAX",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:31:40Z",
+  "first": {
+   "at": "2027-01-01T20:47:30+00:00",
+   "liq_usd": 0.01607639964,
+   "fdv_usd": 2423695.69107134,
+   "vol_h24": 9.811656786e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x1f8a8477ad3f3fa8a64f3a188336a4bfac0fc01d3078f0d1cefc1be46d3633f4": {
+  "token": "0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
+  "name": "microduck / WETH",
+  "symbol": "microduck",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:31:40Z",
+  "first": {
+   "at": "2027-01-01T20:47:30+00:00",
+   "liq_usd": 0.01608059098,
+   "fdv_usd": 1824257.10824121,
+   "vol_h24": 9.811656786e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xd2c374d0484d0abc184e777754fd16ea9d30f0f606ececb58f99fbf39d902922": {
+  "token": "0xa1d07be84428d97fe4ba1b1827f6916368f340de",
+  "name": "PYTHIA / WETH",
+  "symbol": "PYTHIA",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:31:40Z",
+  "first": {
+   "at": "2027-01-01T20:47:30+00:00",
+   "liq_usd": 0.01607639964,
+   "fdv_usd": 14647.6716536161,
+   "vol_h24": 9.811656786e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xd865802678abf8744ed6bff9825afa4fed8197fc957b8b7983affbd971c8f7b1": {
+  "token": "0x812486eaea648819853f8e372dc9f1516c7868bd",
+  "name": "UBIK / WETH",
+  "symbol": "UBIK",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:31:40Z",
+  "first": {
+   "at": "2027-01-01T20:47:30+00:00",
+   "liq_usd": 0.01607639964,
+   "fdv_usd": 2203987.82762641,
+   "vol_h24": 9.811656786e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x8d890437ecf73dde2cf81931ec6409bed8895d3be80e15c6c7529f2e226f430c": {
+  "token": "0xd7321801caae694090694ff55a9323139f043b88",
+  "name": "JUGGERNAUT / WETH",
+  "symbol": "JUGGERNAUT",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:31:40Z",
+  "first": {
+   "at": "2027-01-01T20:47:30+00:00",
+   "liq_usd": 0.0160805909830538,
+   "fdv_usd": 2057538.79494232,
+   "vol_h24": 9.811656786e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xdaa427623cc838b22df3c92aa5e2e757b2f49f5483b2f872a803250d6f63b8b5": {
+  "token": "0x72be1277e198d0c476869253cb4e62807e14533c",
+  "name": "RAETO / WETH",
+  "symbol": "RAETO",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:31:40Z",
+  "first": {
+   "at": "2027-01-01T20:47:30+00:00",
+   "liq_usd": 0.0160805909830537,
+   "fdv_usd": 1198114.45719124,
+   "vol_h24": 9.814214823e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xd441d50306ce710d30de01ffd396534f259a6baa4f1f7a7881ccce033d9b39c7": {
+  "token": "0x56910d4409f3a0c78c64dd8d0545ff0705389870",
+  "name": "Index / WETH",
+  "symbol": "Index",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:31:40Z",
+  "first": {
+   "at": "2027-01-01T20:47:30+00:00",
+   "liq_usd": 0.01608059098,
+   "fdv_usd": 4157772.51444563,
+   "vol_h24": 9.814214823e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xd652afaa6b17bf7e13c5e3a68c436d2b9ef926d9461e8e8e68f0bc174da23c56": {
+  "token": "0xaba6102af236a673fc11244dbbe0c816824a1e18",
+  "name": "TESLAFC / TSLA",
+  "symbol": "TESLAFC",
+  "dex": "long-xyz",
+  "created": "2027-01-01T19:30:34Z",
+  "first": {
+   "at": "2027-01-01T20:47:30+00:00",
+   "liq_usd": 20069.5841,
+   "fdv_usd": 20141.32253,
+   "vol_h24": 9.7630601352,
+   "buys_h24": 1,
+   "sells_h24": 2
+  },
+  "outcome": null
+ },
+ "0x91f6ff74fc00337ef69d706a847d5631b8b4a2a389edc1def2ec646c497c04d8": {
+  "token": "0xc762cca270adb81ec7321fffba42ff31248f9cc8",
+  "name": "ALLTO / WETH",
+  "symbol": "ALLTO",
+  "dex": "pons-v3",
+  "created": "2027-01-01T19:30:33Z",
+  "first": {
+   "at": "2027-01-01T20:47:30+00:00",
+   "liq_usd": 8448.9829,
+   "fdv_usd": 8482.532641,
+   "vol_h24": 317.4041034257,
+   "buys_h24": 7,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x3a72ff7d09157c1017bf5413156dbaffaf8f95a429fdf8475840af5c2dd19b58": {
+  "token": "0x8fb26ad47861a9a30092e95b5576c706bd027777",
+  "name": "KINS / WETH 1%",
+  "symbol": "KINS",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:28:30Z",
+  "first": {
+   "at": "2027-01-01T20:47:30+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 134719.8552,
+   "vol_h24": 32673.8857745252,
+   "buys_h24": 126,
+   "sells_h24": 102
+  },
+  "outcome": null
+ },
+ "0x25d21f54d9b639f1deda2a8653d459ac846f24719f7cbd02ed83b90e9002a503": {
+  "token": "0xf7aeeeff16fe20a7bff8bb1651641ac3eaa6f6b0",
+  "name": "LeanBadge / WETH 1%",
+  "symbol": "LeanBadge",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:28:23Z",
+  "first": {
+   "at": "2027-01-01T20:47:30+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 203730.39,
+   "vol_h24": 45231.3499801228,
+   "buys_h24": 124,
+   "sells_h24": 98
+  },
+  "outcome": null
+ },
+ "0xb9b8703710355e293fa37057b7d6e82fae4e6571cd2adb8087fc2dc07f71d31f": {
+  "token": "0x41c160e32a767ebe6b4a7452814b39ec9b961e18",
+  "name": "FARTCOIN / TSLA",
+  "symbol": "FARTCOIN",
+  "dex": "long-xyz",
+  "created": "2027-01-01T19:27:19Z",
+  "first": {
+   "at": "2027-01-01T20:47:30+00:00",
+   "liq_usd": 20175.8497,
+   "fdv_usd": 20253.22206,
+   "vol_h24": 223.1516445441,
+   "buys_h24": 1,
+   "sells_h24": 2
+  },
+  "outcome": null
+ },
+ "0x0bf4932916c1b853df00523adc67f80dc2ba77b745e98f2396b4a37b1d991491": {
+  "token": "0x9ba2e026957ecbdda845f5b8e8038965dbef1e18",
+  "name": "FART / TSLA",
+  "symbol": "FART",
+  "dex": "long-xyz",
+  "created": "2027-01-01T19:25:50Z",
+  "first": {
+   "at": "2027-01-01T20:47:30+00:00",
+   "liq_usd": 20184.6398,
+   "fdv_usd": 20265.07393,
+   "vol_h24": 1817.1294480921,
+   "buys_h24": 3,
+   "sells_h24": 6
+  },
+  "outcome": null
+ },
+ "0x572d479ffef7bf5ed54b61b75e608c8ae596a878eea595c71cbeb18e77a02725": {
+  "token": "0x3729052467f04005c2c053028cf8361f585d7777",
+  "name": "KINS / WETH 1%",
+  "symbol": "KINS",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:24:32Z",
+  "first": {
+   "at": "2027-01-01T20:47:30+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 85140.05146,
+   "vol_h24": 17004.4541747915,
+   "buys_h24": 75,
+   "sells_h24": 67
+  },
+  "outcome": null
+ },
+ "0x18a59770d4358a9a877dafa8b23d35628adbc858ec4c9db9efdc78aae4b0a0de": {
+  "token": "0xca46ccce5ded8fb17329aec7a83774b899d5dead",
+  "name": "GL / WETH",
+  "symbol": "GL",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:22:40Z",
+  "first": {
+   "at": "2027-01-01T20:47:30+00:00",
+   "liq_usd": 8344.0507,
+   "fdv_usd": 9845.029901,
+   "vol_h24": 0.15953949,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xf5052483c5c14fd078c7c506893389d9a8bfd41574db6e8e0b55d0a980363b48": {
+  "token": "0x8e22d9c356854bed2fd8b9bcdec5a991753a315f",
+  "name": "LeanBadge / WETH 1%",
+  "symbol": "LeanBadge",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:22:25Z",
+  "first": {
+   "at": "2027-01-01T20:47:30+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 166031.0229,
+   "vol_h24": 29750.702771008,
+   "buys_h24": 99,
+   "sells_h24": 66
+  },
+  "outcome": null
+ },
+ "0xedbaacf010ab4c8272c8ac14a13161534cdc34a5f1d243206e04941a6a2e8cfc": {
+  "token": "0x0ce511fd9c8be9acf6af5033921edcb24e2ac32d",
+  "name": "i27 / WETH",
+  "symbol": "i27",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:22:05Z",
+  "first": {
+   "at": "2027-01-01T20:47:30+00:00",
+   "liq_usd": 8165.9147,
+   "fdv_usd": 8195.074228,
+   "vol_h24": 4279.9980085837,
+   "buys_h24": 109,
+   "sells_h24": 108
+  },
+  "outcome": null
+ },
+ "0x9a28a60dbf02f5546255f3f7b428a094af5cced9d8d62c765f155cc5834e531a": {
+  "token": "0xd11372067fabd45c24a6aa8b1d0295e964707777",
+  "name": "KINS / WETH 1%",
+  "symbol": "KINS",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:18:31Z",
+  "first": {
+   "at": "2027-01-01T20:47:30+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 102181.5729,
+   "vol_h24": 22388.2334492551,
+   "buys_h24": 99,
+   "sells_h24": 85
+  },
+  "outcome": null
+ },
+ "0xe345fcdf61afbad3dc4526b250a5c8c9e158fdfa76d9897fec15dfa301aa1516": {
+  "token": "0xdbc3e92a6496083ec03db5686bdef4907bf99f28",
+  "name": "LeanBadge / WETH 1%",
+  "symbol": "LeanBadge",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:18:22Z",
+  "first": {
+   "at": "2027-01-01T20:47:30+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 92397.50678,
+   "vol_h24": 21549.2836089494,
+   "buys_h24": 77,
+   "sells_h24": 63
+  },
+  "outcome": null
+ },
+ "0xa3fbf4e75ad25fc9e0b882017397a8fcc0e383af0168618d8c6bc8d7b6a3be1e": {
+  "token": "0xf36b278aebe587b02d152b946bb7a0019d1dfc6e",
+  "name": "WSB / SLV 1%",
+  "symbol": "WSB",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:16:49Z",
+  "first": {
+   "at": "2027-01-01T20:47:30+00:00",
+   "liq_usd": 4976.2538,
+   "fdv_usd": 4988.964368,
+   "vol_h24": 63.3398275487,
+   "buys_h24": 1,
+   "sells_h24": 1
+  },
+  "outcome": null
+ },
+ "0x5156892b30140522d6c4003c5a72cb7feb7984fede0e3e696f0dfa90f47e4b13": {
+  "token": "0x4c9c39244f699493521e73ead1834ef72ff40087",
+  "name": "SRO / WETH",
+  "symbol": "SRO",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:16:40Z",
+  "first": {
+   "at": "2027-01-01T20:47:37+00:00",
+   "liq_usd": 981.946,
+   "fdv_usd": 985.4459827,
+   "vol_h24": 6.3812628,
+   "buys_h24": 1,
+   "sells_h24": 1
+  },
+  "outcome": null
+ },
+ "0x5930e3c21d545eb5c0c17c7ba717a8b3ea47e896": {
+  "token": "0xb0d4c9f9d14ab758b458c8eb38a2f1f1baf5d721",
+  "name": "MMTEST2 / WETH 1%",
+  "symbol": "MMTEST2",
+  "dex": "uniswap-v3-robinhood",
+  "created": "2027-01-01T19:12:59Z",
+  "first": {
+   "at": "2027-01-01T20:47:37+00:00",
+   "liq_usd": 0.3217,
+   "fdv_usd": 0.1653793121,
+   "vol_h24": 0.004771619318,
+   "buys_h24": 3,
+   "sells_h24": 1
+  },
+  "outcome": null
+ },
+ "0x73ef7f4e9378bdc4b01a06a00f3eb2c9c5b50521dc58aa4e07c13474f5811306": {
+  "token": "0x6fa9d4752ca86c68f56d8aa3be58797c96c5a049",
+  "name": "UNSKILLED / WETH",
+  "symbol": "UNSKILLED",
+  "dex": "pons-v3",
+  "created": "2027-01-01T19:11:37Z",
+  "first": {
+   "at": "2027-01-01T20:47:37+00:00",
+   "liq_usd": 7874.6565,
+   "fdv_usd": 7893.211334,
+   "vol_h24": 32.2468,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x5055a60161e2c233f2539287503b176a2883f20845b4ecfd90dc065019cb2f51": {
+  "token": "0xd7940c8eb001b476d4221452a339be9f04e12f5d",
+  "name": "LeanBadge / WETH 1%",
+  "symbol": "LeanBadge",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:10:48Z",
+  "first": {
+   "at": "2027-01-01T20:47:37+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 149892.5761,
+   "vol_h24": 34552.6135307446,
+   "buys_h24": 111,
+   "sells_h24": 87
+  },
+  "outcome": null
+ },
+ "0x04e8d18022d2f2d1da5ec112007f59014d8fb640": {
+  "token": "0xd8f286861eff84480098a6401347b5fa365e8736",
+  "name": "LeanBadge / WETH 0.01%",
+  "symbol": "LeanBadge",
+  "dex": "uniswap-v3-robinhood",
+  "created": "2027-01-01T19:10:47Z",
+  "first": {
+   "at": "2027-01-01T20:47:37+00:00",
+   "liq_usd": 57647.8184,
+   "fdv_usd": 85183.52391,
+   "vol_h24": 357268.88566655,
+   "buys_h24": 807,
+   "sells_h24": 724
+  },
+  "outcome": null
+ },
+ "0xeb1e3004748496ba704eb1de058868f3544c26173b6f0d9351c5b1574235c4f0": {
+  "token": "0xee9b0177336d36428e0d252f9184fae8e3d8324e",
+  "name": "HELP / WETH",
+  "symbol": "HELP",
+  "dex": "pons-v3",
+  "created": "2027-01-01T19:10:11Z",
+  "first": {
+   "at": "2027-01-01T20:47:37+00:00",
+   "liq_usd": 7830.8038,
+   "fdv_usd": 7862.459576,
+   "vol_h24": 5.9085611811,
+   "buys_h24": 3,
+   "sells_h24": 2
+  },
+  "outcome": null
+ },
+ "0x6d14338290278360a630b0c39994ee51123c32238058df70b70acb133f385984": {
+  "token": "0x203e3d79f3535b7a0539cf905603e09c75247777",
+  "name": "NEMOTRON / WETH 1%",
+  "symbol": "NEMOTRON",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:08:34Z",
+  "first": {
+   "at": "2027-01-01T20:47:37+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 126647.2947,
+   "vol_h24": 27971.3534204748,
+   "buys_h24": 120,
+   "sells_h24": 105
+  },
+  "outcome": null
+ },
+ "0x158fbdad98d5c4f1e2928666eff1c828ab0fed0bc7449e19bab390abfc981cb9": {
+  "token": "0x4ec93b7808f7a2c6cb8cae669996c64a87d201ad",
+  "name": "LeanBadge / WETH 1%",
+  "symbol": "LeanBadge",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:08:13Z",
+  "first": {
+   "at": "2027-01-01T20:47:37+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 81719.70812,
+   "vol_h24": 13671.9409931063,
+   "buys_h24": 52,
+   "sells_h24": 36
+  },
+  "outcome": null
+ },
+ "0x3d16924c0d2c4bbee6c557a936aa4aeaec26dd4d": {
+  "token": "0x247e007fb4ccc2c5642cf5cc8520f0f9c29e5eac",
+  "name": "AEROX / WETH",
+  "symbol": "AEROX",
+  "dex": "pons-v2",
+  "created": "2027-01-01T19:03:24Z",
+  "first": {
+   "at": "2027-01-01T20:47:37+00:00",
+   "liq_usd": 2621.4539,
+   "fdv_usd": 2626.455921,
+   "vol_h24": 0.1513672712,
+   "buys_h24": 1,
+   "sells_h24": 1
+  },
+  "outcome": null
+ },
+ "0x19394d43cffad852dce4c13d8ab466f1abecd1479c8f1a8e037619bd6e7de1b7": {
+  "token": "0x40ee90a66e8b707488fb44b73e3c426febae9bf8",
+  "name": "ORBLIVION / WETH",
+  "symbol": "ORBLIVION",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:03:20Z",
+  "first": {
+   "at": "2027-01-01T20:47:37+00:00",
+   "liq_usd": 0.01608318562,
+   "fdv_usd": 10597.80176,
+   "vol_h24": 9.81579837e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x923acdc3cf0717b7d5cfa98fed4039fe5b6b83ccb260cfc1835755f5764867bb": {
+  "token": "0x5e900b41adaba86881a07c2e7f5f761e601f027c",
+  "name": "OCTIO / WETH",
+  "symbol": "OCTIO",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:03:20Z",
+  "first": {
+   "at": "2027-01-01T20:47:37+00:00",
+   "liq_usd": 0.0160831856246998,
+   "fdv_usd": 44857.4717,
+   "vol_h24": 9.81579837e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xdb2a3895058a6aede02f6ec89b96aab3d9c64ca45feaa0e165e59e59ad0451f7": {
+  "token": "0xf51fb54de60f6e16252e852a5ed0e60b8307606a",
+  "name": "NVDAx3L / WETH",
+  "symbol": "NVDAx3L",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:03:20Z",
+  "first": {
+   "at": "2027-01-01T20:47:37+00:00",
+   "liq_usd": 0.01608318562,
+   "fdv_usd": 70986.8266233379,
+   "vol_h24": 9.81579837e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x1a435350858f473a64b401786000ed1167dc2726e93e99940dbac42e89db913a": {
+  "token": "0xaead3b6b04882b56a2dc9abbf49af407fe1ad901",
+  "name": "MVA / WETH",
+  "symbol": "MVA",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:03:20Z",
+  "first": {
+   "at": "2027-01-01T20:47:37+00:00",
+   "liq_usd": 0.01608318562,
+   "fdv_usd": 74914.23502,
+   "vol_h24": 9.81579837e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x99355219d9af6751660476b59efadbd5a30c5c7c48963318e5cdd26145d7123b": {
+  "token": "0x4e74eaa2d6006d0d5195a870037d0fbf0e33b928",
+  "name": "KIVO / WETH",
+  "symbol": "KIVO",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:03:20Z",
+  "first": {
+   "at": "2027-01-01T20:47:37+00:00",
+   "liq_usd": 0.01608318562,
+   "fdv_usd": 41460.56092,
+   "vol_h24": 9.81579837e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xb6855f7cb6a612e6f5d718dfcc7a560f1c19bd53bd697872ec2575ff094c2a57": {
+  "token": "0x3fcd140c68d067c6a71ca328a90fe8d688b81e18",
+  "name": "SI / WETH",
+  "symbol": "SI",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:03:20Z",
+  "first": {
+   "at": "2027-01-01T20:47:37+00:00",
+   "liq_usd": 0.01608318562,
+   "fdv_usd": 60955.1518466615,
+   "vol_h24": 9.823716105e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x9b49f9089ba233055d85999d3d9419f8bdf675bc1d35fb5805cfd937f6dd237d": {
+  "token": "0x89da5167eb1a0067f9b3e39a544ef8d4b9c41e18",
+  "name": "SIT / WETH",
+  "symbol": "SIT",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:03:20Z",
+  "first": {
+   "at": "2027-01-01T20:47:37+00:00",
+   "liq_usd": 0.01608318562,
+   "fdv_usd": 129303.278321831,
+   "vol_h24": 9.81579837e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xabdfc074db5b27cb41468f60067dcb9fb1cabffbc478db3fe51e4b9f61af816c": {
+  "token": "0x109b383a42305dc48855b9b791c202002c6b391f",
+  "name": "ORBANCY / WETH",
+  "symbol": "ORBANCY",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:03:20Z",
+  "first": {
+   "at": "2027-01-01T20:47:37+00:00",
+   "liq_usd": 0.01608318562,
+   "fdv_usd": 10417.0032017601,
+   "vol_h24": 9.81579837e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xba3c03f0fe37c4dfbb457f69fcfdbdbbf6641ca98eb91c96cce704cbfe5dbde0": {
+  "token": "0x6db6dcf8ae8cafbcd5b93d794665a97eb9efa85d",
+  "name": "ALAMAYO / WETH",
+  "symbol": "ALAMAYO",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:02:51Z",
+  "first": {
+   "at": "2027-01-01T20:47:37+00:00",
+   "liq_usd": 0.01609615883293,
+   "fdv_usd": 513246.94244438,
+   "vol_h24": 9.823716105e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x4cbbb2ec3ee7965d204df771fdb0b8dff0c5e7d05b10ef50adec691f194c8d94": {
+  "token": "0x511f76a3de41f000ec11ea4fd212fb3587c6cef3",
+  "name": "DARWIN / WETH",
+  "symbol": "DARWIN",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:02:51Z",
+  "first": {
+   "at": "2027-01-01T20:47:37+00:00",
+   "liq_usd": 0.01609615883293,
+   "fdv_usd": 296924.493119574,
+   "vol_h24": 9.823716105e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x45827a9baeb4e9e36734eceb3301dcb9611cc5b1ba4f2dec75700db1368ff845": {
+  "token": "0xdee52f2ab639b6942b0d0f0565400b93b7a0fbe5",
+  "name": "HARMONIC / WETH",
+  "symbol": "HARMONIC",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:02:51Z",
+  "first": {
+   "at": "2027-01-01T20:47:37+00:00",
+   "liq_usd": 0.01609615883,
+   "fdv_usd": 287545.850725418,
+   "vol_h24": 9.823716105e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x29f970d349cf5c7254ecdff225bd3cf47fd01a84ab2428dae723cf588f63b23f": {
+  "token": "0x6511c233790ec10f7d673c64dc82c3f941d57828",
+  "name": "OAK / WETH",
+  "symbol": "OAK",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:02:51Z",
+  "first": {
+   "at": "2027-01-01T20:47:54+00:00",
+   "liq_usd": 0.01609615883,
+   "fdv_usd": 279852.256173851,
+   "vol_h24": 9.823716105e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xc7ef3042e2838f40c4d8ce8886908a01e1e4a9eac330a8f7bf4df6a9c1e135c0": {
+  "token": "0x0ddcab9ae04bda0c87ecc1640636fa11e8e613e8",
+  "name": "TEXEL / WETH",
+  "symbol": "TEXEL",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:02:51Z",
+  "first": {
+   "at": "2027-01-01T20:47:54+00:00",
+   "liq_usd": 0.01609615883293,
+   "fdv_usd": 199845.964219925,
+   "vol_h24": 9.823716105e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x64642214b313286be7ab47ef1e4e8efd13b90f121720551ab2db35a9d7c9dbd6": {
+  "token": "0x20429af7ca3b0ce4d99edbaa0693f26c5df05195",
+  "name": "QHOOKS / WETH",
+  "symbol": "QHOOKS",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:02:51Z",
+  "first": {
+   "at": "2027-01-01T20:47:54+00:00",
+   "liq_usd": 0.01609615883293,
+   "fdv_usd": 111064.549415463,
+   "vol_h24": 9.823716105e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x4acd6a3af938eca6b54e8837717ebd5722aa6c753c00e83ce7b7e148332074c8": {
+  "token": "0xf733c4b7247d334060be639117a0610ef5227423",
+  "name": "OCAT / WETH",
+  "symbol": "OCAT",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:02:51Z",
+  "first": {
+   "at": "2027-01-01T20:47:54+00:00",
+   "liq_usd": 0.01609615883293,
+   "fdv_usd": 26149.46837,
+   "vol_h24": 9.823716105e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x9fbb7f7dcdc49d2843b83186801a5f23121830337169e34f64d7d9b53d9b730f": {
+  "token": "0x7e21e220670419b98dfa9edbb56c9a2ee7961e18",
+  "name": "DECLAWDE / WETH",
+  "symbol": "DECLAWDE",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:02:51Z",
+  "first": {
+   "at": "2027-01-01T20:47:54+00:00",
+   "liq_usd": 0.01609615883293,
+   "fdv_usd": 122331.3841,
+   "vol_h24": 9.823716105e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xdac05240fb02818d42536461cb31e7ae51e937dce4e591813fe4620da50c5c53": {
+  "token": "0x72190344f83c95d0470405429f375f68774b53bc",
+  "name": "FRANK / WETH",
+  "symbol": "FRANK",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:02:51Z",
+  "first": {
+   "at": "2027-01-01T20:47:54+00:00",
+   "liq_usd": 0.0160961588329303,
+   "fdv_usd": 80380.1238058966,
+   "vol_h24": 9.823716105e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xcf4ce9d9a542bf8c644e2342aa10c95b7823b436beaa1a7c846ffac48fb0132f": {
+  "token": "0xedbf91223639800bcd5756815caf908df3b890be",
+  "name": "PRIORS / WETH",
+  "symbol": "PRIORS",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:02:49Z",
+  "first": {
+   "at": "2027-01-01T20:47:54+00:00",
+   "liq_usd": 0.01609615883293,
+   "fdv_usd": 1033447.72623793,
+   "vol_h24": 9.824690595e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x64d1a675e28ebb3068999b3d349d16438bc503f7706d31b16156182ea7193233": {
+  "token": "0x47b537f7c2c2183967fe5ba883291b8ada490db6",
+  "name": "OFFROUTER / WETH",
+  "symbol": "OFFROUTER",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:02:49Z",
+  "first": {
+   "at": "2027-01-01T20:47:54+00:00",
+   "liq_usd": 0.0151630722067042,
+   "fdv_usd": 797781.961026854,
+   "vol_h24": 27.9876831634,
+   "buys_h24": 1,
+   "sells_h24": 2
+  },
+  "outcome": null
+ },
+ "0x955f09c2bb68f5577d7dc457429c6d94a3c1acb16aaa809e3ee71aaafc88a903": {
+  "token": "0xdab0e8ce3b999d16898709a6dfc44c953bfc43b1",
+  "name": "GIWA / WETH",
+  "symbol": "GIWA",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:02:49Z",
+  "first": {
+   "at": "2027-01-01T20:47:54+00:00",
+   "liq_usd": 0.01609615883293,
+   "fdv_usd": 588579.37319701,
+   "vol_h24": 9.823716105e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xca0b8af2799e674a054f51a039ed6e6308f17e110bf003243c57e94d3ad72031": {
+  "token": "0x98096d17e191b3da1d5f99a6d7b3584351b11e18",
+  "name": "BONER / WETH",
+  "symbol": "BONER",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:02:49Z",
+  "first": {
+   "at": "2027-01-01T20:47:54+00:00",
+   "liq_usd": null,
+   "fdv_usd": 3828992.70568626,
+   "vol_h24": 9.824690595e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xf724ac35e813448539016e8c0d696d5d52947bb1e5ec52b103cc40898e86b9c8": {
+  "token": "0x9fae5c14252275bea63cb5bcaac9793cd87c1e18",
+  "name": "CLAWDE / WETH",
+  "symbol": "CLAWDE",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:02:49Z",
+  "first": {
+   "at": "2027-01-01T20:47:54+00:00",
+   "liq_usd": null,
+   "fdv_usd": 1012299.8400962,
+   "vol_h24": 9.824690595e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xd14c5d77b407a82b34cb6293c4636e1dc620d62108994fcb57cf9757ba755cf6": {
+  "token": "0x07ebb29a38fbcb41563817e5e19f2cec619c90d2",
+  "name": "BUN / WETH",
+  "symbol": "BUN",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:02:49Z",
+  "first": {
+   "at": "2027-01-01T20:47:54+00:00",
+   "liq_usd": 0.01609775554,
+   "fdv_usd": 7733280.83386801,
+   "vol_h24": 9.824690595e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0xe3fa1f568d2eb87ffb9f60f59508b8fb79d4d057bd622fbccced195aab8727be": {
+  "token": "0x45242320dbb855eea8fd36804c6487e10e97fcf9",
+  "name": "TENDIES / WETH",
+  "symbol": "TENDIES",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:02:49Z",
+  "first": {
+   "at": "2027-01-01T20:47:54+00:00",
+   "liq_usd": 0.01609615883293,
+   "fdv_usd": 2725292.14213964,
+   "vol_h24": 9.824690595e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x31a392e39ffc459fc585a4b77962aa1797b6e918fae53ca927a0fab59437bda0": {
+  "token": "0x30de7ae4c9578d110a97367ede9f7765cdce06ea",
+  "name": "PANGEA / WETH",
+  "symbol": "PANGEA",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:02:49Z",
+  "first": {
+   "at": "2027-01-01T20:47:54+00:00",
+   "liq_usd": 0.0160961588709328,
+   "fdv_usd": 383848.806080323,
+   "vol_h24": 9.823716105e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x3ff800298c76918354923765ce657495458a13b7247c3ef8373ceed2b60df809": {
+  "token": "0x18e674231a58c239dc7daedcffe15ec3a24cff5c",
+  "name": "HOOKR / WETH",
+  "symbol": "HOOKR",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:02:49Z",
+  "first": {
+   "at": "2027-01-01T20:47:54+00:00",
+   "liq_usd": 0.01609615883293,
+   "fdv_usd": 2312009.34925498,
+   "vol_h24": 9.823716105e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x31359a3f625924f323ca6e3d4fbd22b320a88e709a4252a3edcd33190c314203": {
+  "token": "0xded852de9fe9ba9b6f27f39e8e81cf851a5c79cc",
+  "name": "ROBINCAT / WETH",
+  "symbol": "ROBINCAT",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T19:02:49Z",
+  "first": {
+   "at": "2027-01-01T20:47:54+00:00",
+   "liq_usd": null,
+   "fdv_usd": 366993.399748773,
+   "vol_h24": 9.824690595e-07,
+   "buys_h24": 1,
+   "sells_h24": 0
+  },
+  "outcome": null
+ },
+ "0x6b423081f6039e5676ec0c5ff73b88d77f073371a8aa364e19795909d1a43786": {
+  "token": "0x2496138f46ae0bfcb7062df52f180646f3e77777",
+  "name": "CREATE / WETH 1%",
+  "symbol": "CREATE",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T18:58:29Z",
+  "first": {
+   "at": "2027-01-01T20:47:54+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 129189.6869,
+   "vol_h24": 30661.4794237868,
+   "buys_h24": 123,
+   "sells_h24": 104
+  },
+  "outcome": null
+ },
+ "0x284f8938278ceea3bcad50b649bd5f9ffbb50fd265652deb638bfc8730251684": {
+  "token": "0x222b417b0b0b054643618e107651d8638d5069df",
+  "name": "cryptokoin / WETH 1%",
+  "symbol": "cryptokoin",
+  "dex": "uniswap-v4-robinhood",
+  "created": "2027-01-01T18:58:18Z",
+  "first": {
+   "at": "2027-01-01T20:47:54+00:00",
+   "liq_usd": 0.0,
+   "fdv_usd": 174582.2817,
+   "vol_h24": 48013.8844605742,
+   "buys_h24": 125,
+   "sells_h24": 101
+  },
+  "outcome": null
+ },
+ "0xb2e0f3843a8ec9379a29ada11d88d9742d2538e0": {
+  "token": "0x35d17b04335335b4648db1860e07b9ab2847bd3c",
+  "name": "CREPUSA / WETH",
+  "symbol": "CREPUSA",
+  "dex": "pons-v2",
+  "created": "2027-01-01T18:57:46Z",
+  "first": {
+   "at": "2027-01-01T20:47:54+00:00",
+   "liq_usd": 2651.5338,
+   "fdv_usd": 2661.206019,
+   "vol_h24": 30.3797792,
+   "buys_h24": 0,
+   "sells_h24": 1
+  },
+  "outcome": null
+ },
+ "0x85c922fa0600e39aec2f4a3bdb60b5d98caefef4": {
+  "token": "0x49c07e364418221fe0a3a4a768635aeee7917704",
+  "name": "MMTEST / WETH 1%",
+  "symbol": "MMTEST",
+  "dex": "uniswap-v3-robinhood",
+  "created": "2027-01-01T18:56:45Z",
+  "first": {
+   "at": "2027-01-01T20:47:54+00:00",
+   "liq_usd": 3.22364e-15,
+   "fdv_usd": 0.1614826918,
+   "vol_h24": 0.004781273761,
+   "buys_h24": 3,
+   "sells_h24": 1
   },
   "outcome": null
  }
